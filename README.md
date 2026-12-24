@@ -7,6 +7,10 @@ I used **56 of 94 pieces** in 40 days. My Crocs, bracelet, laptop bag and wallet
 
 The social media idea of “Girl Math” made me wonder how often I actually use the things I expect to wear all the time. My analysis uses personal records from 13 November to 22 December 2026. [Browse the item-level data](joined_inventory.csv) or download [the interactive study](girl_math_study.html) and open it locally to filter all 94 records by category and use.
 
+## Which purchases would I skip today?
+
+Of 35 unused purchases, 17 still got a Yes when I asked whether I would buy them again. Three purchases I used got a No. Across all 89 purchases, the 12 I would skip cost 13,198 TRY (11.9% of reported prices). The [purchase review](PURCHASE_REVIEW.md) examines six examples, including two checkout add-ons I would buy again.
+
 ## Two pairs, same sticker price
 I described two pairs of shoes as impulse purchases and remembered expecting to wear both often. Each carried a nominal price of 5,249 TL. Over 40 days, I wore my grey Under Armour pair 11 times and my white Lacoste pair zero times. I would buy the first again. The second felt too tight. The purchases occurred in different years. This is a personal example, not a controlled comparison of brands or channels.
 

@@ -1,0 +1,7 @@
+code,brand,color,item,owner_note,purchase_motivation,wear_days,eligible_days,would_buy_again,price_try,central_nov26_try,method
+TS001,DeFacto,White,T-shirt,Overlooked polyester content,Need,0,40,No,400,437.97,monthly
+TS002,DeFacto,Black,T-shirt,Overlooked polyester content,Need,0,40,No,400,437.97,monthly
+JN003,Koton,Blue,Jeans,Bought too small,Style,0,40,No,850,1449.22,monthly
+SN001,Lacoste,White,Casual shoes,Shoes felt tight,Impulse,0,40,No,5249,7439.66,monthly
+TS005,Mavi,Green,T-shirt,Added to reach a checkout threshold,Discount,3,18,Yes,500,,pending CPI
+TS006,LC Waikiki,Anthracite,T-shirt,Added to reach a checkout threshold,Discount,3,18,Yes,330,,pending CPI
