@@ -1,7 +1,11 @@
 # My Wardrobe Has a Problem
 *DSA210 | Would Girl Math hold up in my wardrobe?*
 
-On social media I came across the idea of justifying a purchase by dividing its price by all the times I imagined wearing it. A 1,400 TL hoodie costs 20 TL per wear if I wear it 70 times. The part I wanted to study was the assumption behind the number.
+## How much of my wardrobe did I actually use?
+
+I used **56 of 94 pieces** in 40 days. My Crocs, bracelet, laptop bag and wallet each appeared on all 40 days. Together they accounted for 160 of 496 item-days. Excluding summer pieces and accessories, I used **50 of 70 pieces**. One item-day means one piece used on one day.
+
+The social media idea of “Girl Math” made me wonder how often I actually use the things I expect to wear all the time. My analysis uses personal records from 13 November to 22 December 2026. [Browse the item-level data](joined_inventory.csv) or download [the interactive study](girl_math_study.html) and open it locally to filter all 94 records by category and use.
 
 ## Two pairs, same sticker price
 I described two pairs of shoes as impulse purchases and remembered expecting to wear both often. Each carried a nominal price of 5,249 TL. Over 40 days, I wore my grey Under Armour pair 11 times and my white Lacoste pair zero times. I would buy the first again. The second felt too tight. The purchases occurred in different years. This is a personal example, not a controlled comparison of brands or channels.
@@ -52,3 +56,7 @@ The 57 in-store purchases total 66,358 TRY and the 32 online purchases total 44,
 - [Usage](usage.csv) includes seasonal flags and the tracksuit correction. [Purchase responses](purchase_answers.csv) include six Unknown materials. The [combined table](joined_inventory.csv) uses a one-to-one code join. The blank non-gift price for gifts is intentional.
 - Run `python -m pip install -r requirements.txt` then `python expectations.py` or [open the executed notebook](expectations.ipynb). [Comparisons](comparisons.csv) contains seven views. The HTML is a snapshot of this submission.
 - The inferential tests are classroom illustrations only. Item choices within one wardrobe can depend on each other. Conventional p-values assume independence and do not establish a causal effect or a population result.
+
+## Optional extension · Girl Math calculator
+
+The last section of the interactive study lets you set a target cost per wear for 89 purchases. Switch between original prices and November 2026 TRY for 85 items, including 16 annual-mean estimates. Four December purchases have original prices only. The output is the total lifetime use required under a chosen scenario. Observed counts stay separate because earlier use is unknown. Changing assumptions leaves the study results unchanged.
