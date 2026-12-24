@@ -57,6 +57,12 @@ Open the [executed notebook](price_use.ipynb) or run `python price_use.py` to re
 
 See [the inflation analysis](INFLATION.md) for matched comparisons in November 2026 TRY, including a separate scenario for unknown purchase months.
 
+## Could a model reproduce my answers?
+
+I tested five classifiers on 94 items, holding out one product category at a time. KNN matched 81 answers and logistic regression matched 80. The difference was sensitive to row order. Removing comfort hurt every ratings-based model more than removing either of the other ratings.
+
+[Compare the five models, their mistakes and the role of each rating](MODEL_COMPARISON.md)
+
 ## Acquisition categories
 
 The 57 in-store purchases total 66,358 TRY and the 32 online purchases total 44,819 TRY. The field retail_price_try excludes gifts. The repurchase model uses only comfort, fit and style.

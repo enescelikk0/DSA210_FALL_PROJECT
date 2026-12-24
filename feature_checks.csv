@@ -1,0 +1,13 @@
+model,removed,full_f1,reduced_f1,f1_drop
+Logistic regression,comfort,0.764989,0.443217,0.321771
+Logistic regression,fit,0.764989,0.789805,-0.024816
+Logistic regression,style,0.764989,0.756731,0.008258
+KNN,comfort,0.760325,0.473143,0.287183
+KNN,fit,0.760325,0.812812,-0.052487
+KNN,style,0.760325,0.731777,0.028548
+Decision tree,comfort,0.712843,0.523849,0.188994
+Decision tree,fit,0.712843,0.785524,-0.072682
+Decision tree,style,0.712843,0.683983,0.028860
+Random forest,comfort,0.718471,0.516836,0.201635
+Random forest,fit,0.718471,0.776021,-0.057550
+Random forest,style,0.718471,0.700882,0.017589

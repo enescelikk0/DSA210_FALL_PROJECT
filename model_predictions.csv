@@ -1,0 +1,1386 @@
+test,model,code,actual,predicted
+Category,Majority,TS001,No,Yes
+Category,Majority,TS002,No,Yes
+Category,Majority,TS003,Yes,Yes
+Category,Majority,TS004,Yes,Yes
+Category,Majority,TS005,Yes,Yes
+Category,Majority,TS006,Yes,Yes
+Category,Majority,TS007,Yes,Yes
+Category,Majority,TS008,No,Yes
+Category,Majority,PL001,Yes,Yes
+Category,Majority,PL002,Unsure,Yes
+Category,Majority,PL003,Yes,Yes
+Category,Majority,PL004,Unsure,Yes
+Category,Majority,PL005,Yes,Yes
+Category,Majority,SW001,No,Yes
+Category,Majority,HD001,Yes,Yes
+Category,Majority,HD002,Yes,Yes
+Category,Majority,ZS001,Yes,Yes
+Category,Majority,ZS002,Yes,Yes
+Category,Majority,ZS003,Yes,Yes
+Category,Majority,KN001,Yes,Yes
+Category,Majority,TK001,Unsure,Yes
+Category,Majority,CR001,Yes,Yes
+Category,Majority,LS001,Yes,Yes
+Category,Majority,LS002,Yes,Yes
+Category,Majority,LS003,Yes,Yes
+Category,Majority,LS004,Yes,Yes
+Category,Majority,LS005,No,Yes
+Category,Majority,LS006,Unsure,Yes
+Category,Majority,SS001,Yes,Yes
+Category,Majority,SS002,Yes,Yes
+Category,Majority,OS001,Unsure,Yes
+Category,Majority,JR001,Yes,Yes
+Category,Majority,JR002,No,Yes
+Category,Majority,JR003,Yes,Yes
+Category,Majority,KT001,Yes,Yes
+Category,Majority,JN001,Yes,Yes
+Category,Majority,JN002,Unsure,Yes
+Category,Majority,JN003,No,Yes
+Category,Majority,JG001,Yes,Yes
+Category,Majority,TR001,Unsure,Yes
+Category,Majority,TR002,Unsure,Yes
+Category,Majority,SP001,Yes,Yes
+Category,Majority,SP002,Yes,Yes
+Category,Majority,SP003,Yes,Yes
+Category,Majority,SP004,Yes,Yes
+Category,Majority,CS001,Yes,Yes
+Category,Majority,CS002,Yes,Yes
+Category,Majority,CS003,No,Yes
+Category,Majority,DS001,No,Yes
+Category,Majority,AS001,Yes,Yes
+Category,Majority,AS002,Unsure,Yes
+Category,Majority,AS003,Yes,Yes
+Category,Majority,BS001,Yes,Yes
+Category,Majority,WJ001,Yes,Yes
+Category,Majority,DJ001,No,Yes
+Category,Majority,BJ001,Unsure,Yes
+Category,Majority,RJ001,Unsure,Yes
+Category,Majority,SN001,No,Yes
+Category,Majority,SN002,Yes,Yes
+Category,Majority,RS001,Yes,Yes
+Category,Majority,RS002,Yes,Yes
+Category,Majority,FS001,Unsure,Yes
+Category,Majority,SL001,Yes,Yes
+Category,Majority,FB001,Yes,Yes
+Category,Majority,ST001,Yes,Yes
+Category,Majority,ST002,Yes,Yes
+Category,Majority,TT001,Yes,Yes
+Category,Majority,PJ001,Unsure,Yes
+Category,Majority,PJ002,Unsure,Yes
+Category,Majority,HT001,Yes,Yes
+Category,Majority,HT002,Yes,Yes
+Category,Majority,HT003,Yes,Yes
+Category,Majority,HT004,Yes,Yes
+Category,Majority,HT005,Yes,Yes
+Category,Majority,HT006,Yes,Yes
+Category,Majority,HT007,Yes,Yes
+Category,Majority,HB001,Unsure,Yes
+Category,Majority,CP001,Unsure,Yes
+Category,Majority,BN001,Unsure,Yes
+Category,Majority,SC001,Yes,Yes
+Category,Majority,SC002,Yes,Yes
+Category,Majority,BL001,Yes,Yes
+Category,Majority,BL002,Unsure,Yes
+Category,Majority,SG001,Yes,Yes
+Category,Majority,BR001,Yes,Yes
+Category,Majority,TI001,Yes,Yes
+Category,Majority,BP001,Yes,Yes
+Category,Majority,BP002,Yes,Yes
+Category,Majority,WL001,Yes,Yes
+Category,Majority,SU001,Yes,Yes
+Category,Majority,SU002,Yes,Yes
+Category,Majority,SU003,No,Yes
+Category,Majority,SU004,No,Yes
+Category,Majority,SU005,Unsure,Yes
+Category,Logistic regression,TS001,No,No
+Category,Logistic regression,TS002,No,No
+Category,Logistic regression,TS003,Yes,Yes
+Category,Logistic regression,TS004,Yes,Yes
+Category,Logistic regression,TS005,Yes,Yes
+Category,Logistic regression,TS006,Yes,Yes
+Category,Logistic regression,TS007,Yes,Yes
+Category,Logistic regression,TS008,No,Unsure
+Category,Logistic regression,PL001,Yes,Yes
+Category,Logistic regression,PL002,Unsure,Yes
+Category,Logistic regression,PL003,Yes,Yes
+Category,Logistic regression,PL004,Unsure,No
+Category,Logistic regression,PL005,Yes,Yes
+Category,Logistic regression,SW001,No,No
+Category,Logistic regression,HD001,Yes,Yes
+Category,Logistic regression,HD002,Yes,Yes
+Category,Logistic regression,ZS001,Yes,Yes
+Category,Logistic regression,ZS002,Yes,Yes
+Category,Logistic regression,ZS003,Yes,Yes
+Category,Logistic regression,KN001,Yes,Yes
+Category,Logistic regression,TK001,Unsure,Unsure
+Category,Logistic regression,CR001,Yes,Yes
+Category,Logistic regression,LS001,Yes,Yes
+Category,Logistic regression,LS002,Yes,Yes
+Category,Logistic regression,LS003,Yes,Yes
+Category,Logistic regression,LS004,Yes,Yes
+Category,Logistic regression,LS005,No,No
+Category,Logistic regression,LS006,Unsure,No
+Category,Logistic regression,SS001,Yes,Yes
+Category,Logistic regression,SS002,Yes,Yes
+Category,Logistic regression,OS001,Unsure,No
+Category,Logistic regression,JR001,Yes,Yes
+Category,Logistic regression,JR002,No,No
+Category,Logistic regression,JR003,Yes,Yes
+Category,Logistic regression,KT001,Yes,Yes
+Category,Logistic regression,JN001,Yes,Yes
+Category,Logistic regression,JN002,Unsure,Unsure
+Category,Logistic regression,JN003,No,No
+Category,Logistic regression,JG001,Yes,Yes
+Category,Logistic regression,TR001,Unsure,Unsure
+Category,Logistic regression,TR002,Unsure,Unsure
+Category,Logistic regression,SP001,Yes,Yes
+Category,Logistic regression,SP002,Yes,Yes
+Category,Logistic regression,SP003,Yes,Yes
+Category,Logistic regression,SP004,Yes,Yes
+Category,Logistic regression,CS001,Yes,Yes
+Category,Logistic regression,CS002,Yes,Yes
+Category,Logistic regression,CS003,No,No
+Category,Logistic regression,DS001,No,Unsure
+Category,Logistic regression,AS001,Yes,Yes
+Category,Logistic regression,AS002,Unsure,Unsure
+Category,Logistic regression,AS003,Yes,Yes
+Category,Logistic regression,BS001,Yes,Yes
+Category,Logistic regression,WJ001,Yes,Yes
+Category,Logistic regression,DJ001,No,Unsure
+Category,Logistic regression,BJ001,Unsure,Unsure
+Category,Logistic regression,RJ001,Unsure,Unsure
+Category,Logistic regression,SN001,No,No
+Category,Logistic regression,SN002,Yes,Yes
+Category,Logistic regression,RS001,Yes,Yes
+Category,Logistic regression,RS002,Yes,Yes
+Category,Logistic regression,FS001,Unsure,Yes
+Category,Logistic regression,SL001,Yes,Yes
+Category,Logistic regression,FB001,Yes,Yes
+Category,Logistic regression,ST001,Yes,Yes
+Category,Logistic regression,ST002,Yes,Yes
+Category,Logistic regression,TT001,Yes,Unsure
+Category,Logistic regression,PJ001,Unsure,Unsure
+Category,Logistic regression,PJ002,Unsure,Unsure
+Category,Logistic regression,HT001,Yes,Unsure
+Category,Logistic regression,HT002,Yes,Yes
+Category,Logistic regression,HT003,Yes,Yes
+Category,Logistic regression,HT004,Yes,Yes
+Category,Logistic regression,HT005,Yes,Yes
+Category,Logistic regression,HT006,Yes,Yes
+Category,Logistic regression,HT007,Yes,Yes
+Category,Logistic regression,HB001,Unsure,Unsure
+Category,Logistic regression,CP001,Unsure,Yes
+Category,Logistic regression,BN001,Unsure,Yes
+Category,Logistic regression,SC001,Yes,Yes
+Category,Logistic regression,SC002,Yes,Yes
+Category,Logistic regression,BL001,Yes,Yes
+Category,Logistic regression,BL002,Unsure,Yes
+Category,Logistic regression,SG001,Yes,Yes
+Category,Logistic regression,BR001,Yes,Yes
+Category,Logistic regression,TI001,Yes,Yes
+Category,Logistic regression,BP001,Yes,Yes
+Category,Logistic regression,BP002,Yes,Yes
+Category,Logistic regression,WL001,Yes,Yes
+Category,Logistic regression,SU001,Yes,Yes
+Category,Logistic regression,SU002,Yes,Yes
+Category,Logistic regression,SU003,No,No
+Category,Logistic regression,SU004,No,No
+Category,Logistic regression,SU005,Unsure,Yes
+Category,KNN,TS001,No,No
+Category,KNN,TS002,No,No
+Category,KNN,TS003,Yes,Yes
+Category,KNN,TS004,Yes,Yes
+Category,KNN,TS005,Yes,Yes
+Category,KNN,TS006,Yes,Yes
+Category,KNN,TS007,Yes,Yes
+Category,KNN,TS008,No,Unsure
+Category,KNN,PL001,Yes,Yes
+Category,KNN,PL002,Unsure,Yes
+Category,KNN,PL003,Yes,Yes
+Category,KNN,PL004,Unsure,No
+Category,KNN,PL005,Yes,Yes
+Category,KNN,SW001,No,No
+Category,KNN,HD001,Yes,Yes
+Category,KNN,HD002,Yes,Yes
+Category,KNN,ZS001,Yes,Yes
+Category,KNN,ZS002,Yes,Yes
+Category,KNN,ZS003,Yes,Yes
+Category,KNN,KN001,Yes,Yes
+Category,KNN,TK001,Unsure,Unsure
+Category,KNN,CR001,Yes,Yes
+Category,KNN,LS001,Yes,Yes
+Category,KNN,LS002,Yes,Yes
+Category,KNN,LS003,Yes,Yes
+Category,KNN,LS004,Yes,Yes
+Category,KNN,LS005,No,No
+Category,KNN,LS006,Unsure,No
+Category,KNN,SS001,Yes,Yes
+Category,KNN,SS002,Yes,Yes
+Category,KNN,OS001,Unsure,No
+Category,KNN,JR001,Yes,Yes
+Category,KNN,JR002,No,No
+Category,KNN,JR003,Yes,Yes
+Category,KNN,KT001,Yes,Yes
+Category,KNN,JN001,Yes,Yes
+Category,KNN,JN002,Unsure,Unsure
+Category,KNN,JN003,No,No
+Category,KNN,JG001,Yes,Yes
+Category,KNN,TR001,Unsure,Unsure
+Category,KNN,TR002,Unsure,Unsure
+Category,KNN,SP001,Yes,Yes
+Category,KNN,SP002,Yes,Yes
+Category,KNN,SP003,Yes,Yes
+Category,KNN,SP004,Yes,Yes
+Category,KNN,CS001,Yes,Yes
+Category,KNN,CS002,Yes,Yes
+Category,KNN,CS003,No,No
+Category,KNN,DS001,No,Unsure
+Category,KNN,AS001,Yes,Yes
+Category,KNN,AS002,Unsure,No
+Category,KNN,AS003,Yes,Yes
+Category,KNN,BS001,Yes,Yes
+Category,KNN,WJ001,Yes,Yes
+Category,KNN,DJ001,No,Unsure
+Category,KNN,BJ001,Unsure,Unsure
+Category,KNN,RJ001,Unsure,Unsure
+Category,KNN,SN001,No,No
+Category,KNN,SN002,Yes,Yes
+Category,KNN,RS001,Yes,Yes
+Category,KNN,RS002,Yes,Yes
+Category,KNN,FS001,Unsure,Yes
+Category,KNN,SL001,Yes,Yes
+Category,KNN,FB001,Yes,Yes
+Category,KNN,ST001,Yes,Yes
+Category,KNN,ST002,Yes,Yes
+Category,KNN,TT001,Yes,Yes
+Category,KNN,PJ001,Unsure,Unsure
+Category,KNN,PJ002,Unsure,No
+Category,KNN,HT001,Yes,Unsure
+Category,KNN,HT002,Yes,Yes
+Category,KNN,HT003,Yes,Yes
+Category,KNN,HT004,Yes,Yes
+Category,KNN,HT005,Yes,Yes
+Category,KNN,HT006,Yes,Yes
+Category,KNN,HT007,Yes,Yes
+Category,KNN,HB001,Unsure,Unsure
+Category,KNN,CP001,Unsure,Yes
+Category,KNN,BN001,Unsure,Yes
+Category,KNN,SC001,Yes,Yes
+Category,KNN,SC002,Yes,Yes
+Category,KNN,BL001,Yes,Yes
+Category,KNN,BL002,Unsure,Unsure
+Category,KNN,SG001,Yes,Yes
+Category,KNN,BR001,Yes,Yes
+Category,KNN,TI001,Yes,Yes
+Category,KNN,BP001,Yes,Yes
+Category,KNN,BP002,Yes,Yes
+Category,KNN,WL001,Yes,Yes
+Category,KNN,SU001,Yes,Yes
+Category,KNN,SU002,Yes,Yes
+Category,KNN,SU003,No,No
+Category,KNN,SU004,No,No
+Category,KNN,SU005,Unsure,Unsure
+Category,Decision tree,TS001,No,No
+Category,Decision tree,TS002,No,No
+Category,Decision tree,TS003,Yes,Yes
+Category,Decision tree,TS004,Yes,Yes
+Category,Decision tree,TS005,Yes,Yes
+Category,Decision tree,TS006,Yes,Yes
+Category,Decision tree,TS007,Yes,Yes
+Category,Decision tree,TS008,No,No
+Category,Decision tree,PL001,Yes,Yes
+Category,Decision tree,PL002,Unsure,Yes
+Category,Decision tree,PL003,Yes,Yes
+Category,Decision tree,PL004,Unsure,No
+Category,Decision tree,PL005,Yes,Yes
+Category,Decision tree,SW001,No,No
+Category,Decision tree,HD001,Yes,Yes
+Category,Decision tree,HD002,Yes,Yes
+Category,Decision tree,ZS001,Yes,Yes
+Category,Decision tree,ZS002,Yes,Yes
+Category,Decision tree,ZS003,Yes,Yes
+Category,Decision tree,KN001,Yes,Yes
+Category,Decision tree,TK001,Unsure,No
+Category,Decision tree,CR001,Yes,Yes
+Category,Decision tree,LS001,Yes,Yes
+Category,Decision tree,LS002,Yes,Yes
+Category,Decision tree,LS003,Yes,Yes
+Category,Decision tree,LS004,Yes,Yes
+Category,Decision tree,LS005,No,No
+Category,Decision tree,LS006,Unsure,No
+Category,Decision tree,SS001,Yes,Yes
+Category,Decision tree,SS002,Yes,Yes
+Category,Decision tree,OS001,Unsure,No
+Category,Decision tree,JR001,Yes,Yes
+Category,Decision tree,JR002,No,No
+Category,Decision tree,JR003,Yes,Yes
+Category,Decision tree,KT001,Yes,Yes
+Category,Decision tree,JN001,Yes,Yes
+Category,Decision tree,JN002,Unsure,Unsure
+Category,Decision tree,JN003,No,No
+Category,Decision tree,JG001,Yes,Yes
+Category,Decision tree,TR001,Unsure,Unsure
+Category,Decision tree,TR002,Unsure,Yes
+Category,Decision tree,SP001,Yes,Yes
+Category,Decision tree,SP002,Yes,Yes
+Category,Decision tree,SP003,Yes,Unsure
+Category,Decision tree,SP004,Yes,Yes
+Category,Decision tree,CS001,Yes,Yes
+Category,Decision tree,CS002,Yes,Yes
+Category,Decision tree,CS003,No,No
+Category,Decision tree,DS001,No,Unsure
+Category,Decision tree,AS001,Yes,Yes
+Category,Decision tree,AS002,Unsure,Unsure
+Category,Decision tree,AS003,Yes,Yes
+Category,Decision tree,BS001,Yes,Yes
+Category,Decision tree,WJ001,Yes,Yes
+Category,Decision tree,DJ001,No,Unsure
+Category,Decision tree,BJ001,Unsure,Yes
+Category,Decision tree,RJ001,Unsure,Unsure
+Category,Decision tree,SN001,No,No
+Category,Decision tree,SN002,Yes,Yes
+Category,Decision tree,RS001,Yes,Yes
+Category,Decision tree,RS002,Yes,Yes
+Category,Decision tree,FS001,Unsure,Yes
+Category,Decision tree,SL001,Yes,Yes
+Category,Decision tree,FB001,Yes,Yes
+Category,Decision tree,ST001,Yes,Yes
+Category,Decision tree,ST002,Yes,Yes
+Category,Decision tree,TT001,Yes,Yes
+Category,Decision tree,PJ001,Unsure,Yes
+Category,Decision tree,PJ002,Unsure,Yes
+Category,Decision tree,HT001,Yes,Yes
+Category,Decision tree,HT002,Yes,Yes
+Category,Decision tree,HT003,Yes,Yes
+Category,Decision tree,HT004,Yes,Yes
+Category,Decision tree,HT005,Yes,Yes
+Category,Decision tree,HT006,Yes,Yes
+Category,Decision tree,HT007,Yes,Yes
+Category,Decision tree,HB001,Unsure,Yes
+Category,Decision tree,CP001,Unsure,Yes
+Category,Decision tree,BN001,Unsure,Yes
+Category,Decision tree,SC001,Yes,Yes
+Category,Decision tree,SC002,Yes,Yes
+Category,Decision tree,BL001,Yes,Yes
+Category,Decision tree,BL002,Unsure,Unsure
+Category,Decision tree,SG001,Yes,Yes
+Category,Decision tree,BR001,Yes,Yes
+Category,Decision tree,TI001,Yes,Yes
+Category,Decision tree,BP001,Yes,Yes
+Category,Decision tree,BP002,Yes,Yes
+Category,Decision tree,WL001,Yes,Yes
+Category,Decision tree,SU001,Yes,Yes
+Category,Decision tree,SU002,Yes,Yes
+Category,Decision tree,SU003,No,No
+Category,Decision tree,SU004,No,No
+Category,Decision tree,SU005,Unsure,Unsure
+Category,Random forest,TS001,No,No
+Category,Random forest,TS002,No,No
+Category,Random forest,TS003,Yes,Yes
+Category,Random forest,TS004,Yes,Yes
+Category,Random forest,TS005,Yes,Yes
+Category,Random forest,TS006,Yes,Yes
+Category,Random forest,TS007,Yes,Yes
+Category,Random forest,TS008,No,No
+Category,Random forest,PL001,Yes,Yes
+Category,Random forest,PL002,Unsure,Yes
+Category,Random forest,PL003,Yes,Yes
+Category,Random forest,PL004,Unsure,No
+Category,Random forest,PL005,Yes,Yes
+Category,Random forest,SW001,No,No
+Category,Random forest,HD001,Yes,Yes
+Category,Random forest,HD002,Yes,Yes
+Category,Random forest,ZS001,Yes,Yes
+Category,Random forest,ZS002,Yes,Yes
+Category,Random forest,ZS003,Yes,Yes
+Category,Random forest,KN001,Yes,Yes
+Category,Random forest,TK001,Unsure,No
+Category,Random forest,CR001,Yes,Yes
+Category,Random forest,LS001,Yes,Yes
+Category,Random forest,LS002,Yes,Yes
+Category,Random forest,LS003,Yes,Yes
+Category,Random forest,LS004,Yes,Yes
+Category,Random forest,LS005,No,No
+Category,Random forest,LS006,Unsure,No
+Category,Random forest,SS001,Yes,Yes
+Category,Random forest,SS002,Yes,Yes
+Category,Random forest,OS001,Unsure,Unsure
+Category,Random forest,JR001,Yes,Yes
+Category,Random forest,JR002,No,No
+Category,Random forest,JR003,Yes,Yes
+Category,Random forest,KT001,Yes,Yes
+Category,Random forest,JN001,Yes,Yes
+Category,Random forest,JN002,Unsure,Unsure
+Category,Random forest,JN003,No,No
+Category,Random forest,JG001,Yes,Yes
+Category,Random forest,TR001,Unsure,Unsure
+Category,Random forest,TR002,Unsure,Unsure
+Category,Random forest,SP001,Yes,Yes
+Category,Random forest,SP002,Yes,Yes
+Category,Random forest,SP003,Yes,Yes
+Category,Random forest,SP004,Yes,Yes
+Category,Random forest,CS001,Yes,Yes
+Category,Random forest,CS002,Yes,Yes
+Category,Random forest,CS003,No,No
+Category,Random forest,DS001,No,Unsure
+Category,Random forest,AS001,Yes,Yes
+Category,Random forest,AS002,Unsure,No
+Category,Random forest,AS003,Yes,Yes
+Category,Random forest,BS001,Yes,Yes
+Category,Random forest,WJ001,Yes,Yes
+Category,Random forest,DJ001,No,Unsure
+Category,Random forest,BJ001,Unsure,Unsure
+Category,Random forest,RJ001,Unsure,Unsure
+Category,Random forest,SN001,No,No
+Category,Random forest,SN002,Yes,Yes
+Category,Random forest,RS001,Yes,Yes
+Category,Random forest,RS002,Yes,Yes
+Category,Random forest,FS001,Unsure,Yes
+Category,Random forest,SL001,Yes,Yes
+Category,Random forest,FB001,Yes,Yes
+Category,Random forest,ST001,Yes,Yes
+Category,Random forest,ST002,Yes,Yes
+Category,Random forest,TT001,Yes,Yes
+Category,Random forest,PJ001,Unsure,Yes
+Category,Random forest,PJ002,Unsure,No
+Category,Random forest,HT001,Yes,No
+Category,Random forest,HT002,Yes,Yes
+Category,Random forest,HT003,Yes,Yes
+Category,Random forest,HT004,Yes,Yes
+Category,Random forest,HT005,Yes,Yes
+Category,Random forest,HT006,Yes,Yes
+Category,Random forest,HT007,Yes,Yes
+Category,Random forest,HB001,Unsure,No
+Category,Random forest,CP001,Unsure,Yes
+Category,Random forest,BN001,Unsure,Yes
+Category,Random forest,SC001,Yes,Yes
+Category,Random forest,SC002,Yes,Yes
+Category,Random forest,BL001,Yes,Yes
+Category,Random forest,BL002,Unsure,Yes
+Category,Random forest,SG001,Yes,Yes
+Category,Random forest,BR001,Yes,Yes
+Category,Random forest,TI001,Yes,Yes
+Category,Random forest,BP001,Yes,Yes
+Category,Random forest,BP002,Yes,Yes
+Category,Random forest,WL001,Yes,Yes
+Category,Random forest,SU001,Yes,Yes
+Category,Random forest,SU002,Yes,Yes
+Category,Random forest,SU003,No,No
+Category,Random forest,SU004,No,No
+Category,Random forest,SU005,Unsure,Unsure
+Rating profile,Majority,TS001,No,Yes
+Rating profile,Majority,TS002,No,Yes
+Rating profile,Majority,TS003,Yes,Yes
+Rating profile,Majority,TS004,Yes,Yes
+Rating profile,Majority,TS005,Yes,Yes
+Rating profile,Majority,TS006,Yes,Yes
+Rating profile,Majority,TS007,Yes,Yes
+Rating profile,Majority,TS008,No,Yes
+Rating profile,Majority,PL001,Yes,Yes
+Rating profile,Majority,PL002,Unsure,Yes
+Rating profile,Majority,PL003,Yes,Yes
+Rating profile,Majority,PL004,Unsure,Yes
+Rating profile,Majority,PL005,Yes,Yes
+Rating profile,Majority,SW001,No,Yes
+Rating profile,Majority,HD001,Yes,Yes
+Rating profile,Majority,HD002,Yes,Yes
+Rating profile,Majority,ZS001,Yes,Yes
+Rating profile,Majority,ZS002,Yes,Yes
+Rating profile,Majority,ZS003,Yes,Yes
+Rating profile,Majority,KN001,Yes,Yes
+Rating profile,Majority,TK001,Unsure,Yes
+Rating profile,Majority,CR001,Yes,Yes
+Rating profile,Majority,LS001,Yes,Yes
+Rating profile,Majority,LS002,Yes,Yes
+Rating profile,Majority,LS003,Yes,Yes
+Rating profile,Majority,LS004,Yes,Yes
+Rating profile,Majority,LS005,No,Yes
+Rating profile,Majority,LS006,Unsure,Yes
+Rating profile,Majority,SS001,Yes,Yes
+Rating profile,Majority,SS002,Yes,Yes
+Rating profile,Majority,OS001,Unsure,Yes
+Rating profile,Majority,JR001,Yes,Yes
+Rating profile,Majority,JR002,No,Yes
+Rating profile,Majority,JR003,Yes,Yes
+Rating profile,Majority,KT001,Yes,Yes
+Rating profile,Majority,JN001,Yes,Yes
+Rating profile,Majority,JN002,Unsure,Yes
+Rating profile,Majority,JN003,No,Yes
+Rating profile,Majority,JG001,Yes,Yes
+Rating profile,Majority,TR001,Unsure,Yes
+Rating profile,Majority,TR002,Unsure,Yes
+Rating profile,Majority,SP001,Yes,Yes
+Rating profile,Majority,SP002,Yes,Yes
+Rating profile,Majority,SP003,Yes,Yes
+Rating profile,Majority,SP004,Yes,Yes
+Rating profile,Majority,CS001,Yes,Yes
+Rating profile,Majority,CS002,Yes,Yes
+Rating profile,Majority,CS003,No,Yes
+Rating profile,Majority,DS001,No,Yes
+Rating profile,Majority,AS001,Yes,Yes
+Rating profile,Majority,AS002,Unsure,Yes
+Rating profile,Majority,AS003,Yes,Yes
+Rating profile,Majority,BS001,Yes,Yes
+Rating profile,Majority,WJ001,Yes,Yes
+Rating profile,Majority,DJ001,No,Yes
+Rating profile,Majority,BJ001,Unsure,Yes
+Rating profile,Majority,RJ001,Unsure,Yes
+Rating profile,Majority,SN001,No,Yes
+Rating profile,Majority,SN002,Yes,Yes
+Rating profile,Majority,RS001,Yes,Yes
+Rating profile,Majority,RS002,Yes,Yes
+Rating profile,Majority,FS001,Unsure,Yes
+Rating profile,Majority,SL001,Yes,Yes
+Rating profile,Majority,FB001,Yes,Yes
+Rating profile,Majority,ST001,Yes,Yes
+Rating profile,Majority,ST002,Yes,Yes
+Rating profile,Majority,TT001,Yes,Yes
+Rating profile,Majority,PJ001,Unsure,Yes
+Rating profile,Majority,PJ002,Unsure,Yes
+Rating profile,Majority,HT001,Yes,Yes
+Rating profile,Majority,HT002,Yes,Yes
+Rating profile,Majority,HT003,Yes,Yes
+Rating profile,Majority,HT004,Yes,Yes
+Rating profile,Majority,HT005,Yes,Yes
+Rating profile,Majority,HT006,Yes,Yes
+Rating profile,Majority,HT007,Yes,Yes
+Rating profile,Majority,HB001,Unsure,Yes
+Rating profile,Majority,CP001,Unsure,Yes
+Rating profile,Majority,BN001,Unsure,Yes
+Rating profile,Majority,SC001,Yes,Yes
+Rating profile,Majority,SC002,Yes,Yes
+Rating profile,Majority,BL001,Yes,Yes
+Rating profile,Majority,BL002,Unsure,Yes
+Rating profile,Majority,SG001,Yes,Yes
+Rating profile,Majority,BR001,Yes,Yes
+Rating profile,Majority,TI001,Yes,Yes
+Rating profile,Majority,BP001,Yes,Yes
+Rating profile,Majority,BP002,Yes,Yes
+Rating profile,Majority,WL001,Yes,Yes
+Rating profile,Majority,SU001,Yes,Yes
+Rating profile,Majority,SU002,Yes,Yes
+Rating profile,Majority,SU003,No,Yes
+Rating profile,Majority,SU004,No,Yes
+Rating profile,Majority,SU005,Unsure,Yes
+Rating profile,Logistic regression,TS001,No,No
+Rating profile,Logistic regression,TS002,No,No
+Rating profile,Logistic regression,TS003,Yes,Yes
+Rating profile,Logistic regression,TS004,Yes,Yes
+Rating profile,Logistic regression,TS005,Yes,Yes
+Rating profile,Logistic regression,TS006,Yes,Yes
+Rating profile,Logistic regression,TS007,Yes,Yes
+Rating profile,Logistic regression,TS008,No,Unsure
+Rating profile,Logistic regression,PL001,Yes,Yes
+Rating profile,Logistic regression,PL002,Unsure,Yes
+Rating profile,Logistic regression,PL003,Yes,Yes
+Rating profile,Logistic regression,PL004,Unsure,Unsure
+Rating profile,Logistic regression,PL005,Yes,Yes
+Rating profile,Logistic regression,SW001,No,No
+Rating profile,Logistic regression,HD001,Yes,Yes
+Rating profile,Logistic regression,HD002,Yes,Yes
+Rating profile,Logistic regression,ZS001,Yes,Yes
+Rating profile,Logistic regression,ZS002,Yes,Yes
+Rating profile,Logistic regression,ZS003,Yes,Yes
+Rating profile,Logistic regression,KN001,Yes,Yes
+Rating profile,Logistic regression,TK001,Unsure,Unsure
+Rating profile,Logistic regression,CR001,Yes,Yes
+Rating profile,Logistic regression,LS001,Yes,Yes
+Rating profile,Logistic regression,LS002,Yes,Yes
+Rating profile,Logistic regression,LS003,Yes,Yes
+Rating profile,Logistic regression,LS004,Yes,Yes
+Rating profile,Logistic regression,LS005,No,No
+Rating profile,Logistic regression,LS006,Unsure,No
+Rating profile,Logistic regression,SS001,Yes,Yes
+Rating profile,Logistic regression,SS002,Yes,Yes
+Rating profile,Logistic regression,OS001,Unsure,No
+Rating profile,Logistic regression,JR001,Yes,Yes
+Rating profile,Logistic regression,JR002,No,No
+Rating profile,Logistic regression,JR003,Yes,Yes
+Rating profile,Logistic regression,KT001,Yes,Yes
+Rating profile,Logistic regression,JN001,Yes,Yes
+Rating profile,Logistic regression,JN002,Unsure,Unsure
+Rating profile,Logistic regression,JN003,No,No
+Rating profile,Logistic regression,JG001,Yes,Yes
+Rating profile,Logistic regression,TR001,Unsure,Unsure
+Rating profile,Logistic regression,TR002,Unsure,Unsure
+Rating profile,Logistic regression,SP001,Yes,Yes
+Rating profile,Logistic regression,SP002,Yes,Yes
+Rating profile,Logistic regression,SP003,Yes,Yes
+Rating profile,Logistic regression,SP004,Yes,Yes
+Rating profile,Logistic regression,CS001,Yes,Yes
+Rating profile,Logistic regression,CS002,Yes,Yes
+Rating profile,Logistic regression,CS003,No,No
+Rating profile,Logistic regression,DS001,No,Unsure
+Rating profile,Logistic regression,AS001,Yes,Yes
+Rating profile,Logistic regression,AS002,Unsure,Unsure
+Rating profile,Logistic regression,AS003,Yes,Yes
+Rating profile,Logistic regression,BS001,Yes,Yes
+Rating profile,Logistic regression,WJ001,Yes,Yes
+Rating profile,Logistic regression,DJ001,No,Unsure
+Rating profile,Logistic regression,BJ001,Unsure,Unsure
+Rating profile,Logistic regression,RJ001,Unsure,Unsure
+Rating profile,Logistic regression,SN001,No,No
+Rating profile,Logistic regression,SN002,Yes,Yes
+Rating profile,Logistic regression,RS001,Yes,Yes
+Rating profile,Logistic regression,RS002,Yes,Yes
+Rating profile,Logistic regression,FS001,Unsure,Yes
+Rating profile,Logistic regression,SL001,Yes,Yes
+Rating profile,Logistic regression,FB001,Yes,Yes
+Rating profile,Logistic regression,ST001,Yes,Yes
+Rating profile,Logistic regression,ST002,Yes,Yes
+Rating profile,Logistic regression,TT001,Yes,Yes
+Rating profile,Logistic regression,PJ001,Unsure,Yes
+Rating profile,Logistic regression,PJ002,Unsure,Unsure
+Rating profile,Logistic regression,HT001,Yes,Unsure
+Rating profile,Logistic regression,HT002,Yes,Yes
+Rating profile,Logistic regression,HT003,Yes,Yes
+Rating profile,Logistic regression,HT004,Yes,Yes
+Rating profile,Logistic regression,HT005,Yes,Yes
+Rating profile,Logistic regression,HT006,Yes,Yes
+Rating profile,Logistic regression,HT007,Yes,Yes
+Rating profile,Logistic regression,HB001,Unsure,Unsure
+Rating profile,Logistic regression,CP001,Unsure,Yes
+Rating profile,Logistic regression,BN001,Unsure,Yes
+Rating profile,Logistic regression,SC001,Yes,Yes
+Rating profile,Logistic regression,SC002,Yes,Yes
+Rating profile,Logistic regression,BL001,Yes,Yes
+Rating profile,Logistic regression,BL002,Unsure,Unsure
+Rating profile,Logistic regression,SG001,Yes,Yes
+Rating profile,Logistic regression,BR001,Yes,Yes
+Rating profile,Logistic regression,TI001,Yes,Yes
+Rating profile,Logistic regression,BP001,Yes,Yes
+Rating profile,Logistic regression,BP002,Yes,Yes
+Rating profile,Logistic regression,WL001,Yes,Yes
+Rating profile,Logistic regression,SU001,Yes,Yes
+Rating profile,Logistic regression,SU002,Yes,Yes
+Rating profile,Logistic regression,SU003,No,No
+Rating profile,Logistic regression,SU004,No,No
+Rating profile,Logistic regression,SU005,Unsure,Yes
+Rating profile,KNN,TS001,No,No
+Rating profile,KNN,TS002,No,No
+Rating profile,KNN,TS003,Yes,Yes
+Rating profile,KNN,TS004,Yes,Yes
+Rating profile,KNN,TS005,Yes,Yes
+Rating profile,KNN,TS006,Yes,Yes
+Rating profile,KNN,TS007,Yes,Yes
+Rating profile,KNN,TS008,No,Unsure
+Rating profile,KNN,PL001,Yes,Yes
+Rating profile,KNN,PL002,Unsure,Yes
+Rating profile,KNN,PL003,Yes,Yes
+Rating profile,KNN,PL004,Unsure,Unsure
+Rating profile,KNN,PL005,Yes,Yes
+Rating profile,KNN,SW001,No,No
+Rating profile,KNN,HD001,Yes,Yes
+Rating profile,KNN,HD002,Yes,Yes
+Rating profile,KNN,ZS001,Yes,Yes
+Rating profile,KNN,ZS002,Yes,Yes
+Rating profile,KNN,ZS003,Yes,Yes
+Rating profile,KNN,KN001,Yes,Yes
+Rating profile,KNN,TK001,Unsure,Unsure
+Rating profile,KNN,CR001,Yes,Yes
+Rating profile,KNN,LS001,Yes,Yes
+Rating profile,KNN,LS002,Yes,Yes
+Rating profile,KNN,LS003,Yes,Yes
+Rating profile,KNN,LS004,Yes,Yes
+Rating profile,KNN,LS005,No,No
+Rating profile,KNN,LS006,Unsure,No
+Rating profile,KNN,SS001,Yes,Yes
+Rating profile,KNN,SS002,Yes,Yes
+Rating profile,KNN,OS001,Unsure,No
+Rating profile,KNN,JR001,Yes,Yes
+Rating profile,KNN,JR002,No,No
+Rating profile,KNN,JR003,Yes,Yes
+Rating profile,KNN,KT001,Yes,Yes
+Rating profile,KNN,JN001,Yes,Yes
+Rating profile,KNN,JN002,Unsure,Unsure
+Rating profile,KNN,JN003,No,Unsure
+Rating profile,KNN,JG001,Yes,Yes
+Rating profile,KNN,TR001,Unsure,No
+Rating profile,KNN,TR002,Unsure,Unsure
+Rating profile,KNN,SP001,Yes,Yes
+Rating profile,KNN,SP002,Yes,Yes
+Rating profile,KNN,SP003,Yes,Yes
+Rating profile,KNN,SP004,Yes,Yes
+Rating profile,KNN,CS001,Yes,Yes
+Rating profile,KNN,CS002,Yes,Yes
+Rating profile,KNN,CS003,No,No
+Rating profile,KNN,DS001,No,Unsure
+Rating profile,KNN,AS001,Yes,Yes
+Rating profile,KNN,AS002,Unsure,Unsure
+Rating profile,KNN,AS003,Yes,Yes
+Rating profile,KNN,BS001,Yes,Yes
+Rating profile,KNN,WJ001,Yes,Yes
+Rating profile,KNN,DJ001,No,Unsure
+Rating profile,KNN,BJ001,Unsure,Unsure
+Rating profile,KNN,RJ001,Unsure,No
+Rating profile,KNN,SN001,No,Unsure
+Rating profile,KNN,SN002,Yes,Yes
+Rating profile,KNN,RS001,Yes,Yes
+Rating profile,KNN,RS002,Yes,Yes
+Rating profile,KNN,FS001,Unsure,Yes
+Rating profile,KNN,SL001,Yes,Yes
+Rating profile,KNN,FB001,Yes,Yes
+Rating profile,KNN,ST001,Yes,Yes
+Rating profile,KNN,ST002,Yes,Yes
+Rating profile,KNN,TT001,Yes,Yes
+Rating profile,KNN,PJ001,Unsure,Yes
+Rating profile,KNN,PJ002,Unsure,Yes
+Rating profile,KNN,HT001,Yes,Unsure
+Rating profile,KNN,HT002,Yes,Yes
+Rating profile,KNN,HT003,Yes,Yes
+Rating profile,KNN,HT004,Yes,Yes
+Rating profile,KNN,HT005,Yes,Yes
+Rating profile,KNN,HT006,Yes,Yes
+Rating profile,KNN,HT007,Yes,Yes
+Rating profile,KNN,HB001,Unsure,Unsure
+Rating profile,KNN,CP001,Unsure,Yes
+Rating profile,KNN,BN001,Unsure,Yes
+Rating profile,KNN,SC001,Yes,Yes
+Rating profile,KNN,SC002,Yes,Yes
+Rating profile,KNN,BL001,Yes,Yes
+Rating profile,KNN,BL002,Unsure,Unsure
+Rating profile,KNN,SG001,Yes,Yes
+Rating profile,KNN,BR001,Yes,Yes
+Rating profile,KNN,TI001,Yes,Yes
+Rating profile,KNN,BP001,Yes,Yes
+Rating profile,KNN,BP002,Yes,Yes
+Rating profile,KNN,WL001,Yes,Yes
+Rating profile,KNN,SU001,Yes,Yes
+Rating profile,KNN,SU002,Yes,Yes
+Rating profile,KNN,SU003,No,Unsure
+Rating profile,KNN,SU004,No,No
+Rating profile,KNN,SU005,Unsure,Unsure
+Rating profile,Decision tree,TS001,No,No
+Rating profile,Decision tree,TS002,No,No
+Rating profile,Decision tree,TS003,Yes,Yes
+Rating profile,Decision tree,TS004,Yes,Yes
+Rating profile,Decision tree,TS005,Yes,Yes
+Rating profile,Decision tree,TS006,Yes,Yes
+Rating profile,Decision tree,TS007,Yes,Yes
+Rating profile,Decision tree,TS008,No,Unsure
+Rating profile,Decision tree,PL001,Yes,Yes
+Rating profile,Decision tree,PL002,Unsure,Yes
+Rating profile,Decision tree,PL003,Yes,Unsure
+Rating profile,Decision tree,PL004,Unsure,Unsure
+Rating profile,Decision tree,PL005,Yes,Yes
+Rating profile,Decision tree,SW001,No,Unsure
+Rating profile,Decision tree,HD001,Yes,Yes
+Rating profile,Decision tree,HD002,Yes,Yes
+Rating profile,Decision tree,ZS001,Yes,Yes
+Rating profile,Decision tree,ZS002,Yes,Yes
+Rating profile,Decision tree,ZS003,Yes,Yes
+Rating profile,Decision tree,KN001,Yes,Yes
+Rating profile,Decision tree,TK001,Unsure,Unsure
+Rating profile,Decision tree,CR001,Yes,Yes
+Rating profile,Decision tree,LS001,Yes,Yes
+Rating profile,Decision tree,LS002,Yes,Yes
+Rating profile,Decision tree,LS003,Yes,Yes
+Rating profile,Decision tree,LS004,Yes,Yes
+Rating profile,Decision tree,LS005,No,No
+Rating profile,Decision tree,LS006,Unsure,Unsure
+Rating profile,Decision tree,SS001,Yes,Yes
+Rating profile,Decision tree,SS002,Yes,Yes
+Rating profile,Decision tree,OS001,Unsure,Unsure
+Rating profile,Decision tree,JR001,Yes,Unsure
+Rating profile,Decision tree,JR002,No,No
+Rating profile,Decision tree,JR003,Yes,Yes
+Rating profile,Decision tree,KT001,Yes,Yes
+Rating profile,Decision tree,JN001,Yes,Yes
+Rating profile,Decision tree,JN002,Unsure,Unsure
+Rating profile,Decision tree,JN003,No,No
+Rating profile,Decision tree,JG001,Yes,Yes
+Rating profile,Decision tree,TR001,Unsure,Unsure
+Rating profile,Decision tree,TR002,Unsure,Yes
+Rating profile,Decision tree,SP001,Yes,Yes
+Rating profile,Decision tree,SP002,Yes,Yes
+Rating profile,Decision tree,SP003,Yes,Unsure
+Rating profile,Decision tree,SP004,Yes,Unsure
+Rating profile,Decision tree,CS001,Yes,Yes
+Rating profile,Decision tree,CS002,Yes,Yes
+Rating profile,Decision tree,CS003,No,No
+Rating profile,Decision tree,DS001,No,Unsure
+Rating profile,Decision tree,AS001,Yes,Yes
+Rating profile,Decision tree,AS002,Unsure,Unsure
+Rating profile,Decision tree,AS003,Yes,Yes
+Rating profile,Decision tree,BS001,Yes,Yes
+Rating profile,Decision tree,WJ001,Yes,Yes
+Rating profile,Decision tree,DJ001,No,Unsure
+Rating profile,Decision tree,BJ001,Unsure,Yes
+Rating profile,Decision tree,RJ001,Unsure,Unsure
+Rating profile,Decision tree,SN001,No,No
+Rating profile,Decision tree,SN002,Yes,Yes
+Rating profile,Decision tree,RS001,Yes,Yes
+Rating profile,Decision tree,RS002,Yes,Yes
+Rating profile,Decision tree,FS001,Unsure,Yes
+Rating profile,Decision tree,SL001,Yes,Yes
+Rating profile,Decision tree,FB001,Yes,Unsure
+Rating profile,Decision tree,ST001,Yes,Yes
+Rating profile,Decision tree,ST002,Yes,Yes
+Rating profile,Decision tree,TT001,Yes,Unsure
+Rating profile,Decision tree,PJ001,Unsure,Yes
+Rating profile,Decision tree,PJ002,Unsure,Unsure
+Rating profile,Decision tree,HT001,Yes,Yes
+Rating profile,Decision tree,HT002,Yes,Yes
+Rating profile,Decision tree,HT003,Yes,Yes
+Rating profile,Decision tree,HT004,Yes,Yes
+Rating profile,Decision tree,HT005,Yes,Yes
+Rating profile,Decision tree,HT006,Yes,Yes
+Rating profile,Decision tree,HT007,Yes,Yes
+Rating profile,Decision tree,HB001,Unsure,Yes
+Rating profile,Decision tree,CP001,Unsure,Yes
+Rating profile,Decision tree,BN001,Unsure,Yes
+Rating profile,Decision tree,SC001,Yes,Yes
+Rating profile,Decision tree,SC002,Yes,Yes
+Rating profile,Decision tree,BL001,Yes,Yes
+Rating profile,Decision tree,BL002,Unsure,Unsure
+Rating profile,Decision tree,SG001,Yes,Yes
+Rating profile,Decision tree,BR001,Yes,Yes
+Rating profile,Decision tree,TI001,Yes,Unsure
+Rating profile,Decision tree,BP001,Yes,Yes
+Rating profile,Decision tree,BP002,Yes,Yes
+Rating profile,Decision tree,WL001,Yes,Yes
+Rating profile,Decision tree,SU001,Yes,Yes
+Rating profile,Decision tree,SU002,Yes,Unsure
+Rating profile,Decision tree,SU003,No,No
+Rating profile,Decision tree,SU004,No,No
+Rating profile,Decision tree,SU005,Unsure,Yes
+Rating profile,Random forest,TS001,No,No
+Rating profile,Random forest,TS002,No,No
+Rating profile,Random forest,TS003,Yes,Yes
+Rating profile,Random forest,TS004,Yes,Yes
+Rating profile,Random forest,TS005,Yes,Yes
+Rating profile,Random forest,TS006,Yes,Yes
+Rating profile,Random forest,TS007,Yes,Yes
+Rating profile,Random forest,TS008,No,Unsure
+Rating profile,Random forest,PL001,Yes,Yes
+Rating profile,Random forest,PL002,Unsure,Yes
+Rating profile,Random forest,PL003,Yes,Unsure
+Rating profile,Random forest,PL004,Unsure,Unsure
+Rating profile,Random forest,PL005,Yes,Yes
+Rating profile,Random forest,SW001,No,Unsure
+Rating profile,Random forest,HD001,Yes,Yes
+Rating profile,Random forest,HD002,Yes,Yes
+Rating profile,Random forest,ZS001,Yes,Yes
+Rating profile,Random forest,ZS002,Yes,Yes
+Rating profile,Random forest,ZS003,Yes,Yes
+Rating profile,Random forest,KN001,Yes,Yes
+Rating profile,Random forest,TK001,Unsure,Unsure
+Rating profile,Random forest,CR001,Yes,Yes
+Rating profile,Random forest,LS001,Yes,Yes
+Rating profile,Random forest,LS002,Yes,Yes
+Rating profile,Random forest,LS003,Yes,Yes
+Rating profile,Random forest,LS004,Yes,Yes
+Rating profile,Random forest,LS005,No,No
+Rating profile,Random forest,LS006,Unsure,No
+Rating profile,Random forest,SS001,Yes,Yes
+Rating profile,Random forest,SS002,Yes,Yes
+Rating profile,Random forest,OS001,Unsure,No
+Rating profile,Random forest,JR001,Yes,Unsure
+Rating profile,Random forest,JR002,No,No
+Rating profile,Random forest,JR003,Yes,Yes
+Rating profile,Random forest,KT001,Yes,Yes
+Rating profile,Random forest,JN001,Yes,Yes
+Rating profile,Random forest,JN002,Unsure,Unsure
+Rating profile,Random forest,JN003,No,No
+Rating profile,Random forest,JG001,Yes,Yes
+Rating profile,Random forest,TR001,Unsure,Unsure
+Rating profile,Random forest,TR002,Unsure,Unsure
+Rating profile,Random forest,SP001,Yes,Yes
+Rating profile,Random forest,SP002,Yes,Yes
+Rating profile,Random forest,SP003,Yes,Unsure
+Rating profile,Random forest,SP004,Yes,Unsure
+Rating profile,Random forest,CS001,Yes,Yes
+Rating profile,Random forest,CS002,Yes,Yes
+Rating profile,Random forest,CS003,No,No
+Rating profile,Random forest,DS001,No,Unsure
+Rating profile,Random forest,AS001,Yes,Yes
+Rating profile,Random forest,AS002,Unsure,Unsure
+Rating profile,Random forest,AS003,Yes,Yes
+Rating profile,Random forest,BS001,Yes,Yes
+Rating profile,Random forest,WJ001,Yes,Yes
+Rating profile,Random forest,DJ001,No,Unsure
+Rating profile,Random forest,BJ001,Unsure,Unsure
+Rating profile,Random forest,RJ001,Unsure,Unsure
+Rating profile,Random forest,SN001,No,No
+Rating profile,Random forest,SN002,Yes,Yes
+Rating profile,Random forest,RS001,Yes,Yes
+Rating profile,Random forest,RS002,Yes,Yes
+Rating profile,Random forest,FS001,Unsure,Yes
+Rating profile,Random forest,SL001,Yes,Yes
+Rating profile,Random forest,FB001,Yes,Unsure
+Rating profile,Random forest,ST001,Yes,Yes
+Rating profile,Random forest,ST002,Yes,Yes
+Rating profile,Random forest,TT001,Yes,Unsure
+Rating profile,Random forest,PJ001,Unsure,Yes
+Rating profile,Random forest,PJ002,Unsure,Yes
+Rating profile,Random forest,HT001,Yes,Unsure
+Rating profile,Random forest,HT002,Yes,Yes
+Rating profile,Random forest,HT003,Yes,Yes
+Rating profile,Random forest,HT004,Yes,Yes
+Rating profile,Random forest,HT005,Yes,Yes
+Rating profile,Random forest,HT006,Yes,Yes
+Rating profile,Random forest,HT007,Yes,Yes
+Rating profile,Random forest,HB001,Unsure,Unsure
+Rating profile,Random forest,CP001,Unsure,Yes
+Rating profile,Random forest,BN001,Unsure,Yes
+Rating profile,Random forest,SC001,Yes,Yes
+Rating profile,Random forest,SC002,Yes,Yes
+Rating profile,Random forest,BL001,Yes,Yes
+Rating profile,Random forest,BL002,Unsure,Yes
+Rating profile,Random forest,SG001,Yes,Yes
+Rating profile,Random forest,BR001,Yes,Yes
+Rating profile,Random forest,TI001,Yes,Unsure
+Rating profile,Random forest,BP001,Yes,Yes
+Rating profile,Random forest,BP002,Yes,Yes
+Rating profile,Random forest,WL001,Yes,Yes
+Rating profile,Random forest,SU001,Yes,Yes
+Rating profile,Random forest,SU002,Yes,Unsure
+Rating profile,Random forest,SU003,No,No
+Rating profile,Random forest,SU004,No,No
+Rating profile,Random forest,SU005,Unsure,Unsure
+Purchased only,Majority,TS001,No,Yes
+Purchased only,Majority,TS002,No,Yes
+Purchased only,Majority,TS003,Yes,Yes
+Purchased only,Majority,TS004,Yes,Yes
+Purchased only,Majority,TS005,Yes,Yes
+Purchased only,Majority,TS006,Yes,Yes
+Purchased only,Majority,TS007,Yes,Yes
+Purchased only,Majority,TS008,No,Yes
+Purchased only,Majority,PL001,Yes,Yes
+Purchased only,Majority,PL002,Unsure,Yes
+Purchased only,Majority,PL003,Yes,Yes
+Purchased only,Majority,PL004,Unsure,Yes
+Purchased only,Majority,PL005,Yes,Yes
+Purchased only,Majority,SW001,No,Yes
+Purchased only,Majority,HD001,Yes,Yes
+Purchased only,Majority,HD002,Yes,Yes
+Purchased only,Majority,ZS001,Yes,Yes
+Purchased only,Majority,ZS002,Yes,Yes
+Purchased only,Majority,ZS003,Yes,Yes
+Purchased only,Majority,KN001,Yes,Yes
+Purchased only,Majority,TK001,Unsure,Yes
+Purchased only,Majority,CR001,Yes,Yes
+Purchased only,Majority,LS001,Yes,Yes
+Purchased only,Majority,LS002,Yes,Yes
+Purchased only,Majority,LS003,Yes,Yes
+Purchased only,Majority,LS004,Yes,Yes
+Purchased only,Majority,LS005,No,Yes
+Purchased only,Majority,LS006,Unsure,Yes
+Purchased only,Majority,SS001,Yes,Yes
+Purchased only,Majority,SS002,Yes,Yes
+Purchased only,Majority,OS001,Unsure,Yes
+Purchased only,Majority,JR001,Yes,Yes
+Purchased only,Majority,JR002,No,Yes
+Purchased only,Majority,KT001,Yes,Yes
+Purchased only,Majority,JN001,Yes,Yes
+Purchased only,Majority,JN002,Unsure,Yes
+Purchased only,Majority,JN003,No,Yes
+Purchased only,Majority,JG001,Yes,Yes
+Purchased only,Majority,TR001,Unsure,Yes
+Purchased only,Majority,TR002,Unsure,Yes
+Purchased only,Majority,SP001,Yes,Yes
+Purchased only,Majority,SP002,Yes,Yes
+Purchased only,Majority,SP003,Yes,Yes
+Purchased only,Majority,SP004,Yes,Yes
+Purchased only,Majority,CS001,Yes,Yes
+Purchased only,Majority,CS002,Yes,Yes
+Purchased only,Majority,CS003,No,Yes
+Purchased only,Majority,DS001,No,Yes
+Purchased only,Majority,AS001,Yes,Yes
+Purchased only,Majority,AS002,Unsure,Yes
+Purchased only,Majority,BS001,Yes,Yes
+Purchased only,Majority,WJ001,Yes,Yes
+Purchased only,Majority,RJ001,Unsure,Yes
+Purchased only,Majority,SN001,No,Yes
+Purchased only,Majority,SN002,Yes,Yes
+Purchased only,Majority,RS001,Yes,Yes
+Purchased only,Majority,RS002,Yes,Yes
+Purchased only,Majority,FS001,Unsure,Yes
+Purchased only,Majority,SL001,Yes,Yes
+Purchased only,Majority,FB001,Yes,Yes
+Purchased only,Majority,ST001,Yes,Yes
+Purchased only,Majority,ST002,Yes,Yes
+Purchased only,Majority,TT001,Yes,Yes
+Purchased only,Majority,PJ001,Unsure,Yes
+Purchased only,Majority,PJ002,Unsure,Yes
+Purchased only,Majority,HT001,Yes,Yes
+Purchased only,Majority,HT002,Yes,Yes
+Purchased only,Majority,HT003,Yes,Yes
+Purchased only,Majority,HT004,Yes,Yes
+Purchased only,Majority,HT005,Yes,Yes
+Purchased only,Majority,HT006,Yes,Yes
+Purchased only,Majority,HT007,Yes,Yes
+Purchased only,Majority,HB001,Unsure,Yes
+Purchased only,Majority,CP001,Unsure,Yes
+Purchased only,Majority,BN001,Unsure,Yes
+Purchased only,Majority,SC002,Yes,Yes
+Purchased only,Majority,BL001,Yes,Yes
+Purchased only,Majority,BL002,Unsure,Yes
+Purchased only,Majority,SG001,Yes,Yes
+Purchased only,Majority,BR001,Yes,Yes
+Purchased only,Majority,TI001,Yes,Yes
+Purchased only,Majority,BP001,Yes,Yes
+Purchased only,Majority,BP002,Yes,Yes
+Purchased only,Majority,WL001,Yes,Yes
+Purchased only,Majority,SU001,Yes,Yes
+Purchased only,Majority,SU002,Yes,Yes
+Purchased only,Majority,SU003,No,Yes
+Purchased only,Majority,SU004,No,Yes
+Purchased only,Majority,SU005,Unsure,Yes
+Purchased only,Logistic regression,TS001,No,No
+Purchased only,Logistic regression,TS002,No,No
+Purchased only,Logistic regression,TS003,Yes,Yes
+Purchased only,Logistic regression,TS004,Yes,Yes
+Purchased only,Logistic regression,TS005,Yes,Yes
+Purchased only,Logistic regression,TS006,Yes,Yes
+Purchased only,Logistic regression,TS007,Yes,Yes
+Purchased only,Logistic regression,TS008,No,Unsure
+Purchased only,Logistic regression,PL001,Yes,Yes
+Purchased only,Logistic regression,PL002,Unsure,Yes
+Purchased only,Logistic regression,PL003,Yes,Yes
+Purchased only,Logistic regression,PL004,Unsure,No
+Purchased only,Logistic regression,PL005,Yes,Yes
+Purchased only,Logistic regression,SW001,No,No
+Purchased only,Logistic regression,HD001,Yes,Yes
+Purchased only,Logistic regression,HD002,Yes,Yes
+Purchased only,Logistic regression,ZS001,Yes,Yes
+Purchased only,Logistic regression,ZS002,Yes,Yes
+Purchased only,Logistic regression,ZS003,Yes,Yes
+Purchased only,Logistic regression,KN001,Yes,Yes
+Purchased only,Logistic regression,TK001,Unsure,Unsure
+Purchased only,Logistic regression,CR001,Yes,Yes
+Purchased only,Logistic regression,LS001,Yes,Yes
+Purchased only,Logistic regression,LS002,Yes,Yes
+Purchased only,Logistic regression,LS003,Yes,Yes
+Purchased only,Logistic regression,LS004,Yes,Yes
+Purchased only,Logistic regression,LS005,No,No
+Purchased only,Logistic regression,LS006,Unsure,No
+Purchased only,Logistic regression,SS001,Yes,Yes
+Purchased only,Logistic regression,SS002,Yes,Yes
+Purchased only,Logistic regression,OS001,Unsure,No
+Purchased only,Logistic regression,JR001,Yes,Yes
+Purchased only,Logistic regression,JR002,No,No
+Purchased only,Logistic regression,KT001,Yes,Yes
+Purchased only,Logistic regression,JN001,Yes,Yes
+Purchased only,Logistic regression,JN002,Unsure,Unsure
+Purchased only,Logistic regression,JN003,No,No
+Purchased only,Logistic regression,JG001,Yes,Yes
+Purchased only,Logistic regression,TR001,Unsure,Unsure
+Purchased only,Logistic regression,TR002,Unsure,Unsure
+Purchased only,Logistic regression,SP001,Yes,Yes
+Purchased only,Logistic regression,SP002,Yes,Yes
+Purchased only,Logistic regression,SP003,Yes,Yes
+Purchased only,Logistic regression,SP004,Yes,Yes
+Purchased only,Logistic regression,CS001,Yes,Yes
+Purchased only,Logistic regression,CS002,Yes,Yes
+Purchased only,Logistic regression,CS003,No,No
+Purchased only,Logistic regression,DS001,No,Unsure
+Purchased only,Logistic regression,AS001,Yes,Yes
+Purchased only,Logistic regression,AS002,Unsure,Unsure
+Purchased only,Logistic regression,BS001,Yes,Yes
+Purchased only,Logistic regression,WJ001,Yes,Yes
+Purchased only,Logistic regression,RJ001,Unsure,Unsure
+Purchased only,Logistic regression,SN001,No,No
+Purchased only,Logistic regression,SN002,Yes,Yes
+Purchased only,Logistic regression,RS001,Yes,Yes
+Purchased only,Logistic regression,RS002,Yes,Yes
+Purchased only,Logistic regression,FS001,Unsure,Yes
+Purchased only,Logistic regression,SL001,Yes,Yes
+Purchased only,Logistic regression,FB001,Yes,Yes
+Purchased only,Logistic regression,ST001,Yes,Yes
+Purchased only,Logistic regression,ST002,Yes,Yes
+Purchased only,Logistic regression,TT001,Yes,Unsure
+Purchased only,Logistic regression,PJ001,Unsure,Unsure
+Purchased only,Logistic regression,PJ002,Unsure,Unsure
+Purchased only,Logistic regression,HT001,Yes,Unsure
+Purchased only,Logistic regression,HT002,Yes,Yes
+Purchased only,Logistic regression,HT003,Yes,Yes
+Purchased only,Logistic regression,HT004,Yes,Yes
+Purchased only,Logistic regression,HT005,Yes,Yes
+Purchased only,Logistic regression,HT006,Yes,Yes
+Purchased only,Logistic regression,HT007,Yes,Yes
+Purchased only,Logistic regression,HB001,Unsure,Unsure
+Purchased only,Logistic regression,CP001,Unsure,Yes
+Purchased only,Logistic regression,BN001,Unsure,Yes
+Purchased only,Logistic regression,SC002,Yes,Yes
+Purchased only,Logistic regression,BL001,Yes,Yes
+Purchased only,Logistic regression,BL002,Unsure,Yes
+Purchased only,Logistic regression,SG001,Yes,Yes
+Purchased only,Logistic regression,BR001,Yes,Yes
+Purchased only,Logistic regression,TI001,Yes,Yes
+Purchased only,Logistic regression,BP001,Yes,Yes
+Purchased only,Logistic regression,BP002,Yes,Yes
+Purchased only,Logistic regression,WL001,Yes,Yes
+Purchased only,Logistic regression,SU001,Yes,Yes
+Purchased only,Logistic regression,SU002,Yes,Yes
+Purchased only,Logistic regression,SU003,No,No
+Purchased only,Logistic regression,SU004,No,No
+Purchased only,Logistic regression,SU005,Unsure,Yes
+Purchased only,KNN,TS001,No,No
+Purchased only,KNN,TS002,No,No
+Purchased only,KNN,TS003,Yes,Yes
+Purchased only,KNN,TS004,Yes,Yes
+Purchased only,KNN,TS005,Yes,Yes
+Purchased only,KNN,TS006,Yes,Yes
+Purchased only,KNN,TS007,Yes,Yes
+Purchased only,KNN,TS008,No,Unsure
+Purchased only,KNN,PL001,Yes,Yes
+Purchased only,KNN,PL002,Unsure,Yes
+Purchased only,KNN,PL003,Yes,Yes
+Purchased only,KNN,PL004,Unsure,No
+Purchased only,KNN,PL005,Yes,Yes
+Purchased only,KNN,SW001,No,No
+Purchased only,KNN,HD001,Yes,Yes
+Purchased only,KNN,HD002,Yes,Yes
+Purchased only,KNN,ZS001,Yes,Yes
+Purchased only,KNN,ZS002,Yes,Yes
+Purchased only,KNN,ZS003,Yes,Yes
+Purchased only,KNN,KN001,Yes,Yes
+Purchased only,KNN,TK001,Unsure,Unsure
+Purchased only,KNN,CR001,Yes,Yes
+Purchased only,KNN,LS001,Yes,Yes
+Purchased only,KNN,LS002,Yes,Yes
+Purchased only,KNN,LS003,Yes,Yes
+Purchased only,KNN,LS004,Yes,Yes
+Purchased only,KNN,LS005,No,No
+Purchased only,KNN,LS006,Unsure,No
+Purchased only,KNN,SS001,Yes,Yes
+Purchased only,KNN,SS002,Yes,Yes
+Purchased only,KNN,OS001,Unsure,No
+Purchased only,KNN,JR001,Yes,Yes
+Purchased only,KNN,JR002,No,No
+Purchased only,KNN,KT001,Yes,Yes
+Purchased only,KNN,JN001,Yes,Yes
+Purchased only,KNN,JN002,Unsure,Unsure
+Purchased only,KNN,JN003,No,No
+Purchased only,KNN,JG001,Yes,Yes
+Purchased only,KNN,TR001,Unsure,Unsure
+Purchased only,KNN,TR002,Unsure,Yes
+Purchased only,KNN,SP001,Yes,Yes
+Purchased only,KNN,SP002,Yes,Yes
+Purchased only,KNN,SP003,Yes,Yes
+Purchased only,KNN,SP004,Yes,Yes
+Purchased only,KNN,CS001,Yes,Yes
+Purchased only,KNN,CS002,Yes,Yes
+Purchased only,KNN,CS003,No,No
+Purchased only,KNN,DS001,No,Unsure
+Purchased only,KNN,AS001,Yes,Yes
+Purchased only,KNN,AS002,Unsure,Unsure
+Purchased only,KNN,BS001,Yes,Yes
+Purchased only,KNN,WJ001,Yes,Yes
+Purchased only,KNN,RJ001,Unsure,Unsure
+Purchased only,KNN,SN001,No,No
+Purchased only,KNN,SN002,Yes,Yes
+Purchased only,KNN,RS001,Yes,Yes
+Purchased only,KNN,RS002,Yes,Yes
+Purchased only,KNN,FS001,Unsure,Yes
+Purchased only,KNN,SL001,Yes,Yes
+Purchased only,KNN,FB001,Yes,Yes
+Purchased only,KNN,ST001,Yes,Yes
+Purchased only,KNN,ST002,Yes,Yes
+Purchased only,KNN,TT001,Yes,Yes
+Purchased only,KNN,PJ001,Unsure,Unsure
+Purchased only,KNN,PJ002,Unsure,No
+Purchased only,KNN,HT001,Yes,Unsure
+Purchased only,KNN,HT002,Yes,Yes
+Purchased only,KNN,HT003,Yes,Yes
+Purchased only,KNN,HT004,Yes,Yes
+Purchased only,KNN,HT005,Yes,Yes
+Purchased only,KNN,HT006,Yes,Yes
+Purchased only,KNN,HT007,Yes,Yes
+Purchased only,KNN,HB001,Unsure,Unsure
+Purchased only,KNN,CP001,Unsure,Yes
+Purchased only,KNN,BN001,Unsure,Yes
+Purchased only,KNN,SC002,Yes,Yes
+Purchased only,KNN,BL001,Yes,Yes
+Purchased only,KNN,BL002,Unsure,Unsure
+Purchased only,KNN,SG001,Yes,Yes
+Purchased only,KNN,BR001,Yes,Yes
+Purchased only,KNN,TI001,Yes,Yes
+Purchased only,KNN,BP001,Yes,Yes
+Purchased only,KNN,BP002,Yes,Yes
+Purchased only,KNN,WL001,Yes,Yes
+Purchased only,KNN,SU001,Yes,Yes
+Purchased only,KNN,SU002,Yes,Yes
+Purchased only,KNN,SU003,No,No
+Purchased only,KNN,SU004,No,No
+Purchased only,KNN,SU005,Unsure,Unsure
+Purchased only,Decision tree,TS001,No,No
+Purchased only,Decision tree,TS002,No,No
+Purchased only,Decision tree,TS003,Yes,Yes
+Purchased only,Decision tree,TS004,Yes,Yes
+Purchased only,Decision tree,TS005,Yes,Yes
+Purchased only,Decision tree,TS006,Yes,Yes
+Purchased only,Decision tree,TS007,Yes,Unsure
+Purchased only,Decision tree,TS008,No,Unsure
+Purchased only,Decision tree,PL001,Yes,Yes
+Purchased only,Decision tree,PL002,Unsure,Unsure
+Purchased only,Decision tree,PL003,Yes,Yes
+Purchased only,Decision tree,PL004,Unsure,Unsure
+Purchased only,Decision tree,PL005,Yes,Yes
+Purchased only,Decision tree,SW001,No,Unsure
+Purchased only,Decision tree,HD001,Yes,Yes
+Purchased only,Decision tree,HD002,Yes,Unsure
+Purchased only,Decision tree,ZS001,Yes,Yes
+Purchased only,Decision tree,ZS002,Yes,Yes
+Purchased only,Decision tree,ZS003,Yes,Yes
+Purchased only,Decision tree,KN001,Yes,Yes
+Purchased only,Decision tree,TK001,Unsure,Unsure
+Purchased only,Decision tree,CR001,Yes,Yes
+Purchased only,Decision tree,LS001,Yes,Yes
+Purchased only,Decision tree,LS002,Yes,Yes
+Purchased only,Decision tree,LS003,Yes,Yes
+Purchased only,Decision tree,LS004,Yes,Yes
+Purchased only,Decision tree,LS005,No,No
+Purchased only,Decision tree,LS006,Unsure,Unsure
+Purchased only,Decision tree,SS001,Yes,Unsure
+Purchased only,Decision tree,SS002,Yes,Unsure
+Purchased only,Decision tree,OS001,Unsure,Unsure
+Purchased only,Decision tree,JR001,Yes,Yes
+Purchased only,Decision tree,JR002,No,No
+Purchased only,Decision tree,KT001,Yes,Yes
+Purchased only,Decision tree,JN001,Yes,Yes
+Purchased only,Decision tree,JN002,Unsure,Unsure
+Purchased only,Decision tree,JN003,No,No
+Purchased only,Decision tree,JG001,Yes,Yes
+Purchased only,Decision tree,TR001,Unsure,Unsure
+Purchased only,Decision tree,TR002,Unsure,Yes
+Purchased only,Decision tree,SP001,Yes,Yes
+Purchased only,Decision tree,SP002,Yes,Yes
+Purchased only,Decision tree,SP003,Yes,Unsure
+Purchased only,Decision tree,SP004,Yes,Yes
+Purchased only,Decision tree,CS001,Yes,Yes
+Purchased only,Decision tree,CS002,Yes,Yes
+Purchased only,Decision tree,CS003,No,No
+Purchased only,Decision tree,DS001,No,Unsure
+Purchased only,Decision tree,AS001,Yes,Yes
+Purchased only,Decision tree,AS002,Unsure,Unsure
+Purchased only,Decision tree,BS001,Yes,Yes
+Purchased only,Decision tree,WJ001,Yes,Yes
+Purchased only,Decision tree,RJ001,Unsure,Unsure
+Purchased only,Decision tree,SN001,No,No
+Purchased only,Decision tree,SN002,Yes,Yes
+Purchased only,Decision tree,RS001,Yes,Yes
+Purchased only,Decision tree,RS002,Yes,Yes
+Purchased only,Decision tree,FS001,Unsure,Yes
+Purchased only,Decision tree,SL001,Yes,Yes
+Purchased only,Decision tree,FB001,Yes,Yes
+Purchased only,Decision tree,ST001,Yes,Yes
+Purchased only,Decision tree,ST002,Yes,Yes
+Purchased only,Decision tree,TT001,Yes,Yes
+Purchased only,Decision tree,PJ001,Unsure,Yes
+Purchased only,Decision tree,PJ002,Unsure,Yes
+Purchased only,Decision tree,HT001,Yes,Yes
+Purchased only,Decision tree,HT002,Yes,Yes
+Purchased only,Decision tree,HT003,Yes,Yes
+Purchased only,Decision tree,HT004,Yes,Yes
+Purchased only,Decision tree,HT005,Yes,Yes
+Purchased only,Decision tree,HT006,Yes,Yes
+Purchased only,Decision tree,HT007,Yes,Yes
+Purchased only,Decision tree,HB001,Unsure,Yes
+Purchased only,Decision tree,CP001,Unsure,Yes
+Purchased only,Decision tree,BN001,Unsure,Yes
+Purchased only,Decision tree,SC002,Yes,Yes
+Purchased only,Decision tree,BL001,Yes,Yes
+Purchased only,Decision tree,BL002,Unsure,Unsure
+Purchased only,Decision tree,SG001,Yes,Yes
+Purchased only,Decision tree,BR001,Yes,Yes
+Purchased only,Decision tree,TI001,Yes,Yes
+Purchased only,Decision tree,BP001,Yes,Yes
+Purchased only,Decision tree,BP002,Yes,Yes
+Purchased only,Decision tree,WL001,Yes,Yes
+Purchased only,Decision tree,SU001,Yes,Yes
+Purchased only,Decision tree,SU002,Yes,Yes
+Purchased only,Decision tree,SU003,No,No
+Purchased only,Decision tree,SU004,No,No
+Purchased only,Decision tree,SU005,Unsure,Unsure
+Purchased only,Random forest,TS001,No,No
+Purchased only,Random forest,TS002,No,No
+Purchased only,Random forest,TS003,Yes,Yes
+Purchased only,Random forest,TS004,Yes,Yes
+Purchased only,Random forest,TS005,Yes,Yes
+Purchased only,Random forest,TS006,Yes,Yes
+Purchased only,Random forest,TS007,Yes,Yes
+Purchased only,Random forest,TS008,No,No
+Purchased only,Random forest,PL001,Yes,Yes
+Purchased only,Random forest,PL002,Unsure,Yes
+Purchased only,Random forest,PL003,Yes,Yes
+Purchased only,Random forest,PL004,Unsure,No
+Purchased only,Random forest,PL005,Yes,Yes
+Purchased only,Random forest,SW001,No,No
+Purchased only,Random forest,HD001,Yes,Yes
+Purchased only,Random forest,HD002,Yes,Yes
+Purchased only,Random forest,ZS001,Yes,Yes
+Purchased only,Random forest,ZS002,Yes,Yes
+Purchased only,Random forest,ZS003,Yes,Yes
+Purchased only,Random forest,KN001,Yes,Yes
+Purchased only,Random forest,TK001,Unsure,No
+Purchased only,Random forest,CR001,Yes,Yes
+Purchased only,Random forest,LS001,Yes,Yes
+Purchased only,Random forest,LS002,Yes,Yes
+Purchased only,Random forest,LS003,Yes,Yes
+Purchased only,Random forest,LS004,Yes,Yes
+Purchased only,Random forest,LS005,No,No
+Purchased only,Random forest,LS006,Unsure,No
+Purchased only,Random forest,SS001,Yes,Yes
+Purchased only,Random forest,SS002,Yes,Yes
+Purchased only,Random forest,OS001,Unsure,Unsure
+Purchased only,Random forest,JR001,Yes,Yes
+Purchased only,Random forest,JR002,No,No
+Purchased only,Random forest,KT001,Yes,Yes
+Purchased only,Random forest,JN001,Yes,Yes
+Purchased only,Random forest,JN002,Unsure,Unsure
+Purchased only,Random forest,JN003,No,No
+Purchased only,Random forest,JG001,Yes,Yes
+Purchased only,Random forest,TR001,Unsure,Unsure
+Purchased only,Random forest,TR002,Unsure,Unsure
+Purchased only,Random forest,SP001,Yes,Yes
+Purchased only,Random forest,SP002,Yes,Yes
+Purchased only,Random forest,SP003,Yes,Yes
+Purchased only,Random forest,SP004,Yes,Yes
+Purchased only,Random forest,CS001,Yes,Yes
+Purchased only,Random forest,CS002,Yes,Yes
+Purchased only,Random forest,CS003,No,No
+Purchased only,Random forest,DS001,No,Unsure
+Purchased only,Random forest,AS001,Yes,Yes
+Purchased only,Random forest,AS002,Unsure,Unsure
+Purchased only,Random forest,BS001,Yes,Yes
+Purchased only,Random forest,WJ001,Yes,Yes
+Purchased only,Random forest,RJ001,Unsure,Unsure
+Purchased only,Random forest,SN001,No,No
+Purchased only,Random forest,SN002,Yes,Yes
+Purchased only,Random forest,RS001,Yes,Yes
+Purchased only,Random forest,RS002,Yes,Yes
+Purchased only,Random forest,FS001,Unsure,Yes
+Purchased only,Random forest,SL001,Yes,Yes
+Purchased only,Random forest,FB001,Yes,Yes
+Purchased only,Random forest,ST001,Yes,Yes
+Purchased only,Random forest,ST002,Yes,Yes
+Purchased only,Random forest,TT001,Yes,Yes
+Purchased only,Random forest,PJ001,Unsure,Yes
+Purchased only,Random forest,PJ002,Unsure,No
+Purchased only,Random forest,HT001,Yes,No
+Purchased only,Random forest,HT002,Yes,Yes
+Purchased only,Random forest,HT003,Yes,Yes
+Purchased only,Random forest,HT004,Yes,Yes
+Purchased only,Random forest,HT005,Yes,Yes
+Purchased only,Random forest,HT006,Yes,Yes
+Purchased only,Random forest,HT007,Yes,Yes
+Purchased only,Random forest,HB001,Unsure,No
+Purchased only,Random forest,CP001,Unsure,Yes
+Purchased only,Random forest,BN001,Unsure,Yes
+Purchased only,Random forest,SC002,Yes,Yes
+Purchased only,Random forest,BL001,Yes,Yes
+Purchased only,Random forest,BL002,Unsure,Yes
+Purchased only,Random forest,SG001,Yes,Yes
+Purchased only,Random forest,BR001,Yes,Yes
+Purchased only,Random forest,TI001,Yes,Yes
+Purchased only,Random forest,BP001,Yes,Yes
+Purchased only,Random forest,BP002,Yes,Yes
+Purchased only,Random forest,WL001,Yes,Yes
+Purchased only,Random forest,SU001,Yes,Yes
+Purchased only,Random forest,SU002,Yes,Yes
+Purchased only,Random forest,SU003,No,No
+Purchased only,Random forest,SU004,No,No
+Purchased only,Random forest,SU005,Unsure,Unsure

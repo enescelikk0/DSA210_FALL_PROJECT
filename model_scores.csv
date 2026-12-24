@@ -1,0 +1,16 @@
+test,items,folds,model,accuracy,macro_precision,macro_recall,macro_f1
+Category,94,7,Majority,0.659574,0.219858,0.333333,0.264957
+Category,94,7,Logistic regression,0.851064,0.781663,0.754429,0.764989
+Category,94,7,KNN,0.861702,0.773138,0.759806,0.760325
+Category,94,7,Decision tree,0.829787,0.757143,0.715271,0.712843
+Category,94,7,Random forest,0.840426,0.766446,0.732815,0.718471
+Rating profile,94,34,Majority,0.659574,0.219858,0.333333,0.264957
+Rating profile,94,34,Logistic regression,0.872340,0.825705,0.777350,0.797598
+Rating profile,94,34,KNN,0.819149,0.703104,0.665339,0.681118
+Rating profile,94,34,Decision tree,0.776596,0.770563,0.696530,0.723329
+Rating profile,94,34,Random forest,0.765957,0.712099,0.691154,0.698348
+Purchased only,89,7,Majority,0.662921,0.220974,0.333333,0.265766
+Purchased only,89,7,Logistic regression,0.853933,0.788767,0.766478,0.771690
+Purchased only,89,7,KNN,0.865169,0.794974,0.772128,0.773350
+Purchased only,89,7,Decision tree,0.831461,0.821398,0.758788,0.783912
+Purchased only,89,7,Random forest,0.853933,0.809436,0.762869,0.746724
