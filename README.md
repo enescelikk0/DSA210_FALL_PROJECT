@@ -1,1 +1,52 @@
-# DSA210_FALL_PROJECT
+# My Wardrobe Has a Problem
+*DSA210 | Would Girl Math hold up in my wardrobe?*
+
+On social media I came across the idea of justifying a purchase by dividing its price by all the times I imagined wearing it. A 1,400 TL hoodie costs 20 TL per wear if I wear it 70 times. The part I wanted to study was the assumption behind the number.
+
+## Two pairs, same sticker price
+I described two pairs of shoes as impulse purchases and remembered expecting to wear both often. Each carried a nominal price of 5,249 TL. Over 40 days, I wore my grey Under Armour pair 11 times and my white Lacoste pair zero times. I would buy the first again. The second felt too tight. The purchases occurred in different years. This is a personal example, not a controlled comparison of brands or channels.
+
+## Did my expectations match my use?
+From 13 November to 22 December 2026 I used 56 of 94 items. I later recalled my expectations at purchase, so use could have influenced what I remembered. Each item counts once per day. The workbook also includes reconstructed dates, excluded from these tests.
+
+| Expected frequent use | Items | Used at least once | Median share of eligible days worn | Would buy again |
+|---|---:|---:|---:|---:|
+| Yes | 66 | 47 (71.2%) | 12.5% | 46 (69.7%) |
+| Unsure | 10 | 4 (40.0%) | 0% | 6 (60.0%) |
+| No | 18 | 5 (27.8%) | 0% | 10 (55.6%) |
+
+The median is calculated across item-level rates. The denominator starts at acquisition or the first day of the study, whichever came later. No threshold for “often” was specified, so any use measures coverage only. Among the 19 expected-use pieces that stayed unworn, ten still got a Yes on repurchase, seven a No and two an Unsure.
+
+Excluding 13 summer items and five gifts leaves 76 items. The Yes and No groups show median wear rates of 15% and 0%. Repurchase Yes shares are 40/56 and 5/12. The eight undecided expectations remain visible separately. Collection, fit, season and opportunity can all influence the comparisons.
+
+## How much of my wardrobe accounts for 80% of use?
+
+I needed 27 of my 94 items to reach 80% of use. The top 19 accounted for 348 of 496 item-days (70.2%). One item worn twice on the same day counts once. Removing summer items and accessories changes the comparison. The top 14 of the remaining 70 accounted for 58.9% of use in that group.
+
+![Cumulative use by share of wardrobe](concentration.png)
+
+For the 89 purchased items, tops accounted for 38.6% of reported purchase prices and 15.7% of use. Excluding summer items and accessories narrowed the gap from 22.8 to 4.7 percentage points. Both denominators change. A winter observation period gives summer shirts few opportunities to appear, while accessories can be worn every day.
+
+![Shares of purchase prices and use by category](shares.png)
+
+Prices are nominal. The median was 650 TRY and the mean was 1,249 TRY. The [exploratory notebook](wardrobe_eda.ipynb) includes the price distribution and a snapshot of the data. Run `python eda.py` in the project folder to rebuild all three charts from the CSV.
+
+## Do I wear expensive items more frequently?
+
+Among 89 purchases I found a weak negative rank association between nominal price and the share of eligible days worn (Kendall’s tau-b = −0.121, two-sided p = 0.119). Within 17 product types, the more expensive item was used more frequently in 21 pairs and less frequently in 38. Another 39 pairs tied on price or wear rate. The within-type permutation test gave p = 0.145. This window offers little evidence that higher prices predict more frequent use.
+
+![Wear rate by price and within-type pair counts](price_use.png)
+
+Open the [executed notebook](price_use.ipynb) or run `python price_use.py` to reproduce the chart and [pair counts](within_type.csv).
+
+## Acquisition categories
+
+The 57 in-store purchases total 66,358 TRY and the 32 online purchases total 44,819 TRY. The field retail_price_try excludes gifts. The repurchase model uses only comfort, fit and style.
+
+## Data and reproducibility
+
+- [Open the interactive study](girl_math_study.html) locally. The cost simulator excludes five gifts. The separate [repurchase model](REPURCHASE.md) retains the original 94 judgments, including hypothetical ones for gifts.
+- [Inventory](inventory.csv) contains unchecked, original prices. The 119,623 TRY sum includes 8,446 TRY in listed gift values. The 89 retail purchases total 111,177 TRY. These are inventory figures, not verified out-of-pocket spending.
+- [Usage](usage.csv) includes seasonal flags and the tracksuit correction. [Purchase responses](purchase_answers.csv) include six Unknown materials. The [combined table](joined_inventory.csv) uses a one-to-one code join. The blank non-gift price for gifts is intentional.
+- Run `python -m pip install -r requirements.txt` then `python expectations.py` or [open the executed notebook](expectations.ipynb). [Comparisons](comparisons.csv) contains seven views. The HTML is a snapshot of this submission.
+- The inferential tests are classroom illustrations only. Item choices within one wardrobe can depend on each other. Conventional p-values assume independence and do not establish a causal effect or a population result.

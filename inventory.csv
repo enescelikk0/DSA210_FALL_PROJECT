@@ -1,0 +1,95 @@
+code,group,item,brand,color,purchase_period,price_try,price_source
+TS001,Tops,T-shirt,DeFacto,White,2026-06,400,unchecked
+TS002,Tops,T-shirt,DeFacto,Black,2026-06,400,unchecked
+TS003,Tops,T-shirt,DeFacto,Navy,2026-06,400,unchecked
+TS004,Tops,T-shirt,DeFacto,Mint,2026-06,250,unchecked
+TS005,Tops,T-shirt,Mavi,Green,2026-12,500,unchecked
+TS006,Tops,T-shirt,LC Waikiki,Anthracite,2026-12,330,unchecked
+TS007,Tops,T-shirt,LC Waikiki,White,2025-06,400,unchecked
+TS008,Tops,T-shirt,Jack & Jones,Navy & green,2026-07,850,unchecked
+PL001,Tops,Polo,U.S. Polo Assn.,Navy,2026-09,650,unchecked
+PL002,Tops,Polo,U.S. Polo Assn.,White,2026-06,900,unchecked
+PL003,Tops,Polo,U.S. Polo Assn.,White,2025-09,500,unchecked
+PL004,Tops,Polo,LC Waikiki,White,2025-06,450,unchecked
+PL005,Tops,Polo,Lufian,Black & white,2026-06,1250,unchecked
+SW001,Tops,Crewneck sweatshirt,Pierre Cardin,White,2025-10,1300,unchecked
+HD001,Tops,Hoodie,AVVA,Black,2025-09,1400,unchecked
+HD002,Tops,Hoodie,Koton,Navy,2024-11,830,unchecked
+ZS001,Tops,Quarter-zip sweatshirt,Mavi,Navy,2026-11,1329,unchecked
+ZS002,Tops,Quarter-zip sweatshirt,Mavi,Black,2026-08,1650,unchecked
+ZS003,Tops,Quarter-zip sweatshirt,Levi's,Blue,2026-08,1850,unchecked
+KN001,Tops,Polo collar sweater,DeFacto,Navy,2026-11,740,unchecked
+TK001,Tops,Turtleneck sweater,LC Waikiki,Green,2024-12,330,unchecked
+CR001,Tops,Cardigan,Jack & Jones,Black,2026-08,935,unchecked
+LS001,Tops,Long-sleeve shirt,Ricci Di Mare,Ice blue,2025-06,7775,unchecked
+LS002,Tops,Long-sleeve shirt,Ricci Di Mare,White,2026-06,9650,unchecked
+LS003,Tops,Long-sleeve shirt,The Kaplan,Ice blue,2025-06,1425,unchecked
+LS004,Tops,Long-sleeve shirt,The Kaplan,White,2025-06,1425,unchecked
+LS005,Tops,Long-sleeve shirt,LC Waikiki,White,2025-04,650,unchecked
+LS006,Tops,Long-sleeve shirt,Lefties,Black,2026-10,650,unchecked
+SS001,Tops,Summer shirt,LC Waikiki,Black,2024-05,400,unchecked
+SS002,Tops,Summer shirt,LC Waikiki,White,2024-05,400,unchecked
+OS001,Tops,Heavy overshirt,DeFacto,Black,2024-12,550,unchecked
+JR001,Tops,Jersey,LC Waikiki,Navy,2025-07,650,unchecked
+JR002,Tops,Jersey,,Brown/pink/green,2025,250,unchecked
+JR003,Tops,Jersey,Fenerium,Yellow/navy,2024,2999,unchecked
+KT001,Tops,Knitted T-shirt,Mustang,Black,2026-08,1399,unchecked
+JN001,Bottoms,Jeans,Lee Cooper,Navy,2025-09,1450,unchecked
+JN002,Bottoms,Jeans,LC Waikiki,Black,2025-06,650,unchecked
+JN003,Bottoms,Jeans,Koton,Blue,2024-11,850,unchecked
+JG001,Bottoms,Joggers,Under Armour,Black,2026-06,6650,unchecked
+TR001,Bottoms,Trousers,Zara,Beige,2025-06,1329,unchecked
+TR002,Bottoms,Trousers,DeFacto,Beige,2024-06,799,unchecked
+SP001,Bottoms,Sweatpants,Nike,Grey,2024-04,999,unchecked
+SP002,Bottoms,Sweatpants,Adidas,Black,2025-10,1299,unchecked
+SP003,Bottoms,Sweatpants,Mascarano,Black,2024,650,unchecked
+SP004,Bottoms,Sweatpants,Nike,Black,2024-10,899,unchecked
+CS001,Bottoms,Casual shorts,Jeep,Navy,2026-08,899,unchecked
+CS002,Bottoms,Casual shorts,DeFacto,Black,2024-05,349,unchecked
+CS003,Bottoms,Casual shorts,Unbranded,Grey,2024,200,unchecked
+DS001,Bottoms,Denim shorts,Koton,Black,2024-07,349,unchecked
+AS001,Bottoms,Sports shorts,Decathlon,Black,2025-07,550,unchecked
+AS002,Bottoms,Sports shorts,Unbranded,White,2024,100,unchecked
+AS003,Bottoms,Sports shorts,Martı Ruhu,Blue,2024,599,unchecked
+BS001,Bottoms,Swim shorts,Adidas,Green,2026-06,1299,unchecked
+WJ001,Outerwear,Winter jacket,Adidas,Black,2024-10,4999,unchecked
+DJ001,Outerwear,Denim jacket,Zara,Black,2026-08,3249,unchecked
+BJ001,Outerwear,Bomber jacket,,Black,2025,1000,unchecked
+RJ001,Outerwear,Rain jacket,Mavi,Navy,2026-09,1100,unchecked
+SN001,Footwear,Casual shoes,Lacoste,White,2025-07,5249,unchecked
+SN002,Footwear,Boots,Hammer Jack,Black,2026-10,2799,unchecked
+RS001,Footwear,Running shoes,Under Armour,Black,2026-06,5249,unchecked
+RS002,Footwear,Running shoes,Under Armour,Grey,2026-06,5249,unchecked
+FS001,Footwear,Formal shoes,,Black,2024,1000,unchecked
+SL001,Footwear,Clogs,Crocs,Black,2026-09,400,unchecked
+FB001,Footwear,Football boots,Adidas,White/pink,2025-12,3999,unchecked
+ST001,Sports & home,Sports T-shirt,LC Waikiki,Black,2025-09,250,unchecked
+ST002,Sports & home,Sports T-shirt,LC Waikiki,Navy,2026-11,349,unchecked
+TT001,Sports & home,Tracksuit top,Mascarano,Black,2024,650,unchecked
+PJ001,Sports & home,Pajama bottoms,,Black,2024,400,unchecked
+PJ002,Sports & home,Pajama top,,Grey,2024,250,unchecked
+HT001,Sports & home,Home T-shirt,,Grey,2024,150,unchecked
+HT002,Sports & home,Home T-shirt,LC Waikiki,White,2026-10,250,unchecked
+HT003,Sports & home,Home T-shirt,LC Waikiki,Brown,2026-12,249,unchecked
+HT004,Sports & home,Home T-shirt,LC Waikiki,Black,2026-12,249,unchecked
+HT005,Sports & home,Home T-shirt,,White,2025,200,unchecked
+HT006,Sports & home,Home T-shirt,LC Waikiki,Ice blue,2026-10,250,unchecked
+HT007,Sports & home,Home T-shirt,Pull&Bear,White/multicolor,2024,600,unchecked
+HB001,Sports & home,Home shorts,,Red,2025,300,unchecked
+CP001,Accessories,Casual cap,Kampüs Store,Black,2026-05,300,unchecked
+BN001,Accessories,Beanie,Fenerium,Navy,2025-05,499,unchecked
+SC001,Accessories,Scarf,Fenerium,Yellow/navy,2025-05,599,unchecked
+SC002,Accessories,Scarf,Kampüs Store,Black/green,2026-05,400,unchecked
+BL001,Accessories,Belt,,Black,2024,150,unchecked
+BL002,Accessories,Belt,,Black,2025,400,unchecked
+SG001,Accessories,Sunglasses,Mustang,Black,2026-06,2499,unchecked
+BR001,Accessories,Bracelet,,Silver,2025-06,250,unchecked
+TI001,Accessories,Tie,,Black,2024,300,unchecked
+BP001,Accessories,Backpack,Nike,Black,2024,599,unchecked
+BP002,Accessories,Backpack,Monster,Dark grey,2024-09,500,unchecked
+WL001,Accessories,Wallet,Frank Martin,Black,2026-03,200,unchecked
+SU001,Formalwear,Classic suit jacket,,Black,2026-10,3000,unchecked
+SU002,Formalwear,Classic suit trousers,,Black,2026-10,2000,unchecked
+SU003,Formalwear,Graduation suit jacket,,Black,2024-05,1500,unchecked
+SU004,Formalwear,Graduation suit trousers,,Black,2024-05,1200,unchecked
+SU005,Formalwear,Waistcoat,,Black,2024-10,1000,unchecked

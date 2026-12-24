@@ -1,0 +1,27 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Would I Buy It Again? · Wardrobe study</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f4ed;color:#173d38;font:16px/1.5 system-ui}main{width:min(990px,92%);margin:4% auto}header,.row{display:flex;align-items:center;justify-content:space-between;gap:10px}header{border-bottom:1px solid #a5b4ab;padding-bottom:14px}small,header{font-size:11px;font-weight:700;letter-spacing:1.6px;text-transform:uppercase}h1{font:normal clamp(40px,6vw,69px)/1.07 Georgia;margin:32px 0 10px;letter-spacing:-1.8px}p{margin:6px 0 19px}article{display:grid;grid-template-columns:1fr 1fr;border-radius:20px;overflow:hidden;background:white;margin:26px 0}section{padding:clamp(20px,3vw,36px);min-width:0}section+section{background:#103f39;color:white}fieldset{border:0;padding:0;margin:0 0 19px}legend{font-weight:650;margin-bottom:6px}button{cursor:pointer;border:1px solid #c9d5ce;background:white;border-radius:9px;font:inherit;padding:10px;color:inherit}button:hover{border-color:#057759}fieldset button{flex:1}button[aria-pressed=true]{background:#175b4e;color:white;border-color:#175b4e}.hint{font-size:13px;color:#50675f;margin:6px 0 0}.preset{display:flex;gap:6px;flex-wrap:wrap}.preset button{font-size:13px;padding:6px 10px;border-radius:20px}h2{font:normal 52px Georgia;margin:6px 0 18px;color:#ade6bd}.track{background:#31605a;height:10px;border-radius:5px;margin:5px 0 13px;overflow:hidden}.bar{height:100%;border-radius:5px;background:#99debb}.sample{margin-top:23px;padding-top:16px;border-top:1px solid #50766e;font-size:14px}.sample p{margin:4px 0;color:#daede5}details{border-top:1px solid #acbbb0;padding:15px 0}summary{cursor:pointer;font-weight:650}details p{font-size:15px;margin:12px 0}table{border-collapse:collapse;width:100%;max-width:560px}td,th{text-align:left;padding:6px;border-bottom:1px solid #c9d5ce}@media(max-width:700px){article{grid-template-columns:1fr}header{font-size:9px}.row{gap:6px}}
+</style><main><header>My wardrobe has a problem <span>Personal study / 94 items</span></header>
+<h1>Would I buy it again?</h1>
+<p>Imagine going back to the original purchase at the same price, knowing what you know now. Change the ratings to see how the model interprets them.</p>
+<article><section><div id="controls"></div><div class="preset"><button onclick="setScores([5,5,5])">All fives</button><button onclick="setScores([5,1,1])">Comfort first</button><button onclick="setScores([3,3,3])">Reset</button></div></section>
+<section aria-live="polite"><small>Model prediction</small><h2 id="decision"></h2><div id="bars"></div><div class="sample"><b id="matches"></b><p id="history"></p></div></section></article>
+<p><b>Would I miss what I never wore?</b> I would buy 20 of my 38 unused pieces again. Even after excluding summer items, I would buy 10 of 26 unused pieces again.</p>
+<details open><summary>How well did the model do?</summary><p>Each of seven categories took a turn as the test set. A logistic regression model trained on the remaining categories matched 80 of 94 answers (85.1%). Always choosing Yes matched 62 (66.0%).</p>
+<table><thead><tr><th>Actual answer</th><th>Correct</th><th>Recall</th></tr></thead><tbody><tr><td>Yes</td><td>60 / 62</td><td>96.8%</td></tr><tr><td>Unsure</td><td>10 / 19</td><td>52.6%</td></tr><tr><td>No</td><td>10 / 13</td><td>76.9%</td></tr></tbody></table></details>
+<details><summary>What can I infer?</summary><p>Scores are uncalibrated model estimates for one person's retrospective answers. Comfort, fit and style were rated at the same time as the decision. Price and usage are excluded from the model. These estimates do not establish causes or predict actual purchases. The interactive version fits all 94 records after evaluation. Only 34 of the 125 possible rating combinations occurred in the sample. The page runs offline.</p></details></main>
+<script>
+const grid=__GRID__, byId=id=>document.getElementById(id), names=['No','Unsure','Yes'], scales=[['Comfort','Uncomfortable','Very comfortable'],['Fit','Poor fit','Excellent fit'],['Style','Dislike','Love']];
+byId('controls').innerHTML=scales.map(([title,lo,hi],j)=>'<fieldset><legend>'+title+'</legend><div class="row">'+[1,2,3,4,5].map(n=>'<button id="s'+j+n+'" onclick="change('+j+','+n+')">'+n+'</button>').join('')+'</div><div class="row hint"><span>'+lo+'</span><span>'+hi+'</span></div></fieldset>').join('');
+let scores;
+function change(j,n){const v=scores.slice();v[j]=n;setScores(v)}
+function setScores(v){
+scores=v;v.forEach((s,j)=>{for(let n=1;n<=5;n++)byId('s'+j+n).setAttribute('aria-pressed',s===n)});
+const [p,h]=grid[v.join('')],count=h.reduce((x,y)=>x+y,0);
+byId('decision').textContent=names[p.indexOf(Math.max(...p))];
+byId('bars').innerHTML=[2,1,0].map(j=>'<div class="row">'+names[j]+'<b>'+(100*p[j]).toFixed(1)+'%</b></div><div class="track"><div class="bar" style="width:'+100*p[j]+'%;background:'+['#f7ac8a','#f4d683','#99debb'][j]+'"></div></div>').join('');
+byId('matches').textContent=count+' matching '+(count===1?'item':'items')+' in my wardrobe';
+byId('history').textContent=count?'Actual responses · '+h[2]+' Yes, '+h[1]+' Unsure, '+h[0]+' No':'No exact match. This estimate relies entirely on patterns from other ratings.';
+}
+setScores([3,3,3])
+</script></html>

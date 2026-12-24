@@ -1,0 +1,22 @@
+scope,expected,items,used,used_pct,median_wear_rate_pct,repeat_yes,repeat_yes_pct
+All items,No,18,5,27.78,0.00,10,55.56
+All items,Unsure,10,4,40.00,0.00,6,60.00
+All items,Yes,66,47,71.21,12.50,46,69.70
+Retail only,No,15,4,26.67,0.00,8,53.33
+Retail only,Unsure,9,4,44.44,0.00,5,55.56
+Retail only,Yes,65,46,70.77,12.50,46,70.77
+Non-summer retail,No,12,4,33.33,0.00,5,41.67
+Non-summer retail,Unsure,8,4,50.00,2.50,4,50.00
+Non-summer retail,Yes,56,45,80.36,15.00,40,71.43
+Non-summer,No,15,5,33.33,0.00,7,46.67
+Non-summer,Unsure,9,4,44.44,0.00,5,55.56
+Non-summer,Yes,57,46,80.70,15.00,40,70.18
+Non-gifts,No,15,4,26.67,0.00,8,53.33
+Non-gifts,Unsure,9,4,44.44,0.00,5,55.56
+Non-gifts,Yes,65,46,70.77,12.50,46,70.77
+"Non-summer, non-gifts",No,12,4,33.33,0.00,5,41.67
+"Non-summer, non-gifts",Unsure,8,4,50.00,2.50,4,50.00
+"Non-summer, non-gifts",Yes,56,45,80.36,15.00,40,71.43
+"Full window, non-summer, non-gifts",No,12,4,33.33,0.00,5,41.67
+"Full window, non-summer, non-gifts",Unsure,7,3,42.86,0.00,3,42.86
+"Full window, non-summer, non-gifts",Yes,52,41,78.85,15.00,36,69.23

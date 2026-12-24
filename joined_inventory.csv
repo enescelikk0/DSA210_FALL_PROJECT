@@ -1,0 +1,95 @@
+code,group,item,brand,color,purchase_period,price_try,price_source,available_start,wear_days,summer,non_usage_reason,comfort,fit,style,would_buy_again,purchase_channel,purchase_motivation,main_material,expected_frequent_use,eligible_days,wear_rate,used,repeat_yes,gift,retail,retail_price_try,non_gift_price_try
+TS001,Tops,T-shirt,DeFacto,White,2026-06,400,unchecked,2026-11-13,0,False,Fabric preference,1,3,1,No,In-store,Need,Polyester,Yes,40,0.000000,False,False,False,True,400.000000,400.000000
+TS002,Tops,T-shirt,DeFacto,Black,2026-06,400,unchecked,2026-11-13,0,False,Fabric preference,1,3,1,No,In-store,Need,Polyester,Yes,40,0.000000,False,False,False,True,400.000000,400.000000
+TS003,Tops,T-shirt,DeFacto,Navy,2026-06,400,unchecked,2026-11-13,6,False,,5,5,5,Yes,In-store,Need,Viscose,Yes,40,0.150000,True,True,False,True,400.000000,400.000000
+TS004,Tops,T-shirt,DeFacto,Mint,2026-06,250,unchecked,2026-11-13,6,False,,5,5,5,Yes,In-store,Need,Viscose,Unsure,40,0.150000,True,True,False,True,250.000000,250.000000
+TS005,Tops,T-shirt,Mavi,Green,2026-12,500,unchecked,2026-12-05,3,False,,5,4,4,Yes,Online,Discount,Cotton,Unsure,18,0.166667,True,True,False,True,500.000000,500.000000
+TS006,Tops,T-shirt,LC Waikiki,Anthracite,2026-12,330,unchecked,2026-12-05,3,False,,5,4,5,Yes,Online,Discount,Cotton,Yes,18,0.166667,True,True,False,True,330.000000,330.000000
+TS007,Tops,T-shirt,LC Waikiki,White,2025-06,400,unchecked,2026-11-13,6,False,,4,5,4,Yes,In-store,Need,Cotton,Yes,40,0.150000,True,True,False,True,400.000000,400.000000
+TS008,Tops,T-shirt,Jack & Jones,Navy & green,2026-07,850,unchecked,2026-11-13,5,False,,3,3,3,No,Online,Discount,Cotton,No,40,0.125000,True,False,False,True,850.000000,850.000000
+PL001,Tops,Polo,U.S. Polo Assn.,Navy,2026-09,650,unchecked,2026-11-13,2,False,,5,5,5,Yes,Online,Discount,Cotton,Yes,40,0.050000,True,True,False,True,650.000000,650.000000
+PL002,Tops,Polo,U.S. Polo Assn.,White,2026-06,900,unchecked,2026-11-13,1,False,,4,4,4,Unsure,Online,Need,Cotton,Yes,40,0.025000,True,False,False,True,900.000000,900.000000
+PL003,Tops,Polo,U.S. Polo Assn.,White,2025-09,500,unchecked,2026-11-13,2,False,,3,5,5,Yes,Online,Impulse,Cotton,Unsure,40,0.050000,True,True,False,True,500.000000,500.000000
+PL004,Tops,Polo,LC Waikiki,White,2025-06,450,unchecked,2026-11-13,1,False,,2,3,4,Unsure,In-store,Need,Polyester,Yes,40,0.025000,True,False,False,True,450.000000,450.000000
+PL005,Tops,Polo,Lufian,Black & white,2026-06,1250,unchecked,2026-11-13,2,False,,5,5,5,Yes,In-store,Impulse,Cotton,Yes,40,0.050000,True,True,False,True,1250.000000,1250.000000
+SW001,Tops,Crewneck sweatshirt,Pierre Cardin,White,2025-10,1300,unchecked,2026-11-13,1,False,,2,3,2,No,In-store,Need,Polyester,Yes,40,0.025000,True,False,False,True,1300.000000,1300.000000
+HD001,Tops,Hoodie,AVVA,Black,2025-09,1400,unchecked,2026-11-13,11,False,,5,5,5,Yes,In-store,Need,Cotton,Yes,40,0.275000,True,True,False,True,1400.000000,1400.000000
+HD002,Tops,Hoodie,Koton,Navy,2024-11,830,unchecked,2026-11-13,11,False,,4,4,4,Yes,In-store,Need,Cotton,Yes,40,0.275000,True,True,False,True,830.000000,830.000000
+ZS001,Tops,Quarter-zip sweatshirt,Mavi,Navy,2026-11,1329,unchecked,2026-11-20,2,False,,5,5,5,Yes,Online,Impulse,Cotton,Yes,33,0.060606,True,True,False,True,1329.000000,1329.000000
+ZS002,Tops,Quarter-zip sweatshirt,Mavi,Black,2026-08,1650,unchecked,2026-11-13,2,False,,5,5,5,Yes,Online,Discount,Cotton,Yes,40,0.050000,True,True,False,True,1650.000000,1650.000000
+ZS003,Tops,Quarter-zip sweatshirt,Levi's,Blue,2026-08,1850,unchecked,2026-11-13,2,False,,5,5,5,Yes,Online,Discount,Cotton,Yes,40,0.050000,True,True,False,True,1850.000000,1850.000000
+KN001,Tops,Polo collar sweater,DeFacto,Navy,2026-11,740,unchecked,2026-11-13,2,False,,5,5,5,Yes,Online,Discount,Cotton,Yes,40,0.050000,True,True,False,True,740.000000,740.000000
+TK001,Tops,Turtleneck sweater,LC Waikiki,Green,2024-12,330,unchecked,2026-11-13,1,False,,3,3,3,Unsure,In-store,Replacement,Acrylic,Yes,40,0.025000,True,False,False,True,330.000000,330.000000
+CR001,Tops,Cardigan,Jack & Jones,Black,2026-08,935,unchecked,2026-11-13,8,False,,5,3,5,Yes,Online,Discount,Cotton,Yes,40,0.200000,True,True,False,True,935.000000,935.000000
+LS001,Tops,Long-sleeve shirt,Ricci Di Mare,Ice blue,2025-06,7775,unchecked,2026-11-13,0,True,,5,5,5,Yes,In-store,Style,Linen,No,40,0.000000,False,True,False,True,7775.000000,7775.000000
+LS002,Tops,Long-sleeve shirt,Ricci Di Mare,White,2026-06,9650,unchecked,2026-11-13,0,True,,5,5,5,Yes,In-store,Style,Linen,No,40,0.000000,False,True,False,True,9650.000000,9650.000000
+LS003,Tops,Long-sleeve shirt,The Kaplan,Ice blue,2025-06,1425,unchecked,2026-11-13,0,True,,5,5,5,Yes,In-store,Impulse,Lyocell,Yes,40,0.000000,False,True,False,True,1425.000000,1425.000000
+LS004,Tops,Long-sleeve shirt,The Kaplan,White,2025-06,1425,unchecked,2026-11-13,0,True,,5,5,5,Yes,In-store,Impulse,Lyocell,Yes,40,0.000000,False,True,False,True,1425.000000,1425.000000
+LS005,Tops,Long-sleeve shirt,LC Waikiki,White,2025-04,650,unchecked,2026-11-13,0,False,No formal occasion,1,1,2,No,In-store,Need,Polyester,Yes,40,0.000000,False,False,False,True,650.000000,650.000000
+LS006,Tops,Long-sleeve shirt,Lefties,Black,2026-10,650,unchecked,2026-11-13,0,False,No formal occasion,2,3,3,Unsure,In-store,Need,Polyester,No,40,0.000000,False,False,False,True,650.000000,650.000000
+SS001,Tops,Summer shirt,LC Waikiki,Black,2024-05,400,unchecked,2026-11-13,0,True,,4,4,5,Yes,In-store,Style,Cotton,Yes,40,0.000000,False,True,False,True,400.000000,400.000000
+SS002,Tops,Summer shirt,LC Waikiki,White,2024-05,400,unchecked,2026-11-13,0,True,,4,4,5,Yes,In-store,Style,Cotton,Yes,40,0.000000,False,True,False,True,400.000000,400.000000
+OS001,Tops,Heavy overshirt,DeFacto,Black,2024-12,550,unchecked,2026-11-13,0,False,No specific reason,2,2,2,Unsure,In-store,Style,Cotton,No,40,0.000000,False,False,False,True,550.000000,550.000000
+JR001,Tops,Jersey,LC Waikiki,Navy,2025-07,650,unchecked,2026-11-13,0,False,Football on hold,3,5,5,Yes,In-store,Collection,Polyester,No,40,0.000000,False,True,False,True,650.000000,650.000000
+JR002,Tops,Jersey,,Brown/pink/green,2025,250,unchecked,2026-11-13,0,False,Football on hold,1,2,2,No,Online,Collection,Polyester,Yes,40,0.000000,False,False,False,True,250.000000,250.000000
+JR003,Tops,Jersey,Fenerium,Yellow/navy,2024,2999,unchecked,2026-11-13,0,False,Collection,5,5,5,Yes,Gift,Collection,Polyester,No,40,0.000000,False,True,True,False,,
+KT001,Tops,Knitted T-shirt,Mustang,Black,2026-08,1399,unchecked,2026-11-13,0,False,No specific reason,5,5,5,Yes,Online,Discount,Other,Yes,40,0.000000,False,True,False,True,1399.000000,1399.000000
+JN001,Bottoms,Jeans,Lee Cooper,Navy,2025-09,1450,unchecked,2026-11-13,5,False,,5,5,5,Yes,In-store,Need,Cotton,No,40,0.125000,True,True,False,True,1450.000000,1450.000000
+JN002,Bottoms,Jeans,LC Waikiki,Black,2025-06,650,unchecked,2026-11-13,7,False,,4,2,2,Unsure,In-store,Need,Cotton,Yes,40,0.175000,True,False,False,True,650.000000,650.000000
+JN003,Bottoms,Jeans,Koton,Blue,2024-11,850,unchecked,2026-11-13,0,False,Size or fit,1,3,3,No,In-store,Style,Cotton,Yes,40,0.000000,False,False,False,True,850.000000,850.000000
+JG001,Bottoms,Joggers,Under Armour,Black,2026-06,6650,unchecked,2026-11-13,6,False,,5,5,5,Yes,In-store,Other,Polyester,No,40,0.150000,True,True,False,True,6650.000000,6650.000000
+TR001,Bottoms,Trousers,Zara,Beige,2025-06,1329,unchecked,2026-11-13,6,False,,3,4,3,Unsure,In-store,Other,Cotton,Yes,40,0.150000,True,False,False,True,1329.000000,1329.000000
+TR002,Bottoms,Trousers,DeFacto,Beige,2024-06,799,unchecked,2026-11-13,0,True,,2,5,3,Unsure,In-store,Style,Linen,Yes,40,0.000000,False,False,False,True,799.000000,799.000000
+SP001,Bottoms,Sweatpants,Nike,Grey,2024-04,999,unchecked,2026-11-13,4,False,,5,4,4,Yes,In-store,Style,Cotton,Yes,40,0.100000,True,True,False,True,999.000000,999.000000
+SP002,Bottoms,Sweatpants,Adidas,Black,2025-10,1299,unchecked,2026-11-13,8,False,,5,4,5,Yes,Online,Need,Cotton,Yes,40,0.200000,True,True,False,True,1299.000000,1299.000000
+SP003,Bottoms,Sweatpants,Mascarano,Black,2024,650,unchecked,2026-11-13,15,False,,5,3,3,Yes,In-store,Need,Polyester,Yes,40,0.375000,True,True,False,True,650.000000,650.000000
+SP004,Bottoms,Sweatpants,Nike,Black,2024-10,899,unchecked,2026-11-13,15,False,,3,5,5,Yes,Online,Style,Polyester,No,40,0.375000,True,True,False,True,899.000000,899.000000
+CS001,Bottoms,Casual shorts,Jeep,Navy,2026-08,899,unchecked,2026-11-13,0,True,,5,4,4,Yes,Online,Discount,Cotton,Yes,40,0.000000,False,True,False,True,899.000000,899.000000
+CS002,Bottoms,Casual shorts,DeFacto,Black,2024-05,349,unchecked,2026-11-13,0,True,,5,4,4,Yes,In-store,Style,Cotton,Yes,40,0.000000,False,True,False,True,349.000000,349.000000
+CS003,Bottoms,Casual shorts,Unbranded,Grey,2024,200,unchecked,2026-11-13,5,True,,1,1,1,No,In-store,Impulse,Polyester,Yes,40,0.125000,True,False,False,True,200.000000,200.000000
+DS001,Bottoms,Denim shorts,Koton,Black,2024-07,349,unchecked,2026-11-13,0,True,,3,3,3,No,In-store,Style,Cotton,Yes,40,0.000000,False,False,False,True,349.000000,349.000000
+AS001,Bottoms,Sports shorts,Decathlon,Black,2025-07,550,unchecked,2026-11-13,6,False,,5,5,5,Yes,In-store,Need,Polyester,Yes,40,0.150000,True,True,False,True,550.000000,550.000000
+AS002,Bottoms,Sports shorts,Unbranded,White,2024,100,unchecked,2026-11-13,1,False,,3,2,2,Unsure,In-store,Impulse,Polyester,Yes,40,0.025000,True,False,False,True,100.000000,100.000000
+AS003,Bottoms,Sports shorts,Martı Ruhu,Blue,2024,599,unchecked,2026-11-13,0,False,Sentimental value,5,5,5,Yes,Gift,Collection,Polyester,No,40,0.000000,False,True,True,False,,
+BS001,Bottoms,Swim shorts,Adidas,Green,2026-06,1299,unchecked,2026-11-13,0,True,,5,5,5,Yes,Online,Need,Polyester,No,40,0.000000,False,True,False,True,1299.000000,1299.000000
+WJ001,Outerwear,Winter jacket,Adidas,Black,2024-10,4999,unchecked,2026-11-13,19,False,,5,5,5,Yes,Online,Need,Blend,Yes,40,0.475000,True,True,False,True,4999.000000,4999.000000
+DJ001,Outerwear,Denim jacket,Zara,Black,2026-08,3249,unchecked,2026-11-13,1,False,,3,2,2,No,Gift,Style,Cotton,No,40,0.025000,True,False,True,False,,
+BJ001,Outerwear,Bomber jacket,,Black,2025,1000,unchecked,2026-11-13,5,False,,2,4,4,Unsure,Gift,Style,Polyester,Yes,40,0.125000,True,False,True,False,,
+RJ001,Outerwear,Rain jacket,Mavi,Navy,2026-09,1100,unchecked,2026-11-13,12,False,,3,4,3,Unsure,Online,Need,Polyester,Yes,40,0.300000,True,False,False,True,1100.000000,1100.000000
+SN001,Footwear,Casual shoes,Lacoste,White,2025-07,5249,unchecked,2026-11-13,0,False,Size or fit,1,3,3,No,In-store,Impulse,Other,Yes,40,0.000000,False,False,False,True,5249.000000,5249.000000
+SN002,Footwear,Boots,Hammer Jack,Black,2026-10,2799,unchecked,2026-11-13,8,False,,5,5,5,Yes,Online,Need,Other,Yes,40,0.200000,True,True,False,True,2799.000000,2799.000000
+RS001,Footwear,Running shoes,Under Armour,Black,2026-06,5249,unchecked,2026-11-13,18,False,,5,5,5,Yes,Online,Style,Other,Yes,40,0.450000,True,True,False,True,5249.000000,5249.000000
+RS002,Footwear,Running shoes,Under Armour,Grey,2026-06,5249,unchecked,2026-11-13,11,False,,5,5,5,Yes,Online,Impulse,Other,Yes,40,0.275000,True,True,False,True,5249.000000,5249.000000
+FS001,Footwear,Formal shoes,,Black,2024,1000,unchecked,2026-11-13,0,False,No formal occasion,3,4,5,Unsure,In-store,Need,Other,No,40,0.000000,False,False,False,True,1000.000000,1000.000000
+SL001,Footwear,Clogs,Crocs,Black,2026-09,400,unchecked,2026-11-13,40,False,,5,5,5,Yes,In-store,Need,Other,Yes,40,1.000000,True,True,False,True,400.000000,400.000000
+FB001,Footwear,Football boots,Adidas,White/pink,2025-12,3999,unchecked,2026-11-13,0,False,Football on hold,3,5,5,Yes,Online,Need,Other,Yes,40,0.000000,False,True,False,True,3999.000000,3999.000000
+ST001,Sports & home,Sports T-shirt,LC Waikiki,Black,2025-09,250,unchecked,2026-11-13,4,False,,4,5,5,Yes,In-store,Need,Polyester,Yes,40,0.100000,True,True,False,True,250.000000,250.000000
+ST002,Sports & home,Sports T-shirt,LC Waikiki,Navy,2026-11,349,unchecked,2026-11-13,5,False,,4,5,5,Yes,Online,Need,Polyester,Yes,40,0.125000,True,True,False,True,349.000000,349.000000
+TT001,Sports & home,Tracksuit top,Mascarano,Black,2024,650,unchecked,2026-11-13,15,False,,5,3,3,Yes,In-store,Need,Polyester,Yes,40,0.375000,True,True,False,True,650.000000,650.000000
+PJ001,Sports & home,Pajama bottoms,,Black,2024,400,unchecked,2026-11-13,14,False,,5,4,1,Unsure,In-store,Discount,Cotton,Yes,40,0.350000,True,False,False,True,400.000000,400.000000
+PJ002,Sports & home,Pajama top,,Grey,2024,250,unchecked,2026-11-13,0,False,Left at home,5,3,1,Unsure,In-store,Discount,Cotton,Yes,40,0.000000,False,False,False,True,250.000000,250.000000
+HT001,Sports & home,Home T-shirt,,Grey,2024,150,unchecked,2026-11-13,7,False,,5,1,1,Yes,In-store,Need,Polyester,Yes,40,0.175000,True,True,False,True,150.000000,150.000000
+HT002,Sports & home,Home T-shirt,LC Waikiki,White,2026-10,250,unchecked,2026-11-13,8,False,,5,4,5,Yes,Online,Need,Cotton,Yes,40,0.200000,True,True,False,True,250.000000,250.000000
+HT003,Sports & home,Home T-shirt,LC Waikiki,Brown,2026-12,249,unchecked,2026-12-05,3,False,,5,5,3,Yes,Online,Impulse,Cotton,Yes,18,0.166667,True,True,False,True,249.000000,249.000000
+HT004,Sports & home,Home T-shirt,LC Waikiki,Black,2026-12,249,unchecked,2026-12-05,3,False,,5,4,5,Yes,Online,Impulse,Cotton,Yes,18,0.166667,True,True,False,True,249.000000,249.000000
+HT005,Sports & home,Home T-shirt,,White,2025,200,unchecked,2026-11-13,7,False,,5,5,5,Yes,In-store,Need,Cotton,Yes,40,0.175000,True,True,False,True,200.000000,200.000000
+HT006,Sports & home,Home T-shirt,LC Waikiki,Ice blue,2026-10,250,unchecked,2026-11-13,6,False,,5,4,3,Yes,Online,Need,Cotton,Yes,40,0.150000,True,True,False,True,250.000000,250.000000
+HT007,Sports & home,Home T-shirt,Pull&Bear,White/multicolor,2024,600,unchecked,2026-11-13,6,False,,5,5,5,Yes,In-store,Style,Cotton,Yes,40,0.150000,True,True,False,True,600.000000,600.000000
+HB001,Sports & home,Home shorts,,Red,2025,300,unchecked,2026-11-13,6,False,,5,1,1,Unsure,In-store,Other,Unknown,Unsure,40,0.150000,True,False,False,True,300.000000,300.000000
+CP001,Accessories,Casual cap,Kampüs Store,Black,2026-05,300,unchecked,2026-11-13,0,False,Collection,5,3,5,Unsure,In-store,Collection,Other,Unsure,40,0.000000,False,False,False,True,300.000000,300.000000
+BN001,Accessories,Beanie,Fenerium,Navy,2025-05,499,unchecked,2026-11-13,0,False,Collection,5,4,5,Unsure,In-store,Collection,Other,Unsure,40,0.000000,False,False,False,True,499.000000,499.000000
+SC001,Accessories,Scarf,Fenerium,Yellow/navy,2025-05,599,unchecked,2026-11-13,0,False,Collection,5,5,5,Yes,Gift,Collection,Cotton,Unsure,40,0.000000,False,True,True,False,,
+SC002,Accessories,Scarf,Kampüs Store,Black/green,2026-05,400,unchecked,2026-11-13,0,False,Collection,5,5,5,Yes,In-store,Collection,Polyester,Unsure,40,0.000000,False,True,False,True,400.000000,400.000000
+BL001,Accessories,Belt,,Black,2024,150,unchecked,2026-11-13,12,False,,5,5,3,Yes,In-store,Need,Unknown,Yes,40,0.300000,True,True,False,True,150.000000,150.000000
+BL002,Accessories,Belt,,Black,2025,400,unchecked,2026-11-13,0,False,No formal occasion,3,3,5,Unsure,In-store,Need,Unknown,No,40,0.000000,False,False,False,True,400.000000,400.000000
+SG001,Accessories,Sunglasses,Mustang,Black,2026-06,2499,unchecked,2026-11-13,0,True,,5,5,5,Yes,Online,Impulse,Other,Unsure,40,0.000000,False,True,False,True,2499.000000,2499.000000
+BR001,Accessories,Bracelet,,Silver,2025-06,250,unchecked,2026-11-13,40,False,,5,5,5,Yes,In-store,Style,Other,Yes,40,1.000000,True,True,False,True,250.000000,250.000000
+TI001,Accessories,Tie,,Black,2024,300,unchecked,2026-11-13,0,False,No formal occasion,3,5,5,Yes,In-store,Need,Cotton,No,40,0.000000,False,True,False,True,300.000000,300.000000
+BP001,Accessories,Backpack,Nike,Black,2024,599,unchecked,2026-11-13,11,False,,5,5,5,Yes,Online,Need,Unknown,Yes,40,0.275000,True,True,False,True,599.000000,599.000000
+BP002,Accessories,Backpack,Monster,Dark grey,2024-09,500,unchecked,2026-11-13,40,False,,5,5,5,Yes,Online,Need,Unknown,Yes,40,1.000000,True,True,False,True,500.000000,500.000000
+WL001,Accessories,Wallet,Frank Martin,Black,2026-03,200,unchecked,2026-11-13,40,False,,5,5,5,Yes,Online,Need,Unknown,Yes,40,1.000000,True,True,False,True,200.000000,200.000000
+SU001,Formalwear,Classic suit jacket,,Black,2026-10,3000,unchecked,2026-11-13,0,False,No formal occasion,5,5,5,Yes,In-store,Need,Cotton,Yes,40,0.000000,False,True,False,True,3000.000000,3000.000000
+SU002,Formalwear,Classic suit trousers,,Black,2026-10,2000,unchecked,2026-11-13,0,False,No formal occasion,3,5,5,Yes,In-store,Need,Cotton,Yes,40,0.000000,False,True,False,True,2000.000000,2000.000000
+SU003,Formalwear,Graduation suit jacket,,Black,2024-05,1500,unchecked,2026-11-13,0,False,Size or fit,1,3,3,No,In-store,Need,Polyester,No,40,0.000000,False,False,False,True,1500.000000,1500.000000
+SU004,Formalwear,Graduation suit trousers,,Black,2024-05,1200,unchecked,2026-11-13,0,False,Size or fit,1,1,3,No,In-store,Need,Polyester,No,40,0.000000,False,False,False,True,1200.000000,1200.000000
+SU005,Formalwear,Waistcoat,,Black,2024-10,1000,unchecked,2026-11-13,0,False,No formal occasion,3,5,3,Unsure,In-store,Need,Cotton,Unsure,40,0.000000,False,False,False,True,1000.000000,1000.000000

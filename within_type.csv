@@ -1,0 +1,18 @@
+Type,Items,Higher,Lower,Tied
+Backpack,2,0,1,0
+Belt,2,0,1,0
+Casual shorts,3,0,2,1
+Jeans,3,1,2,0
+Sports shorts,2,1,0,0
+Sweatpants,4,1,4,1
+Trousers,2,1,0,0
+Running shoes,2,0,0,1
+Home T-shirt,7,4,13,4
+Sports T-shirt,2,1,0,0
+Hoodie,2,0,0,1
+Jersey,2,0,0,1
+Long-sleeve shirt,6,0,0,15
+Polo,5,4,2,4
+Quarter-zip sweatshirt,3,0,2,1
+Summer shirt,2,0,0,1
+T-shirt,8,8,11,9

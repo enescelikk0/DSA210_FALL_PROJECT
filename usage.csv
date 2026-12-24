@@ -1,0 +1,95 @@
+code,available_start,wear_days,summer,non_usage_reason
+TS001,2026-11-13,0,False,Fabric preference
+TS002,2026-11-13,0,False,Fabric preference
+TS003,2026-11-13,6,False,
+TS004,2026-11-13,6,False,
+TS005,2026-12-05,3,False,
+TS006,2026-12-05,3,False,
+TS007,2026-11-13,6,False,
+TS008,2026-11-13,5,False,
+PL001,2026-11-13,2,False,
+PL002,2026-11-13,1,False,
+PL003,2026-11-13,2,False,
+PL004,2026-11-13,1,False,
+PL005,2026-11-13,2,False,
+SW001,2026-11-13,1,False,
+HD001,2026-11-13,11,False,
+HD002,2026-11-13,11,False,
+ZS001,2026-11-20,2,False,
+ZS002,2026-11-13,2,False,
+ZS003,2026-11-13,2,False,
+KN001,2026-11-13,2,False,
+TK001,2026-11-13,1,False,
+CR001,2026-11-13,8,False,
+LS001,2026-11-13,0,True,
+LS002,2026-11-13,0,True,
+LS003,2026-11-13,0,True,
+LS004,2026-11-13,0,True,
+LS005,2026-11-13,0,False,No formal occasion
+LS006,2026-11-13,0,False,No formal occasion
+SS001,2026-11-13,0,True,
+SS002,2026-11-13,0,True,
+OS001,2026-11-13,0,False,No specific reason
+JR001,2026-11-13,0,False,Football on hold
+JR002,2026-11-13,0,False,Football on hold
+JR003,2026-11-13,0,False,Collection
+KT001,2026-11-13,0,False,No specific reason
+JN001,2026-11-13,5,False,
+JN002,2026-11-13,7,False,
+JN003,2026-11-13,0,False,Size or fit
+JG001,2026-11-13,6,False,
+TR001,2026-11-13,6,False,
+TR002,2026-11-13,0,True,
+SP001,2026-11-13,4,False,
+SP002,2026-11-13,8,False,
+SP003,2026-11-13,15,False,
+SP004,2026-11-13,15,False,
+CS001,2026-11-13,0,True,
+CS002,2026-11-13,0,True,
+CS003,2026-11-13,5,True,
+DS001,2026-11-13,0,True,
+AS001,2026-11-13,6,False,
+AS002,2026-11-13,1,False,
+AS003,2026-11-13,0,False,Sentimental value
+BS001,2026-11-13,0,True,
+WJ001,2026-11-13,19,False,
+DJ001,2026-11-13,1,False,
+BJ001,2026-11-13,5,False,
+RJ001,2026-11-13,12,False,
+SN001,2026-11-13,0,False,Size or fit
+SN002,2026-11-13,8,False,
+RS001,2026-11-13,18,False,
+RS002,2026-11-13,11,False,
+FS001,2026-11-13,0,False,No formal occasion
+SL001,2026-11-13,40,False,
+FB001,2026-11-13,0,False,Football on hold
+ST001,2026-11-13,4,False,
+ST002,2026-11-13,5,False,
+TT001,2026-11-13,15,False,
+PJ001,2026-11-13,14,False,
+PJ002,2026-11-13,0,False,Left at home
+HT001,2026-11-13,7,False,
+HT002,2026-11-13,8,False,
+HT003,2026-12-05,3,False,
+HT004,2026-12-05,3,False,
+HT005,2026-11-13,7,False,
+HT006,2026-11-13,6,False,
+HT007,2026-11-13,6,False,
+HB001,2026-11-13,6,False,
+CP001,2026-11-13,0,False,Collection
+BN001,2026-11-13,0,False,Collection
+SC001,2026-11-13,0,False,Collection
+SC002,2026-11-13,0,False,Collection
+BL001,2026-11-13,12,False,
+BL002,2026-11-13,0,False,No formal occasion
+SG001,2026-11-13,0,True,
+BR001,2026-11-13,40,False,
+TI001,2026-11-13,0,False,No formal occasion
+BP001,2026-11-13,11,False,
+BP002,2026-11-13,40,False,
+WL001,2026-11-13,40,False,
+SU001,2026-11-13,0,False,No formal occasion
+SU002,2026-11-13,0,False,No formal occasion
+SU003,2026-11-13,0,False,Size or fit
+SU004,2026-11-13,0,False,Size or fit
+SU005,2026-11-13,0,False,No formal occasion
