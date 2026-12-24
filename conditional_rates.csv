@@ -1,0 +1,16 @@
+level,Yes,Unsure,No,n,yes_pct,condition
+No,8,4,3,15,53.3,expected_frequent_use
+Unsure,5,4,0,9,55.6,expected_frequent_use
+Yes,46,10,9,65,70.8,expected_frequent_use
+1–2,0,4,10,14,0.0,comfort_band
+3,6,7,2,15,40.0,comfort_band
+4–5,53,7,0,60,88.3,comfort_band
+In-store,31,16,10,57,54.4,purchase_channel
+Online,28,2,2,32,87.5,purchase_channel
+Collection,2,2,1,5,40.0,purchase_motivation
+Discount,9,2,1,12,75.0,purchase_motivation
+Impulse,9,1,2,12,75.0,purchase_motivation
+Need,28,8,6,42,66.7,purchase_motivation
+Other,1,2,0,3,33.3,purchase_motivation
+Replacement,0,1,0,1,0.0,purchase_motivation
+Style,10,2,2,14,71.4,purchase_motivation

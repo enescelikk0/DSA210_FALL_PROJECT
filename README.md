@@ -7,6 +7,14 @@ I used **56 of 94 pieces** in 40 days. My Crocs, bracelet, laptop bag and wallet
 
 The social media idea of “Girl Math” made me wonder how often I actually use the things I expect to wear all the time. My analysis uses personal records from 13 November to 22 December 2026. [Browse the item-level data](joined_inventory.csv) or download [the interactive study](girl_math_study.html) and open it locally to filter all 94 records by category and use.
 
+## What makes a purchase worth repeating?
+
+I would buy 53 of 60 purchases rated 4–5 for comfort again, compared with 0 of 14 rated 1–2. I then grouped 85 purchases using price, wear rate and three ratings. My four everyday pieces formed a separate cluster. Even in the high-rated group with a median wear rate of just 5%, I would buy 50 of 56 pieces again.
+
+[Explore conditional probabilities, K-Means and PCA](WARDROBE_GROUPS.md)
+
+![My 85 purchases projected onto two components, with cluster selection plots](wardrobe_map.png)
+
 ## Which purchases would I skip today?
 
 Of 35 unused purchases, 17 still got a Yes when I asked whether I would buy them again. Three purchases I used got a No. Across all 89 purchases, the 12 I would skip cost 13,198 TRY (11.9% of reported prices). The [purchase review](PURCHASE_REVIEW.md) examines six examples, including two checkout add-ons I would buy again.
@@ -15,7 +23,7 @@ Of 35 unused purchases, 17 still got a Yes when I asked whether I would buy them
 I described two pairs of shoes as impulse purchases and remembered expecting to wear both often. Each carried a nominal price of 5,249 TL. Over 40 days, I wore my grey Under Armour pair 11 times and my white Lacoste pair zero times. I would buy the first again. The second felt too tight. The purchases occurred in different years. This is a personal example, not a controlled comparison of brands or channels.
 
 ## Did my expectations match my use?
-From 13 November to 22 December 2026 I used 56 of 94 items. I later recalled my expectations at purchase, so use could have influenced what I remembered. Each item counts once per day. The workbook also includes reconstructed dates, excluded from these tests.
+From 13 November to 22 December 2026 I used 56 of 94 items. I later recalled my expectations at purchase, so use could have influenced what I remembered. Each item counts once per day. I checked each item total against my personal records and corrected the tracksuit top to 15 days. The workbook also contains reconstructed daily outfits. I excluded those sequences from the analysis. Item totals alone cannot establish which pieces I wore together.
 
 | Expected frequent use | Items | Used at least once | Median share of eligible days worn | Would buy again |
 |---|---:|---:|---:|---:|
