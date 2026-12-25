@@ -1,0 +1,29 @@
+name: Organize wardrobe project once
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/layout-once.yml']
+permissions:
+  contents: write
+jobs:
+  organize:
+    if: github.repository == 'enescelikk0/DSA210_FALL_PROJECT' && github.actor == 'enescelikk0'
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 4
+      - name: Verify migration, move files and update links
+        run: |
+          echo 'fbf9e6ef56561935b1d27fbec663f221f01fe2306d12bc5ef7b110c88f189fc3  organize_once.py' | sha256sum -c -
+          python3 organize_once.py
+          git rm organize_once.py
+          git add -u
+          git add analysis data reports
+          test "$(git ls-files analysis data reports | wc -l)" -eq 42
+          git diff --exit-code HEAD -- index.html girl_math_study.html requirements.txt
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Group data, analysis and reports and simplify project navigation'
+          git push origin HEAD:main
