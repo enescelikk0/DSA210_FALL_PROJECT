@@ -36,4 +36,4 @@ I would check fabric labels before buying the same design in two colors and try 
 
 These six selected examples cannot isolate the effects of fabric, fit or discounts. Season, time owned and personal preferences can affect both use and recall. Zero days applies only to this window.
 
-Run [purchase_review.py](purchase_review.py) from the repository root to reproduce the totals and [case data](purchase_cases.csv) from the [inventory and responses](joined_inventory.csv) and [adjusted prices](inflation_prices.csv). See the [CPI method](INFLATION.md).
+Run [purchase_review.py](../analysis/purchase_review.py) from the repository root to reproduce the totals and [case data](../data/purchase_cases.csv) from the [inventory and responses](../data/joined_inventory.csv) and [adjusted prices](../data/inflation_prices.csv). See the [CPI method](INFLATION.md).

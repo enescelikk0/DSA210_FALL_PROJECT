@@ -43,4 +43,4 @@ All ratings and decisions came from one person in the same exercise. This compar
 
 I used fixed settings. Scaling was fit inside each training fold for logistic regression and KNN. The tree used depth 3 and at least three items per leaf. The forest used 200 trees and at least two items per leaf. Both used seed 210.
 
-After installing [requirements](requirements.txt), run `python compare_models.py` in the project root using [joined_inventory.csv](joined_inventory.csv). See [code](compare_models.py), [all test scores](model_scores.csv), [held-out predictions](model_predictions.csv) and [feature checks](feature_checks.csv).
+After installing [requirements](../requirements.txt), run `python analysis/compare_models.py` in the project root using [joined_inventory.csv](../data/joined_inventory.csv). See [code](../analysis/compare_models.py), [all test scores](../data/model_scores.csv), [held-out predictions](../data/model_predictions.csv) and [feature checks](../data/feature_checks.csv).

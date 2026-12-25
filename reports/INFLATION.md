@@ -17,4 +17,4 @@ I compared prices against days used divided by eligible days during 13 Novemberâ
 
 ## Reproduction and sources
 
-Run `python inflation.py` from the repository root. [Item results](inflation_prices.csv) include a method flag. [Monthly CPI](cpi_monthly.csv) uses the Turkish general consumer price index (2025 = 100), transcribed from [YMMNET](https://ymm.net/TUFE/TUFEGoster) on 24 December 2026. The script checks the November change against [TurkStat bulletin 58299](https://veriportali.tuik.gov.tr/Bulten/Index?p=Tuketici-Fiyat-Endeksi-Kasim-2026-58299) for both the month (1.11%) and year (30.08%).
+Run `python analysis/inflation.py` from the repository root. [Item results](../data/inflation_prices.csv) include a method flag. [Monthly CPI](../data/cpi_monthly.csv) uses the Turkish general consumer price index (2025 = 100), transcribed from [YMMNET](https://ymm.net/TUFE/TUFEGoster) on 24 December 2026. The script checks the November change against [TurkStat bulletin 58299](https://veriportali.tuik.gov.tr/Bulten/Index?p=Tuketici-Fiyat-Endeksi-Kasim-2026-58299) for both the month (1.11%) and year (30.08%).

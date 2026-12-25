@@ -1,4 +1,6 @@
-"""Run from the repository root with python compare_models.py."""
+from pathlib import Path
+ROOT = Path(__file__).resolve().parents[1]
+"""Run from the repository root with python analysis/compare_models.py."""
 import os
 os.environ['OMP_NUM_THREADS']='1'
 os.environ['OPENBLAS_NUM_THREADS']='1'
@@ -17,7 +19,7 @@ from sklearn.tree import DecisionTreeClassifier
 from sklearn.ensemble import RandomForestClassifier
 from sklearn.metrics import accuracy_score,precision_recall_fscore_support,confusion_matrix
 
-d=pd.read_csv('joined_inventory.csv')
+d=pd.read_csv(ROOT / 'data/joined_inventory.csv')
 features=['comfort','fit','style']
 labels=['No','Unsure','Yes']
 assert len(d)==d.code.nunique()==94 and d.retail.sum()==89
@@ -57,9 +59,9 @@ for name,frame,key in [('Category',d,'category'),('Rating profile',d,'profile'),
             drops.append([model,col,metrics[-1],score(y,reduced)[-1],metrics[-1]-score(y,reduced)[-1]])
 result=pd.DataFrame(scores,columns=['test','items','folds','model','accuracy','macro_precision','macro_recall','macro_f1'])
 importance=pd.DataFrame(drops,columns=['model','removed','full_f1','reduced_f1','f1_drop'])
-result.to_csv('model_scores.csv',index=False,float_format='%.6f')
-importance.to_csv('feature_checks.csv',index=False,float_format='%.6f')
-pd.concat(predictions).to_csv('model_predictions.csv',index=False)
+result.to_csv(ROOT / 'data/model_scores.csv',index=False,float_format='%.6f')
+importance.to_csv(ROOT / 'data/feature_checks.csv',index=False,float_format='%.6f')
+pd.concat(predictions).to_csv(ROOT / 'data/model_predictions.csv',index=False)
 print(result.round(4).to_string(index=False))
 print(importance.round(4).to_string(index=False))
 print(matrices)
@@ -90,4 +92,4 @@ ax.axis('off')
 ax.text(.05,.93,'How to read each grid',transform=ax.transAxes,va='top',weight='bold',fontsize=12)
 ax.text(.05,.77,'Rows  ·  My answers\nColumns  ·  Predictions\n\nNumbers count pieces.\nDarker cells show a larger\nshare of each row.\n\nCorrect predictions lie\non the diagonal.',transform=ax.transAxes,va='top',linespacing=1.35)
 fig.suptitle('Would I buy it again?   /   94 items, one category held out at a time',fontsize=15,color='#153443',weight='bold')
-fig.savefig('model_errors.png',dpi=160,bbox_inches='tight')
+fig.savefig(ROOT / 'reports/model_errors.png',dpi=160,bbox_inches='tight')

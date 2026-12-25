@@ -1,3 +1,5 @@
+from pathlib import Path
+ROOT = Path(__file__).resolve().parents[1]
 # %%
 import json
 from pathlib import Path
@@ -7,11 +9,11 @@ from scipy.stats import chi2_contingency, fisher_exact
 
 def load(file):
     return pd.read_csv(file,keep_default_na=False)
-form=Path('purchase_diary.html').read_text()
+form=Path(ROOT / 'analysis/purchase_diary.html').read_text()
 original=pd.DataFrame(json.loads(form.split('const items=')[1].split(', get=id')[0]))
-d=load('inventory.csv')
+d=load(ROOT / 'data/inventory.csv')
 pd.testing.assert_frame_equal(d.astype(str),original.astype(str))
-for file in ['usage.csv','repurchase_answers.csv','purchase_answers.csv']:
+for file in [ROOT / 'data/usage.csv',ROOT / 'data/repurchase_answers.csv',ROOT / 'data/purchase_answers.csv']:
     t=load(file)
     assert len(t)==94 and t.code.is_unique and set(t.code)==set(d.code)
     d=d.merge(t,on='code',validate='one_to_one')
@@ -32,7 +34,7 @@ print('Matched items:',len(d))
 print('Material unknown:',d.main_material.eq('Unknown').sum())
 print(d.groupby('gift').price_try.agg(['size','sum']))
 print(d.groupby('purchase_channel').price_try.agg(['size','sum']))
-d.to_csv('joined_inventory.csv',index=False,float_format='%.6f')
+d.to_csv(ROOT / 'data/joined_inventory.csv',index=False,float_format='%.6f')
 # %%
 scopes={'All items':d,'Retail only':d[d.retail],'Non-summer retail':d[d.retail & ~d.summer],'Non-summer':d[~d.summer],'Non-gifts':d[~d.gift],
         'Non-summer, non-gifts':d[~d.gift & ~d.summer],
@@ -43,7 +45,7 @@ for scope,s in scopes.items():
         results.append([scope,ans,len(g),g.used.sum(),100*g.used.mean(),100*g.wear_rate.median(),g.repeat_yes.sum(),100*g.repeat_yes.mean()])
 result=pd.DataFrame(results,columns=['scope','expected','items','used','used_pct','median_wear_rate_pct','repeat_yes','repeat_yes_pct'])
 print(result.round(2).to_string(index=False))
-result.to_csv('comparisons.csv',index=False,float_format='%.2f')
+result.to_csv(ROOT / 'data/comparisons.csv',index=False,float_format='%.2f')
 print(pd.crosstab(d.expected_frequent_use,d.would_buy_again))
 print(pd.crosstab(d.purchase_channel,d.would_buy_again))
 print(pd.crosstab(d.purchase_motivation,d.would_buy_again))

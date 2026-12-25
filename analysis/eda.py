@@ -1,3 +1,5 @@
+from pathlib import Path
+ROOT = Path(__file__).resolve().parents[1]
 # %%
 import pandas as pd
 import numpy as np
@@ -6,7 +8,7 @@ from pathlib import Path
 from math import ceil
 from io import StringIO
 
-d = pd.read_csv("joined_inventory.csv", keep_default_na=False)
+d = pd.read_csv(ROOT / "data/joined_inventory.csv", keep_default_na=False)
 assert len(d) == d.code.nunique() == 94
 assert d.purchase_channel.isin(['Online','In-store','Gift']).all()
 assert d.retail.equals(d.purchase_channel.isin(['Online','In-store']))
@@ -32,7 +34,7 @@ print(f'Top ten share: {top.price_try.sum()/p.sum():.2%}')
 ink,teal,rose='#23304a','#08776e','#bd4566'
 plt.rcParams.update({'text.color':ink,'axes.labelcolor':ink,'xtick.color':ink,'ytick.color':ink,'axes.spines.top':False,'axes.spines.right':False,'axes.spines.left':False,'axes.spines.bottom':False,'font.size':10})
 def finish(fig,name):
-    fig.savefig(name+'.png',dpi=150,bbox_inches='tight',facecolor='white')
+    fig.savefig(ROOT / 'reports' / (name+'.png'),dpi=150,bbox_inches='tight',facecolor='white')
     plt.show()
 fig,ax=plt.subplots(figsize=(9,3.6))
 ax.hist(p,bins=np.arange(0,10500,500),color=teal,edgecolor='white')

@@ -1,3 +1,5 @@
+from pathlib import Path
+ROOT = Path(__file__).resolve().parents[1]
 """Run from the project root to recalculate the review totals and rebuild the case table."""
 import pandas as pd
 
@@ -10,8 +12,8 @@ notes = {
     'TS005': 'Added to reach a checkout threshold',
     'TS006': 'Added to reach a checkout threshold',
 }
-inventory = pd.read_csv('joined_inventory.csv')
-prices = pd.read_csv('inflation_prices.csv')
+inventory = pd.read_csv(ROOT / 'data/joined_inventory.csv')
+prices = pd.read_csv(ROOT / 'data/inflation_prices.csv')
 d = inventory.merge(prices[['code','central_nov26_try','method']], on='code',
                     how='left', validate='one_to_one')
 assert d.method.notna().all() and len(d)==94
@@ -23,7 +25,7 @@ cases = d.loc[list(notes)].copy()
 cases['owner_note'] = cases.index.map(notes)
 cols = ['brand','color','item','owner_note','purchase_motivation','wear_days',
         'eligible_days','would_buy_again','price_try','central_nov26_try','method']
-cases[cols].to_csv('purchase_cases.csv',float_format='%.2f')
+cases[cols].to_csv(ROOT / 'data/purchase_cases.csv',float_format='%.2f')
 no = d[d.would_buy_again=='No']
 subset = cases[cases.would_buy_again=='No']
 assert subset.central_nov26_try.notna().all()

@@ -18,7 +18,7 @@ For each condition I divided the number of Yes answers by all purchases meeting 
 
 Each block asks a separate question. An online purchase can also be an impulse purchase. I rated comfort and repurchase intent together, which could strengthen their association. Product mix may explain differences between channels. Small groups are especially sensitive to one response.
 
-[All conditional rates, including expectations and other motives](conditional_rates.csv)
+[All conditional rates, including expectations and other motives](../data/conditional_rates.csv)
 
 ## Which items are similar?
 
@@ -48,4 +48,4 @@ I repeated scaling and group selection for each check. Adjusted Rand index (ARI)
 
 The known-month subset preserved assignments. Removing the ratings changed the grouping substantially. Three correlated ratings give my personal preferences considerable weight. The four-item group is small and specific to this window. These results describe one wardrobe and cannot establish causal effects or stable consumer types.
 
-Run [wardrobe_groups.py](wardrobe_groups.py) after [expectations.py](expectations.py) and [inflation.py](inflation.py) from the repository root. [Item assignments and PCA coordinates](wardrobe_groups.csv) join to the inventory by code.
+Run [wardrobe_groups.py](../analysis/wardrobe_groups.py) after [expectations.py](../analysis/expectations.py) and [inflation.py](../analysis/inflation.py) from the repository root. [Item assignments and PCA coordinates](../data/wardrobe_groups.csv) join to the inventory by code.

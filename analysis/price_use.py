@@ -1,3 +1,5 @@
+from pathlib import Path
+ROOT = Path(__file__).resolve().parents[1]
 # %%
 import pandas as pd
 import numpy as np
@@ -6,7 +8,7 @@ from io import StringIO
 import matplotlib.pyplot as plt
 from matplotlib.ticker import PercentFormatter
 
-data = pd.read_csv("joined_inventory.csv")
+data = pd.read_csv(ROOT / "data/joined_inventory.csv")
 d = data.loc[data.purchase_channel.ne('Gift')].copy()
 assert len(d) == d.code.nunique() == 89
 assert d.price_try.gt(0).all() and d.eligible_days.between(1,40).all()
@@ -48,7 +50,7 @@ print(totals.to_string())
 observed = totals.Higher - totals.Lower
 p = (1 + (np.abs(null)>=abs(observed)).sum())/(B+1)
 print('Net score',observed,'| Two-sided permutation p',round(p,4))
-pairs.to_csv('within_type.csv',index=False)
+pairs.to_csv(ROOT / 'data/within_type.csv',index=False)
 # %%
 fig,(ax,bx) = plt.subplots(1,2,figsize=(11,4.6),layout='constrained',width_ratios=[1.25,1])
 navy,teal,red = '#20334e','#007969','#bf4264'
@@ -72,5 +74,5 @@ for a in (ax,bx):
     a.grid(axis='y' if a is ax else 'x',alpha=.2)
     a.set_axisbelow(True)
     a.tick_params(length=0,pad=6)
-fig.savefig('price_use.png',dpi=160,bbox_inches='tight')
+fig.savefig(ROOT / 'reports/price_use.png',dpi=160,bbox_inches='tight')
 plt.show()

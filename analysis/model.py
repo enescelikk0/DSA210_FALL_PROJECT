@@ -1,3 +1,5 @@
+from pathlib import Path
+ROOT = Path(__file__).resolve().parents[1]
 # %%
 from pathlib import Path
 import json
@@ -11,7 +13,7 @@ from sklearn.dummy import DummyClassifier
 from sklearn.model_selection import LeaveOneGroupOut, cross_val_predict
 from sklearn.metrics import accuracy_score, f1_score, confusion_matrix
 
-answers, inventory, usage = [pd.read_csv(f'{name}.csv') for name in ('repurchase_answers','inventory','usage')]
+answers, inventory, usage = [pd.read_csv(ROOT / f'data/{name}.csv') for name in ('repurchase_answers','inventory','usage')]
 for table in (answers, inventory, usage):
     assert len(table) == table.code.nunique() == 94
     assert set(table.code) == set(answers.code)
@@ -42,7 +44,7 @@ for label, groups in [('category',df.group),('profile',profile)]:
         tests[label+'_'+name]=pred
         report(name,y,pred)
     print(pd.DataFrame(confusion_matrix(y,pred,labels=labels),index=labels,columns=labels))
-tests.to_csv('held_out_predictions.csv',index=False)
+tests.to_csv(ROOT / 'data/held_out_predictions.csv',index=False)
 # %%
 decided = y.ne('Unsure')
 print('Secondary check: only',int(decided.sum()),'definite decisions')
@@ -61,6 +63,6 @@ for (_,row),probs in zip(grid.iterrows(),scores):
     matches=y[X.eq(row).all(axis=1)].value_counts().reindex(labels,fill_value=0)
     lookup[''.join(map(str,row))]=[probs.round(7).tolist(),matches.tolist()]
 assert len(lookup)==125 and sum(sum(v[1]) for v in lookup.values())==94
-if Path('template.html').exists():
-    Path('would_i_buy_again.html').write_text(Path('template.html').read_text().replace('__GRID__',json.dumps(lookup)))
+if (ROOT / 'analysis/template.html').exists():
+    (ROOT / 'analysis/would_i_buy_again.html').write_text((ROOT / 'analysis/template.html').read_text().replace('__GRID__',json.dumps(lookup)))
 print('All 125 rating profiles scored.')

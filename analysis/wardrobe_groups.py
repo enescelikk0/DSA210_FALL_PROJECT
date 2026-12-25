@@ -1,3 +1,5 @@
+from pathlib import Path
+ROOT = Path(__file__).resolve().parents[1]
 """Run after expectations.py and inflation.py. All paths are relative to the project root."""
 import os
 os.environ['OMP_NUM_THREADS'] = '1'
@@ -12,8 +14,8 @@ import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 
-items = pd.read_csv('joined_inventory.csv')
-prices = pd.read_csv('inflation_prices.csv')
+items = pd.read_csv(ROOT / 'data/joined_inventory.csv')
+prices = pd.read_csv(ROOT / 'data/inflation_prices.csv')
 d = items.merge(prices[['code','method','central_nov26_try']],on='code',validate='1:1')
 assert len(d)==94 and d.code.is_unique
 d = d.loc[d.retail].copy()
@@ -28,7 +30,7 @@ for field in ['expected_frequent_use','comfort_band','purchase_channel','purchas
     tables.append(t.reset_index().assign(condition=field))
 prob = pd.concat(tables,ignore_index=True)
 assert prob.groupby('condition').n.sum().eq(89).all()
-prob.to_csv('conditional_rates.csv',index=False)
+prob.to_csv(ROOT / 'data/conditional_rates.csv',index=False)
 print(prob.to_string(index=False))
 
 d['rate'] = d.wear_days/d.eligible_days
@@ -57,7 +59,7 @@ pca = PCA(n_components=2,svd_solver='full')
 a[['PC1','PC2']] = pca.fit_transform(X)
 print('Variance',pca.explained_variance_ratio_,pca.explained_variance_ratio_.sum())
 print(pd.DataFrame(pca.components_,columns=features))
-a[['code','cluster','PC1','PC2','would_buy_again']].to_csv('wardrobe_groups.csv',index=False,float_format='%.6f')
+a[['code','cluster','PC1','PC2','would_buy_again']].to_csv(ROOT / 'data/wardrobe_groups.csv',index=False,float_format='%.6f')
 for name,frame,cols in [('Known months',a[a.method=='monthly'],features),
                         ('Without wear rate',a,[c for c in features if c!='rate']),
                         ('Without ratings',a,['log_price','rate'])]:
@@ -91,4 +93,4 @@ for plot in fig.axes:
     plot.set_axisbelow(True)
     plot.grid(color='#e5e8ec')
     plot.tick_params(length=0,pad=6)
-fig.savefig('wardrobe_map.png',bbox_inches='tight',dpi=160)
+fig.savefig(ROOT / 'reports/wardrobe_map.png',bbox_inches='tight',dpi=160)

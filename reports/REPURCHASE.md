@@ -1,7 +1,7 @@
 # Would I buy it again?
 **20 of 38 items I did not use in 40 days received a Yes.** Among unused non-summer pieces the count was 10 of 26. The question asks whether I would repeat the original purchase at its original price, knowing what I know today.
 
-Open would_i_buy_again.html locally to explore all 125 possible profiles. Run `python -m pip install -r requirements.txt` and `python model.py` here to rebuild the simulator and predictions, or run analysis.ipynb. Inputs are the 94 personal responses and the inventory and usage snapshots from the initial project commit. The 40-day usage totals are owner-supplied and used for description only. The simulation includes no photographs, weather or reconstructed outfits.
+Open analysis/would_i_buy_again.html locally to explore all 125 possible profiles. Run `python -m pip install -r requirements.txt` and `python analysis/model.py` here to rebuild the simulator and predictions, or run analysis/analysis.ipynb. Inputs are the 94 personal responses and the inventory and usage snapshots from the initial project commit. The 40-day usage totals are owner-supplied and used for description only. The simulation includes no photographs, weather or reconstructed outfits.
 
 ## What the test measures
 
