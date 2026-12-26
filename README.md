@@ -15,6 +15,14 @@ From 13 November to 22 December 2026 I used **56 of 94 pieces**. My Crocs, brace
 
 The most-used fifth of my wardrobe accounted for 70.2% of use. After removing summer pieces and accessories, I used 50 of 70 pieces and the top fifth accounted for 58.9% of use. Both the items and the denominator changed.
 
+## Did I reach for older clothes?
+
+The 2024 Koton hoodie beat the 2026 Levi’s quarter-zip 11 days to two. Across 63 comparable purchases, the older cohort’s category-weighted use rate was **4.38 percentage points lower** (95% bootstrap interval −15.56 to +5.80, two-sided permutation p = 0.490). Excluding footwear reversed the gap to +1.09 points. My hoodie story does not establish a general preference.
+
+[Explore the year comparison, Lorenz curve and purchase diary](https://enescelikk0.github.io/DSA210_FALL_PROJECT/#evidence) · [Try a new purchase](https://enescelikk0.github.io/DSA210_FALL_PROJECT/#buy)
+
+The item-day Gini fell from **0.6999 to 0.5999** when I excluded accessories and summer pieces. Eight purchases I reconsidered cost 10,429 TL. Two basket fillers still earned a “yes” on repurchase. The spending total cannot measure regret or financial loss.
+
 ## How small was my rotation?
 
 [Rotation planner](https://enescelikk0.github.io/DSA210_FALL_PROJECT/#rotation) · [Price × use matrix](https://enescelikk0.github.io/DSA210_FALL_PROJECT/#matrix) · [Five-pair challenge](https://enescelikk0.github.io/DSA210_FALL_PROJECT/#challenge)

@@ -44,8 +44,58 @@
 #next26{background:#153d34;color:white;padding:12px 26px}
 @media(max-width:740px){.split26{grid-template-columns:1fr;gap:12px}.pane26{padding:12px}.lab{padding:14px}#labnav a{padding:10px 4px;font-size:13px}#answers26{gap:6px}#answers26 .copy{padding:8px}#answers26 .title{font-size:16px}#quad26 button{padding:9px}#scenario26{font-size:12px}}
 </style>
-<div id="labnav" role="navigation" aria-label="Explore the study">
-<a href="#wardrobe">Wardrobe</a><a href="#rotation">Rotation planner</a><a href="#matrix">Price × use</a><a href="#challenge">Girl Math Challenge</a></div>
+<style>
+.big27{display:block;font:normal clamp(32px,4vw,48px) Georgia;margin:14px 0;overflow-wrap:anywhere}
+#inputs27 label{display:block;margin:10px 0;font-size:15px}
+#inputs27 input,#inputs27 select,#lorScope{display:block;width:100%;margin:6px 0;padding:10px;border:1px solid #b5cbbb;border-radius:8px;background:white;color:#173c32;font:inherit}
+#buy hr,#evidence hr{border:none;border-top:1px solid #cddacc;margin:30px 0}
+.scroll27{overflow:auto}.scroll27 table{border-collapse:collapse;width:100%;font-size:15px;min-width:610px}
+.scroll27 td,.scroll27 th{padding:12px;text-align:right}.scroll27 :is(td,th):nth-child(-n+2){text-align:left}
+.scroll27 th{background:#163f35;color:white}.scroll27 tr:nth-child(odd){background:#eef4ea}
+#buy a,#evidence a{color:#155441;font-weight:bold}
+</style><div id="labnav" role="navigation" aria-label="Explore the study">
+<a href="#wardrobe">Wardrobe</a><a href="#rotation">Rotation planner</a><a href="#matrix">Price × use</a><a href="#challenge">Girl Math Challenge</a><a href="#evidence">Purchase analysis</a><a href="#buy">Before buying</a></div>
+<section id="evidence" class="lab" hidden>
+<small>04 / Purchase year</small><h2>Do I reach for older clothes?</h2>
+<p>My 2024 Koton hoodie got 11 days. My 2026 Levi’s quarter-zip got two. I wondered whether the rest of my wardrobe told the same story.</p>
+<div class="split26"><div class="pane26"><h3>Mean share of available days used</h3>
+<p>Each non-summer purchase counts once. I divided days used by days available for each piece before averaging.</p>
+<div id="years27"></div><small>Bars run from 0 to 25%. These raw averages include different mixes of categories.</small></div>
+<div class="pane26"><h3>Comparing within categories</h3><strong class="big27">−4.38 pp</strong>
+<p>2024–25 minus 2026 · 63 pieces<br>95% bootstrap interval −15.56 to +5.80 percentage points · two-sided permutation p = 0.490.</p>
+<p>I found no clear preference for older pieces. Removing footwear moves the gap to +1.09 points. Among tops alone, the two rates were 7.50% and 7.61%.</p></div></div>
+<details><summary>How I tested the difference</summary>
+<p>I kept categories with at least two purchases per cohort. Bottoms and outerwear fell short. I weighted each category’s difference by its share of the 63 purchases. Restricting this to pieces available all 40 days gave −4.26 points (58 pieces).</p>
+<p>I shuffled year-group labels within categories and separately resampled pieces within category and cohort, 20,000 times each. These exploratory checks assume exchangeable pieces under the null. Clothes can be worn together and my wardrobe is one person’s sample. Purchase year alone cannot explain my choices.</p></details>
+<hr><small>05 / Concentration</small><h2>How uneven was my rotation?</h2>
+<div class="split26"><div><label for="lorScope">Pieces included</label><select id="lorScope"><option>Full wardrobe</option><option>Without accessories</option><option>Without accessories or summer pieces</option></select>
+<svg viewBox="0 0 340 246" role="img" aria-label="Lorenz curve of cumulative item-days by cumulative share of pieces, least used first" style="width:100%;display:block">
+<g fill="#47645b" font-size="11"><text x="38" y="14">Share of use</text><text x="2" y="32">100%</text><text x="11" y="120">50%</text><text x="24" y="206">0</text><text x="37" y="222">0</text><text x="166" y="222">50%</text><text x="288" y="222">100%</text><text x="74" y="242">Share of pieces · least used first</text></g>
+<path d="M40 28V204H316 M40 116H316" stroke="#cbd8d2" fill="none"/><path d="M40 204L316 28" stroke="#668878" stroke-dasharray="5 4"/><path id="curve27" fill="#ddeec9" stroke="#184b3e" stroke-width="2.5"/></svg></div>
+<div class="pane26" aria-live="polite"><h3>Gini coefficient</h3><strong id="gini27" class="big27"></strong><p id="half27"></p><p>The dashed line shows equal use. The green curve accumulates use from the least to the most worn piece, including unused items. A larger gap means more concentration. Zero means equal use.</p><small>These are raw item-days across 40 days. Season and time available both matter.</small></div></div>
+<hr><small>06 / Purchase diary</small><h2>Which purchases would I rethink?</h2>
+<p>I revisited eight pieces from my notes. The prices tell me what I spent. They cannot tell me how much I lost.</p>
+<div class="scroll27"><table><thead><tr><th>What happened</th><th>Pieces</th><th>Paid (TL)</th><th>Nov 2026 TL</th><th>Item-days</th></tr></thead><tbody>
+<tr><td>Fabric overlooked</td><td>Two polyester DeFacto tees</td><td>800</td><td>875.94</td><td>0</td></tr>
+<tr><td>Too small</td><td>Koton jeans</td><td>850</td><td>1,449.22</td><td>0</td></tr>
+<tr><td>Too tight</td><td>Lacoste shoes</td><td>5,249</td><td>7,439.66</td><td>0</td></tr>
+<tr><td>Basket threshold</td><td>Mavi and LC Waikiki tees</td><td>830</td><td>Pending</td><td>6</td></tr>
+<tr><td>Outgrown later</td><td>Graduation jacket and trousers</td><td>2,700</td><td>5,361.21</td><td>0</td></tr></tbody></table></div>
+<p><b>10,429 TL paid across eight pieces.</b> The six with CPI data cost 9,599 TL, equivalent to 15,126.03 TL in November 2026. The two December tees each saw three days of use in 18 available days. I would buy both again.</p>
+<p>I outgrew the suit and had no formal occasion. I separated that change from fit issues at purchase. I kept seasonal, sentimental and activity-related absences out of this review.</p>
+<a href="#buy">Try a purchase before paying →</a></section>
+<section id="buy" class="lab" hidden><small>07 / Girl Math purchase simulator</small><h2>Would I wear it enough?</h2>
+<p>Try a possible purchase. Change the example to match your budget and routine. Your answers stay on this page.</p>
+<div class="split26"><div class="pane26" id="inputs27">
+<label>Price (TL)<input type="number" min="0.01" max="1000000" step="0.01" id="price27" value="2500"></label>
+<label>Target cost per wear (TL)<input type="number" min="0.01" max="1000000" step="0.01" id="goal27" value="25"></label>
+<label>Expected wears per month, averaged across seasons<input type="number" min="0.01" max="31" step="0.01" id="pace27" value="4"></label>
+<label>Months I expect to keep wearing it<input type="number" min="1" max="600" step="1" id="life27" value="24"></label>
+<label>Do I already own a suitable alternative?<select id="alt27"><option>Unsure</option><option>Yes</option><option>No</option></select></label>
+<label>Would I want it without the discount?<select id="sale27"><option>Unsure</option><option>Yes</option><option>No</option></select></label>
+</div><div class="pane26" aria-live="polite" id="answer27"></div></div>
+<p class="hint26">I round required wears and months up and planned wears down. This scenario assumes a constant monthly average. My 40-day records cannot predict a purchase’s lifetime.</p>
+<a href="girl_math_study.html#extra">Compare with my existing purchases →</a></section>
 <section class="lab" id="rotation" hidden>
 <small>01 / Wardrobe optimization</small><h2>How much did I rely on a few pieces?</h2>
 <p>Choose a wardrobe size. The planner takes the most-used pieces first to cover the largest possible share of my recorded item-days.</p>
@@ -139,7 +189,7 @@ $('reset').onclick=()=>{controls.forEach(k=>{if(k==='q')$(k).value='';else $(k).
 $('grid').onclick=e=>{let el=e.target.closest('[data-code]');if(el)detail(data.find(r=>r.code===el.dataset.code))}
 $('pop').onclick=e=>{if(e.target===$('pop'))$('pop').close()}
 selectCat('All')
-const screens=['wardrobe','rotation','matrix','challenge']
+const screens=['wardrobe','rotation','matrix','challenge','evidence','buy']
 function showScreen(){
  const id=screens.includes(location.hash.slice(1))?location.hash.slice(1):'wardrobe'
  for(let s of screens)$(s).hidden=s!==id
@@ -235,4 +285,41 @@ function play26(){
  })
 }
 $('next26').onclick=()=>{turn26=(turn26+1)%6;play26()};play26();showScreen()
+for(const year of ['2024','2025','2026']){
+ const a=data.filter(r=>!r.gift&&r.summer==='False'&&r.purchase_period.startsWith(year))
+ const mean=sum26(a,rate)/a.length
+ $('years27').innerHTML+='<div>'+year+' · '+a.length+' pieces · <b>'+(100*mean).toFixed(2)+'%</b></div><div style="background:#d9e5d7;margin:6px 0 16px"><div style="background:#286352;height:12px;width:'+400*mean+'%"></div></div>'
+}
+function concentration27(){
+ const a=scopes26[$('lorScope').selectedIndex].slice().reverse(),n=a.length,total=sum26(a,days)
+ let y=0,area=0,path='M40 204'
+ a.forEach((r,i)=>{
+  const step=days(r)/total
+  area+=(2*y+step)/n
+  y+=step
+  path+=' L'+(40+276*(i+1)/n)+' '+(204-176*y)
+ })
+ $('curve27').setAttribute('d',path)
+ $('gini27').textContent=(1-area).toFixed(4)
+ $('half27').textContent='The least-used '+n/2+' of '+n+' pieces accounted for '+sum26(a.slice(0,n/2),days)+' of '+total+' item-days.'
+}
+$('lorScope').onchange=concentration27
+concentration27()
+function purchase27(){
+ const output=$('answer27'),fields=['price27','goal27','pace27','life27'].map($)
+ if(fields.some(f=>!f.value||!f.validity.valid)){
+  output.textContent='Use positive prices up to 1,000,000 TL, 0.01–31 wears per month and 1–600 whole months. Use up to two decimal places for prices and pace.'
+  return
+ }
+ const [price,goal,pace]=fields.map(f=>Math.round(100*Number(f.value)))
+ const life=Number(fields[3].value),need=Math.ceil(price/goal),months=Math.ceil(100*need/pace),planned=Math.floor(pace*life/100)
+ const money=c=>(c/100).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})+' TL'
+ let advice=planned>=need?'Your plan reaches the target.':'You would need '+(need-planned)+' more wears than planned.'
+ if($('alt27').value==='Yes')advice+=' Try the alternative you own before buying.'
+ if($('sale27').value==='No')advice+=' Revisit the decision after the promotion ends.'
+ if([$('alt27').value,$('sale27').value].includes('Unsure'))advice+=' Check your wardrobe and consider whether the discount is driving your choice.'
+ output.innerHTML='<h3>To reach your target</h3><strong class="big27">'+need+' wears</strong><p>At this pace, allow '+months+' whole months.</p><hr><h3>Your '+life+'-month plan</h3><p>'+planned+' full wears · '+(planned?money(price/planned)+' per wear':'cost per wear undefined')+'</p><p>Maximum price at your target: <b>'+money(goal*planned)+'</b></p><p>'+advice+'</p>'
+}
+$('inputs27').oninput=purchase27
+purchase27()
 </script></html>
