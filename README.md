@@ -15,6 +15,20 @@ From 13 November to 22 December 2026 I used **56 of 94 pieces**. My Crocs, brace
 
 The most-used fifth of my wardrobe accounted for 70.2% of use. After removing summer pieces and accessories, I used 50 of 70 pieces and the top fifth accounted for 58.9% of use. Both the items and the denominator changed.
 
+## How small was my rotation?
+
+[Rotation planner](https://enescelikk0.github.io/DSA210_FALL_PROJECT/#rotation) · [Price × use matrix](https://enescelikk0.github.io/DSA210_FALL_PROJECT/#matrix) · [Five-pair challenge](https://enescelikk0.github.io/DSA210_FALL_PROJECT/#challenge)
+
+| Scope | Recorded item-days | Pieces for 80% | For 90% | For 95% | Median window CPW |
+|---|---:|---:|---:|---:|---:|
+| All 94 pieces | 496 | 27 | 36 | 42 | 96.43 TL |
+| Without accessories | 353 | 27 | 34 | 40 | 110.00 TL |
+| Without accessories and summer items | 348 | 26 | 33 | 39 | 113.44 TL |
+
+The planner ranks items by days used. Thirty items covered 419 of 496 item-days. The result describes this window only. It cannot establish how many items would meet my needs throughout the year. Median window cost per wear divides each used purchase’s original price by its days used, then takes the median. The three samples include 54, 49 and 48 used purchases.
+
+The matrix compares original price and wear rate within categories. Values equal to the median stay in the lower group. The challenge uses selected pairs and stores no responses. [Reproduce the calculations](analysis/rotation.py).
+
 ## What surprised me
 
 | Question | Finding | Evidence |
@@ -54,6 +68,7 @@ python analysis/purchase_review.py
 python analysis/wardrobe_groups.py
 python analysis/model.py
 python analysis/compare_models.py
+python analysis/rotation.py
 ```
 
 The scripts write tables to data/ and plots to reports/. The two public HTML pages contain snapshots. Running the scripts does not rebuild those pages.

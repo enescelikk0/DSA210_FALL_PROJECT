@@ -5,7 +5,80 @@
 </style>
 <nav><span class="logo"><svg viewBox="0 0 40 34"><path d="M15 8a5 5 0 1 1 5 5v3L2 28q-1 2 3 2h30q4 0 3-2L20 16" stroke="currentColor" fill="none" stroke-width="2.7"/></svg>My Digital Wardrobe</span><a href="girl_math_study.html">Study &amp; simulator ↗</a><a href="https://github.com/enescelikk0/DSA210_FALL_PROJECT">GitHub ↗</a></nav>
 <header><div><small>13 Nov – 22 Dec 2026 · Istanbul</small><h1>My wardrobe<br>has a <i>problem.</i></h1><p>I used 56 of my 94 pieces in 40 days. Which ones would I buy again?</p></div><div><div class="line"><b>Wardrobe use</b><strong>59.6%</strong></div><div id="dots" aria-hidden="true"></div><div class="line legend"><span><span style="color:#d5ef98">■</span> 56 used at least once</span><span>38 unused</span></div></div></header>
-<main><div id="tabs" class="tabs" aria-label="Categories"></div>
+<style>
+#labnav{display:flex;gap:7px;margin:18px 0;flex-wrap:wrap}
+#labnav a{flex:1;min-width:135px;background:#e6eee5;color:#193e35;text-decoration:none;padding:11px 13px;border-radius:10px;font-size:14px;font-weight:600;text-align:center}
+#labnav a[aria-current]{background:#153d34;color:white}
+#labnav a:hover{box-shadow:inset 0 0 0 2px #628c72}
+.lab{padding:clamp(14px,3vw,34px);border-radius:18px;background:#fff;border:1px solid #d7e1da}
+.lab p{max-width:78ch}.lab small{color:#486557}.lab h2{font-size:clamp(29px,4vw,43px)}
+.split26{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:20px}
+.pane26{padding:20px;border-radius:14px;background:#f2f5ed;min-width:0}
+#coverage26{display:block;font:normal 54px Georgia;letter-spacing:-2px;margin:12px 0}
+#range26{width:100%;accent-color:#235c45;padding:0}
+.lab button:hover,.lab button[aria-pressed=true]{background:#163f35;color:white}
+.lab button{font-size:14px}.lab details{margin-top:18px}.lab summary{cursor:pointer;font-weight:bold}
+.lab .hint26{font-size:13px;color:#4d635d;line-height:1.55}
+#targets26{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+#targets26 button{flex:1;padding:8px;white-space:nowrap}
+#scope26,#category26{width:100%;margin:5px 0}
+#pieces26{display:grid;gap:4px;grid-template-columns:repeat(12,1fr);margin:14px 0}
+#pieces26 span{height:12px;background:#d8e0d4;border-radius:3px}
+#pieces26 .keep26{background:#25624f}
+#list26{max-height:235px;overflow:auto}
+#list26 button,#matches26 button{display:flex;justify-content:space-between;width:100%;margin-top:5px;text-align:left;gap:7px}
+#list26 b,#matches26 b{white-space:nowrap}
+.scroll26{overflow-x:auto}#scenario26{width:100%;border-collapse:collapse;margin:12px 0;font-size:14px}
+#scenario26 th,#scenario26 td{text-align:right;padding:11px 9px;border-bottom:1px solid #dce6df;white-space:nowrap}
+#scenario26 :is(th,td):first-child{text-align:left}#scenario26 .picked{background:#e5f2cf}
+#quad26{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:15px 0}
+#quad26 button{text-align:left;border-radius:12px;min-height:110px;padding:14px}
+#quad26 button strong{display:block;font:32px Georgia;margin-top:12px}
+#quad26 button span{display:block;font-size:13px}
+#matches26{max-height:333px;overflow:auto}
+#answers26{display:grid;grid-template-columns:1fr 1fr;gap:14px;max-width:690px;margin:20px auto}
+#challenge{text-align:center}#challenge p{margin:10px auto}#answers26 button{overflow:hidden;padding:0;color:#193d34;background:white}
+#answers26 button .badge,#answers26 .code{display:none}
+#answers26 button.hit{border:3px solid #187052}#answers26 button.miss{border:3px solid #bb553e}
+#answers26 button:disabled{cursor:default}#answers26 .copy{padding:12px}
+#next26{background:#153d34;color:white;padding:12px 26px}
+@media(max-width:740px){.split26{grid-template-columns:1fr;gap:12px}.pane26{padding:12px}.lab{padding:14px}#labnav a{padding:10px 4px;font-size:13px}#answers26{gap:6px}#answers26 .copy{padding:8px}#answers26 .title{font-size:16px}#quad26 button{padding:9px}#scenario26{font-size:12px}}
+</style>
+<div id="labnav" role="navigation" aria-label="Explore the study">
+<a href="#wardrobe">Wardrobe</a><a href="#rotation">Rotation planner</a><a href="#matrix">Price × use</a><a href="#challenge">Girl Math Challenge</a></div>
+<section class="lab" id="rotation" hidden>
+<small>01 / Wardrobe optimization</small><h2>How much did I rely on a few pieces?</h2>
+<p>Choose a wardrobe size. The planner takes the most-used pieces first to cover the largest possible share of my recorded item-days.</p>
+<div class="split26"><div class="pane26">
+<label for="scope26">Items to include</label><select id="scope26"><option>All pieces</option><option>Exclude accessories</option><option>Exclude accessories and summer pieces</option></select>
+<div class="line"><label for="range26">Keep in rotation</label><b id="n26"></b></div>
+<input id="range26" type="range" min="1" value="27" max="94">
+<p class="hint26">Jump to the fewest pieces covering at least</p><div id="targets26"></div>
+<div id="pieces26" aria-hidden="true"></div>
+<div class="hint26">Each square represents a piece. Dark squares show the selection.</div></div>
+<div><small>Share of recorded use</small><div aria-live="polite"><strong id="coverage26"></strong><p id="days26"></p><p id="total26"></p></div>
+<details><summary>See selected pieces and their use days</summary><div id="list26"></div></details>
+<details><summary>Most-used pieces by category</summary><div id="leaders26"></div></details>
+<p class="hint26">Ties favor the lower original cost, then item code. Gifts count toward use and add zero to purchase spending. This maximizes coverage for a fixed size. It does not minimize spending or guarantee a complete outfit.</p></div></div>
+<h3>How the results change with scope</h3>
+<div class="scroll26"><table id="scenario26"></table></div>
+<p class="hint26">80%, 90% and 95% show minimum item counts. The last two columns use purchased items only. Window CPW is original price divided by days used in these 40 days. Unused pieces have no defined ratio. A smaller rotation is a retrospective scenario, not a year-round recommendation.</p>
+</section>
+<section class="lab" id="matrix" hidden>
+<small>02 / Wardrobe efficiency matrix</small><h2>Price and use within a category</h2>
+<p>Select a quadrant to explore the items in it. Each category has its own price and use benchmarks.</p>
+<div class="split26"><div class="pane26"><label for="category26">Category</label><select id="category26"></select><p id="med26"></p><div id="quad26"></div>
+<p class="hint26">Price increases upward. Use increases to the right. Higher means strictly above the category median. Equal values stay in the lower group.</p></div>
+<div><h3 id="quadTitle26"></h3><div id="matches26" aria-live="polite"></div></div></div>
+<p class="hint26">Based on original prices and days used divided by eligible days. Gifts are excluded. I require at least five purchases and variation on both axes. Outerwear has only two purchases and formalwear has no use in this window. A less-used item may still serve a purpose.</p>
+</section>
+<section class="lab" id="challenge" hidden>
+<small id="round26"></small><h2 id="question26"></h2>
+<p id="intro26">Choose the piece I used on more days. Both were available for all 40 days.</p>
+<div id="answers26"></div><p id="feedback26" aria-live="polite"></p><button id="next26" hidden>Next pair</button>
+<p class="hint26">Five selected comparisons from my wardrobe. Your score stays in this tab. No answers are collected.</p>
+</section>
+<main id="wardrobe"><div id="tabs" class="tabs" aria-label="Categories"></div>
 <div class="filters"><input id="q" type="search" aria-label="Search wardrobe" placeholder="Search items, colors or codes"><select id="brand" aria-label="Brand"><option value="">All brands</option></select><select id="usage" aria-label="Use"><option value="">Any use</option><option>Used</option><option>Unused</option><option>10+ days</option></select><select id="again" aria-label="Buy again"><option value="">Buy again?</option><option>Yes</option><option>No</option><option>Unsure</option></select><select id="sort" aria-label="Sort items"><option>Featured</option><option>Most used</option><option>Least used</option><option>Price ↑</option><option>Price ↓</option></select></div>
 <div class="line meta"><span id="count" aria-live="polite"></span><button class="reset" id="reset">Reset filters</button></div><div id="grid"></div></main>
 <footer>Enes Çelik · DSA210 · Illustrations represent item types and colors. Bars show days used as a share of days available. Prices are original amounts in TRY. Gifts have no purchase price here. A zero applies only to this study window.</footer>
@@ -66,4 +139,100 @@ $('reset').onclick=()=>{controls.forEach(k=>{if(k==='q')$(k).value='';else $(k).
 $('grid').onclick=e=>{let el=e.target.closest('[data-code]');if(el)detail(data.find(r=>r.code===el.dataset.code))}
 $('pop').onclick=e=>{if(e.target===$('pop'))$('pop').close()}
 selectCat('All')
+const screens=['wardrobe','rotation','matrix','challenge']
+function showScreen(){
+ const id=screens.includes(location.hash.slice(1))?location.hash.slice(1):'wardrobe'
+ for(let s of screens)$(s).hidden=s!==id
+ for(let link of $('labnav').children)if(link.hash==='#'+id)link.setAttribute('aria-current','page');else link.removeAttribute('aria-current')
+ if(location.hash) $('labnav').scrollIntoView({block:'start'})
+}
+window.addEventListener('hashchange',showScreen)
+const sum26=(rows,f)=>rows.reduce((n,r)=>n+f(r),0),days=r=>r.wear_days,cost=r=>r.gift?0:r.price_try,rate=r=>days(r)/r.eligible_days
+const pct26=n=>(100*n).toFixed(1)+'%',median26=values=>{const a=values.slice().sort((a,b)=>a-b),i=Math.floor(a.length/2);return a.length%2?a[i]:(a[i]+a[i-1])/2}
+const rank26=(a,b)=>days(b)-days(a)||cost(a)-cost(b)||a.code.localeCompare(b.code)
+const scopes26=[data,data.filter(r=>r.group!=='Accessories'),data.filter(r=>r.group!=='Accessories'&&r.summer==='False')].map(a=>a.slice().sort(rank26))
+function minimum26(a,target){
+ let threshold=target*sum26(a,days),n=0
+ return a.findIndex(r=>{n+=100*days(r);return n>=threshold})+1
+}
+const itemName=r=>r.brand+' · '+r.color+' '+r.item
+function listItems26(container,rows,stats){
+ container.replaceChildren()
+ for(let r of rows){let b=document.createElement('button');b.innerHTML='<span>'+itemName(r)+' · '+r.code+'</span><b>'+stats(r)+'</b>';b.onclick=()=>detail(r);container.append(b)}
+ if(!rows.length)container.textContent='No items in this group.'
+}
+function scopeChange26(){
+ const i=$('scope26').selectedIndex,a=scopes26[i]
+ $('range26').max=a.length
+ $('targets26').replaceChildren()
+ for(let p of [80,90,95]){
+  let b=document.createElement('button'),k=minimum26(a,p)
+  b.textContent=p+'% · '+k;b.onclick=()=>{$('range26').value=k;rotate26()};$('targets26').append(b)
+ }
+ $('scenario26').innerHTML='<thead><tr>'+['Scope','Pieces','Item-days','80%','90%','95%','Median price','Median window CPW'].map(x=>'<th>'+x+'</th>').join('')+'</tr></thead><tbody>'+scopes26.map((s,j)=>{
+  let retail=s.filter(r=>!r.gift),used=retail.filter(days)
+  return '<tr class="'+(i===j?'picked':'')+'">'+[['All','No accessories','No accessories or summer'][j],s.length,sum26(s,days),...[80,90,95].map(t=>minimum26(s,t)),money(median26(retail.map(cost))),money(median26(used.map(r=>cost(r)/days(r))))+' (n='+used.length+')'].map(x=>'<td>'+x+'</td>').join('')+'</tr>'
+ }).join('')+'</tbody>'
+ $('leaders26').innerHTML=[...new Set(a.map(r=>r.group))].sort().map(g=>{let rows=a.filter(r=>r.group===g),max=days(rows[0]);return '<p><b>'+g+'</b> · '+(max?rows.filter(r=>days(r)===max).map(itemName).join(', ')+' ('+max+' days)':'No use recorded')+'</p>'}).join('')
+ rotate26()
+}
+function rotate26(){
+ const a=scopes26[$('scope26').selectedIndex],k=Number($('range26').value),kept=a.slice(0,k),v=sum26(kept,days),n=sum26(a,days)
+ $('n26').textContent=k+' / '+a.length
+ $('coverage26').textContent=pct26(v/n)
+ $('days26').textContent=v+' of '+n+' item-days covered · '+(n-v)+' outside the selection'
+ $('total26').textContent='Original purchase prices · '+money(sum26(kept,cost))+' of '+money(sum26(a,cost))
+ $('pieces26').innerHTML=a.map((r,i)=>'<span class="'+(i<k?'keep26':'')+'"></span>').join('')
+ listItems26($('list26'),kept,r=>days(r)+' d')
+}
+$('scope26').onchange=scopeChange26;$('range26').oninput=rotate26;scopeChange26()
+const group26=g=>data.filter(r=>r.group===g&&!r.gift)
+for(let g of new Set(data.map(r=>r.group))){
+ const rows=group26(g)
+ if(rows.length>=5&&new Set(rows.map(cost)).size>1&&new Set(rows.map(rate)).size>1)$('category26').add(new Option(g,g))
+}
+function matrix26(){
+ const rows=group26($('category26').value),p=median26(rows.map(cost)),u=median26(rows.map(rate))
+ $('med26').textContent=rows.length+' purchases · medians '+money(p)+' and '+pct26(u)
+ $('quad26').replaceChildren()
+ for(let j=0;j<4;j++){
+  let subset=rows.filter(r=>(cost(r)>p?0:2)+(rate(r)>u?1:0)===j).sort((a,b)=>rate(b)-rate(a)||rank26(a,b))
+  let b=document.createElement('button'),price=j<2?'Higher price':'Lower price',use=j%2?'Higher use':'Lower use'
+  b.innerHTML='<span>'+price+' · '+use+'</span><strong>'+subset.length+'</strong>'
+  b.onclick=()=>{for(let el of $('quad26').children)el.setAttribute('aria-pressed',el===b);$('quadTitle26').textContent=price+' · '+use;listItems26($('matches26'),subset,r=>money(cost(r))+' / '+pct26(rate(r)))}
+  $('quad26').append(b)
+ }
+ $('quad26').children[3].click()
+}
+$('category26').onchange=matrix26;matrix26()
+const pairs26=[['HD002','ZS003'],['SN001','RS002'],['WJ001','RJ001'],['BP002','BP001'],['SP001','SP002']].map(pair=>pair.map(code=>data.find(r=>r.code===code)))
+let turn26=0,score26=0
+function play26(){
+ $('round26').textContent='Girl Math Challenge · '+(turn26<5?'Round '+(turn26+1)+' / 5':'Complete')+' · Score '+score26+'/5'
+ $('answers26').replaceChildren();$('feedback26').textContent='';$('next26').hidden=true
+ $('intro26').hidden=turn26===5
+ if(turn26===5){
+  $('question26').textContent='You got '+score26+' of 5 right.'
+  $('feedback26').textContent='The cheaper item led twice and the pricier item led twice. The two equally priced shoes had different outcomes. Across the full study, price alone was a weak clue.'
+  $('next26').hidden=false;$('next26').textContent='Play again';return
+ }
+ $('question26').textContent='Which did I use more often?'
+ const pair=pairs26[turn26].slice()
+ if(Math.random()<.5)pair.reverse()
+ let winner=days(pair[0])>days(pair[1])?0:1
+ pair.forEach((r,i)=>{
+  const b=document.createElement('button')
+  b.innerHTML=art(r)+'<span class="copy"><span class="label">'+r.brand+'</span><span class="title">'+r.color+' '+r.item+'</span>'+money(cost(r))+'</span>'
+  b.onclick=()=>{
+   if(b.disabled)return
+   if(i===winner)score26++
+   Array.from($('answers26').children).forEach((btn,k)=>{btn.disabled=true;btn.className=k===winner?'hit':'miss';btn.querySelector('.badge').style.display='block'})
+   $('round26').textContent='Round '+(turn26+1)+' / 5 · Score '+score26+'/5'
+   $('feedback26').textContent=(i===winner?'Correct! ':'This one went the other way. ')+itemName(pair[winner])+' · '+days(pair[winner])+' days versus '+days(pair[1-winner])+'.'
+   $('next26').hidden=false;$('next26').textContent=turn26===4?'See score':'Next pair'
+  }
+  $('answers26').append(b)
+ })
+}
+$('next26').onclick=()=>{turn26=(turn26+1)%6;play26()};play26();showScreen()
 </script></html>
