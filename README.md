@@ -1,7 +1,7 @@
 # My Wardrobe Has a Problem
 **Enes Çelik · DSA210 · Sabancı University · Fall 2026**
 
-[**Explore my digital wardrobe →**](https://enescelikk0.github.io/DSA210_FALL_PROJECT/)  ·  [Read the study and try the simulator](https://enescelikk0.github.io/DSA210_FALL_PROJECT/girl_math_study.html)
+[**Final report (PDF)**](Final_Report.pdf)  ·  [**Explore my digital wardrobe →**](https://enescelikk0.github.io/DSA210_FALL_PROJECT/)  ·  [Read the study and try the simulator](https://enescelikk0.github.io/DSA210_FALL_PROJECT/girl_math_study.html)
 
 Two pairs of shoes cost me 5,249 TL each. Over 40 days I wore my grey Under Armour pair 11 times and my white Lacoste pair zero times. The Lacostes felt too tight. I bought the pairs in different years, but seeing the same price beside such different outcomes made me curious.
 
