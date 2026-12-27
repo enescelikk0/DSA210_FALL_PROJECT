@@ -104,3 +104,43 @@ for case,codes in cases.items():
     print(case,end=': ')
     cost_summary(codes)
 cost_summary(sum(cases.values(),[]))
+
+# Spending and use. Include both the price and the days of purchases only.
+paid = d.loc[d.retail].merge(prices[['central_nov26_try','low_nov26_try','high_nov26_try']],
+                             left_on='code', right_index=True, validate='one_to_one')
+assert len(paid) == 89 and paid.wear_days.sum() == 490
+def category_cost(a):
+    used = a[a.wear_days > 0]
+    days = used.wear_days.sum()
+    return dict(n=len(a), used=len(used), days=days, paid=a.price_try.sum(),
+                idle=a.price_try.sum()-used.price_try.sum(),
+                median=used.window_cpw.median(),
+                pooled_used=used.price_try.sum()/days if days else np.nan,
+                pooled_all=a.price_try.sum()/days if days else np.nan)
+
+categories = pd.DataFrame({g: category_cost(a) for g,a in paid.groupby('group')}).T
+print(categories.sort_values('pooled_all').to_string())
+special = ['Collection','Sentimental value','Football on hold','Left at home','No formal occasion']
+samples = {'All purchases':paid, 'Non-summer':paid[~paid.summer],
+           'Everyday scope':paid[~paid.summer & ~paid.non_usage_reason.isin(special)]}
+for name, a in samples.items():
+    idle = a[a.wear_days == 0]
+    assert idle.central_nov26_try.notna().all()
+    print(name, len(a), len(idle), a.price_try.sum(), idle.price_try.sum(),
+          idle.price_try.sum()/a.price_try.sum(),idle.purchase_period.str.len().eq(4).sum(),
+          idle[['low_nov26_try','central_nov26_try','high_nov26_try']].sum().round(2).tolist())
+
+# Split ties at the boundary proportionally to avoid choosing by item code.
+def fifth(column, high):
+    k = ceil(len(paid)/5)
+    x = paid[column]
+    boundary = x.sort_values(ascending=not high).iloc[k-1]
+    inside = x.gt(boundary) if high else x.lt(boundary)
+    tied = x.eq(boundary)
+    w = inside.astype(float) + tied*(k-inside.sum())/tied.sum()
+    assert np.isclose(w.sum(),k)
+    totals = paid[['price_try','wear_days']]
+    return (totals.mul(w, axis=0).sum()/totals.sum()*100).round(2).tolist(), boundary, tied.sum(), k-inside.sum()
+
+for col,high in [('price_try',True),('price_try',False),('wear_days',True)]:
+    print(col, high, fifth(col,high))
