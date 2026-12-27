@@ -15,6 +15,15 @@ From 13 November to 22 December 2026 I used **56 of 94 pieces**. My Crocs, brace
 
 The most-used fifth of my wardrobe accounted for 70.2% of use. After removing summer pieces and accessories, I used 50 of 70 pieces and the top fifth accounted for 58.9% of use. Both the items and the denominator changed.
 
+## [Spending vs. use](https://enescelikk0.github.io/DSA210_FALL_PROJECT/#spending)
+
+I used **5 of 11 purchased accessories**. Their median individual cost per recorded day was 12.50 TL. Dividing the five prices combined by 143 item-days gave 11.88 TL. Including the six unused purchases raised that pooled figure to **42.64 TL**, still the lowest measurable category cost. An unused item has no individual CPW.
+
+- **Idle capital.** Of 38 unused pieces, three were gifts. The other 35 cost 54,165 TL, or 48.72% of original spending. This is 72,985.02 TL in November 2026 purchasing power. Five missing months yield a range of 72,538.35–73,668.07 TL using annual CPI extremes. This spending does not establish a loss.
+- **Money vs. usage.** The 18 most expensive purchases accounted for 61.54% of spending and 14.49% of use. The cheapest 18 accounted for 3.73% and 30.20%. The most-used fifth accounted for 23.54% and 69.39%. Four pieces tied for the final two places by use, so each received half weight.
+
+These comparisons use 89 purchases and 490 item-days, excluding gifts on both sides. [Reproduce the calculations](analysis/rotation.py).
+
 ## Did I reach for older clothes?
 
 The 2024 Koton hoodie beat the 2026 Levi’s quarter-zip 11 days to two. Across 63 comparable purchases, the older cohort’s category-weighted use rate was **4.38 percentage points lower** (95% bootstrap interval −15.56 to +5.80, two-sided permutation p = 0.490). Excluding footwear reversed the gap to +1.09 points. My hoodie story does not establish a general preference.
