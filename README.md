@@ -58,7 +58,9 @@ The matrix compares original price and wear rate within categories. Values equal
 
 ## Data and limitations
 
-I checked my item-level totals against my personal records, including the corrected tracksuit top count. I excluded reconstructed daily outfits. Wear rates use only days each piece was available. The winter window cannot establish lifetime cost per wear, so the simulator keeps hypothetical lifetime use separate.
+I checked all 94 item totals individually against my personal records. My working spreadsheet included reconstructed daily outfits and labeled 79 initial totals as model outputs. I use the reviewed totals as personal self-reports. I assigned the tracksuit top 15 days based on the matching bottoms, bringing the total from 481 to 496 item-days. I excluded the reconstructed dates, outfit combinations and weather. [Methods and limitations](Final_Report.pdf) are on page 2.
+
+Wear rates use only days each piece was available. The winter window cannot establish lifetime cost per wear, so the simulator keeps hypothetical lifetime use separate.
 
 Five gifts have hypothetical repurchase answers and are excluded from spending. Original prices are self-reported. The November 2026 CPI comparison covers 69 known purchase months plus a separate scenario with 16 year-only estimates. Four December purchases await CPI.
 
@@ -88,6 +90,6 @@ python analysis/compare_models.py
 python analysis/rotation.py
 ```
 
-The scripts write tables to data/ and plots to reports/. The two public HTML pages contain snapshots. Running the scripts does not rebuild those pages.
+The scripts write tables to data/ and plots to reports/. The notebooks include data snapshots. Run each in a fresh kernel to avoid carrying plot settings between notebooks. Use the Python scripts above to reproduce the results from the repository files. The public web pages and PDF are static exports and require separate updates.
 
 </details>
