@@ -1,40 +1,38 @@
 # My Wardrobe Has a Problem
+
 **Enes Çelik · DSA210 · Sabancı University · Fall 2026**
 
-[**Final report (PDF)**](Final_Report.pdf)  ·  [**Explore my digital wardrobe →**](https://enescelikk0.github.io/DSA210_FALL_PROJECT/)  ·  [Read the study and try the simulator](https://enescelikk0.github.io/DSA210_FALL_PROJECT/girl_math_study.html)
+I expected to use 75–80% of my wardrobe. In 40 days, I used **56 of 94 pieces (59.6%)**.
 
-Two pairs of shoes cost me 5,249 TL each. Over 40 days I wore my grey Under Armour pair 11 times and my white Lacoste pair zero times. The Lacostes felt too tight. I bought the pairs in different years, but seeing the same price beside such different outcomes made me curious.
+[**Explore the wardrobe →**](https://enescelikk0.github.io/DSA210_FALL_PROJECT/) · [**Play the five-question challenge**](https://enescelikk0.github.io/DSA210_FALL_PROJECT/#challenge) · [**Read the report (PDF)**](Final_Report.pdf)
 
-I had seen people use “Girl Math” to justify a purchase by dividing its price by the number of times they imagined wearing it. **How much of my wardrobe did I actually use, and what would I buy again?**
+I paid 5,249 TL for each of two pairs of shoes. Over those 40 days, I wore the grey Under Armour pair 11 times. The white Lacostes felt too tight, so I wore them zero times. Social media’s “Girl Math” gave me a question to test. **How well did the value I imagined at checkout match what I actually wore?**
 
-## Forty days in my wardrobe
+## Three findings to explore
 
-From 13 November to 22 December 2026 I used **56 of 94 pieces**. My Crocs, bracelet, laptop bag and wallet alone accounted for 160 of 496 item-days. Each piece counts once per day, even if I wore it twice.
+| What I found | Try it |
+|---|---|
+| **27 pieces** accounted for 401 of 496 item-days (80.8%). | [Change the size of my rotation](https://enescelikk0.github.io/DSA210_FALL_PROJECT/#rotation) |
+| **Six unused accessories** pushed the category cost from 11.88 to 42.64 TL per item-day. Accessories still had the lowest measurable cost. | [Include or exclude unused purchases](https://enescelikk0.github.io/DSA210_FALL_PROJECT/#spending) |
+| **17 of 35** unused purchases were things I would still buy again. | [Try the repurchase model](https://enescelikk0.github.io/DSA210_FALL_PROJECT/girl_math_study.html#repurchase) |
+
+One item-day means one piece used on one day. The totals are my reviewed self-reports for 13 November–22 December 2026 in Istanbul. Spending comparisons exclude five gifts and their six item-days.
+
+**Considering a purchase?** [Enter your price and monthly wear estimate](https://enescelikk0.github.io/DSA210_FALL_PROJECT/#buy) to see how long it would take to hit your cost-per-wear target.
+
+## Evidence and methods
+
+<details>
+<summary>How concentrated was use, and how much did unused pieces cost?</summary>
 
 ![Cumulative share of use, with and without summer pieces and accessories](reports/concentration.png)
 
-The most-used fifth of my wardrobe accounted for 70.2% of use. After removing summer pieces and accessories, I used 50 of 70 pieces and the top fifth accounted for 58.9% of use. Both the items and the denominator changed.
-
-## [Spending vs. use](https://enescelikk0.github.io/DSA210_FALL_PROJECT/#spending)
-
-I used **5 of 11 purchased accessories**. Their median individual cost per recorded day was 12.50 TL. Dividing the five prices combined by 143 item-days gave 11.88 TL. Including the six unused purchases raised that pooled figure to **42.64 TL**, still the lowest measurable category cost. An unused item has no individual CPW.
+The most-used fifth accounted for 70.2% of use. After excluding summer pieces and accessories, I used 50 of 70 pieces and the top fifth accounted for 58.9% of use. The item-day Gini fell from 0.6999 to 0.5999.
 
 - **Idle capital.** Of 38 unused pieces, three were gifts. The other 35 cost 54,165 TL, or 48.72% of original spending. This is 72,985.02 TL in November 2026 purchasing power. Five missing months yield a range of 72,538.35–73,668.07 TL using annual CPI extremes. This spending does not establish a loss.
 - **Money vs. usage.** The 18 most expensive purchases accounted for 61.54% of spending and 14.49% of use. The cheapest 18 accounted for 3.73% and 30.20%. The most-used fifth accounted for 23.54% and 69.39%. Four pieces tied for the final two places by use, so each received half weight.
 
 These comparisons use 89 purchases and 490 item-days, excluding gifts on both sides. [Reproduce the calculations](analysis/rotation.py).
-
-## Did I reach for older clothes?
-
-The 2024 Koton hoodie beat the 2026 Levi’s quarter-zip 11 days to two. Across 63 comparable purchases, the older cohort’s category-weighted use rate was **4.38 percentage points lower** (95% bootstrap interval −15.56 to +5.80, two-sided permutation p = 0.490). Excluding footwear reversed the gap to +1.09 points. My hoodie story does not establish a general preference.
-
-[Explore the year comparison, Lorenz curve and purchase diary](https://enescelikk0.github.io/DSA210_FALL_PROJECT/#evidence) · [Try a new purchase](https://enescelikk0.github.io/DSA210_FALL_PROJECT/#buy)
-
-The item-day Gini fell from **0.6999 to 0.5999** when I excluded accessories and summer pieces. Eight purchases I reconsidered cost 10,429 TL. Two basket fillers still earned a “yes” on repurchase. The spending total cannot measure regret or financial loss.
-
-## How small was my rotation?
-
-[Rotation planner](https://enescelikk0.github.io/DSA210_FALL_PROJECT/#rotation) · [Price × use matrix](https://enescelikk0.github.io/DSA210_FALL_PROJECT/#matrix) · [Five-pair challenge](https://enescelikk0.github.io/DSA210_FALL_PROJECT/#challenge)
 
 | Scope | Recorded item-days | Pieces for 80% | For 90% | For 95% | Median window CPW |
 |---|---:|---:|---:|---:|---:|
@@ -46,7 +44,21 @@ The planner ranks items by days used. Thirty items covered 419 of 496 item-days.
 
 The matrix compares original price and wear rate within categories. Values equal to the median stay in the lower group. The challenge uses selected pairs and stores no responses. [Reproduce the calculations](analysis/rotation.py).
 
-## What surprised me
+[Compare price and use within categories](https://enescelikk0.github.io/DSA210_FALL_PROJECT/#matrix)
+
+</details>
+
+<details>
+<summary>Did I prefer older clothes?</summary>
+
+The 2024 Koton hoodie beat the 2026 Levi’s quarter-zip 11 days to two. Across 63 comparable purchases, the older cohort’s category-weighted use rate was **4.38 percentage points lower** (95% bootstrap interval −15.56 to +5.80, two-sided permutation p = 0.490). Excluding footwear reversed the gap to +1.09 points. My hoodie story does not establish a general preference.
+
+[Explore the year comparison, Lorenz curve and purchase diary](https://enescelikk0.github.io/DSA210_FALL_PROJECT/#evidence). Eight pieces I reconsidered cost 10,429 TL. This amount cannot measure regret or financial loss.
+
+</details>
+
+<details>
+<summary>How did expectations, price and comfort relate to my choices?</summary>
 
 | Question | Finding | Evidence |
 |---|---|---|
@@ -55,6 +67,8 @@ The matrix compares original price and wear rate within categories. Values equal
 | Did I regret unused purchases? | I would still buy 17 of the 35 unused purchases again. Of the 54 I used, three received a No. | [Six examples](reports/PURCHASE_REVIEW.md) |
 | What distinguished the pieces I valued? | I would buy 53 of 60 items rated highly for comfort again, compared with 0 of 14 rated low. | [Conditional rates, clustering and PCA](reports/WARDROBE_GROUPS.md) |
 | Could a model reproduce my answers? | Logistic regression matched 80 of 94 answers with one category held out at a time. The majority baseline matched 62. | [Five models](reports/MODEL_COMPARISON.md) · [Repurchase experiment](reports/REPURCHASE.md) |
+
+</details>
 
 ## Data and limitations
 
