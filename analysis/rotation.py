@@ -11,7 +11,8 @@ d['cost'] = d.price_try.where(d.retail,0)
 d['use_rate'] = d.wear_days/d.eligible_days
 d['window_cpw'] = d.price_try.where(d.retail)/d.wear_days.where(d.wear_days>0)
 scopes = {'All': d, 'No accessories': d[d.group!='Accessories'],
-          'No accessories or summer': d[(d.group!='Accessories') & ~d.summer]}
+          'No accessories or summer': d[(d.group!='Accessories') & ~d.summer],
+          'Without everyday four': d[d.wear_days < 40]}
 
 def ranking(frame):
     # For any fixed item count, the largest counts maximize the sum.
@@ -144,3 +145,83 @@ def fifth(column, high):
 
 for col,high in [('price_try',True),('price_try',False),('wear_days',True)]:
     print(col, high, fifth(col,high))
+
+# Descriptive rank associations. Original prices, no gifts, zero uses retained.
+from scipy.stats import kendalltau
+assert set(d.loc[d.wear_days.eq(40),'code']) == {'SL001','BR001','BP002','WL001'}
+pairs29 = [('price_try','comfort'), ('price_try','style'), ('price_try','fit'),
+           ('comfort','use_rate'), ('style','use_rate'), ('fit','use_rate'),
+           ('price_try','use_rate')]
+
+def ranks29(a):
+    return [float(kendalltau(a[x],a[y]).statistic)
+            if min(a[x].nunique(),a[y].nunique()) > 1 else None for x,y in pairs29]
+
+groups29 = {'All purchases': paid, 'Without everyday four':paid[paid.wear_days<40],
+            **dict(list(paid.groupby('group')))}
+print('Kendall tau-b',pairs29)
+for name,a in groups29.items():
+    print(name,len(a),[round(x,4) if x is not None else '-' for x in ranks29(a)])
+
+# Hypothetical error rates, not estimated from my records. Independent item shocks.
+# Eligible-day caps are fixed. No change to the source counts.
+def stress29(p_change, p_missed, seed=21029, runs=10000):
+    rng=np.random.default_rng(seed)
+    base=d.wear_days.to_numpy()
+    cap=d.eligible_days.to_numpy()
+    u=rng.random((runs,len(base)))
+    shock=np.where(base==0, u<p_missed,
+                   np.where(u<p_change/2,-1,(u<p_change).astype(int)))
+    sim=np.clip(base+shock,0,cap)
+    assert np.all((sim>=0)&(sim<=cap)&(abs(sim-base)<=1))
+    ordered=np.sort(sim,axis=1)[:,::-1]
+    totals=ordered.sum(axis=1)
+    stats={'utilization':100*(sim>0).mean(axis=1),
+           'top27':100*ordered[:,:27].sum(axis=1)/totals,
+           'pieces80':1+(5*ordered.cumsum(axis=1)<4*totals[:,None]).sum(axis=1)}
+    return {key:np.quantile(z,[.025,.50,.975],method='nearest').round(2).tolist()
+            for key,z in stats.items()}
+
+scenarios29 = [(0,0),(.10,0),(0,.10),(.10,.05),(.25,.10)]
+results29=[stress29(*s) for s in scenarios29]
+for params,result in zip(scenarios29,results29):
+    print(params,result)
+
+# Compact README overview, generated from the same data as the tables.
+def overview29():
+    import matplotlib.pyplot as plt
+    from matplotlib.patches import FancyBboxPatch
+    ink,light,accent='#173f36','#e4eee5','#d6ef99'
+    fig=plt.figure(figsize=(12,4.35),facecolor=ink)
+    ax=fig.add_axes([0,0,1,1])
+    ax.set(xlim=(0,1200),ylim=(435,0))
+    ax.axis('off')
+    def label(x,y,t,fs,c='white',bold=False):
+        ax.text(x,y,t,fontsize=fs,color=c,weight='bold' if bold else 'normal',
+                va='center',family='DejaVu Sans')
+    def bar(x,y,w,h,c):
+        ax.add_patch(FancyBboxPatch((x,y),w,h,boxstyle='round,pad=0,rounding_size=3',color=c,lw=0))
+    label(38,38,'MY WARDROBE    /    40 DAYS IN ISTANBUL',12,accent,True)
+    label(837,38,'13 NOV  –  22 DEC 2026',12,light)
+    bar(38,70,1124,1,'#648477')
+    used=int(d.used.sum())
+    label(38,124,f'{used} of {len(d)} pieces',25,'white',True)
+    label(38,170,f'{used/len(d):.1%} used at least once',16,accent)
+    for i in range(len(d)):
+        bar(40+30*(i%16),211+27*(i//16),23,20,accent if i<used else '#51756a')
+    label(39,395,f'One square per piece   /   {len(d)-used} unused',13,light)
+    label(599,116,'The most expensive fifth',18,'white',True)
+    label(599,156,f'{ceil(len(paid)/5)} of {len(paid)} purchases   /   gifts excluded',13,light)
+    for i,(name,value) in enumerate(zip(['Share of spending','Share of use'],fifth('price_try',True)[0])):
+        y=209+i*77
+        label(599,y,name,14)
+        label(1055,y,f'{value:.2f}%',15,accent,True)
+        bar(599,y+19,558,14,'#51756a')
+        bar(599,y+19,558*value/100,14,accent if not i else '#93dbce')
+    label(599,366,f'{paid.price_try.sum():,.0f} TL paid   /   {paid.wear_days.sum()} item-days',14,'white',True)
+    label(599,397,'Original prices and reviewed self-reports',12,light)
+    fig.savefig(root/'reports/overview.png',dpi=160)
+    plt.close(fig)
+
+if __name__=='__main__':
+    overview29()
