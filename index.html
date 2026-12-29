@@ -93,6 +93,15 @@ header{padding:clamp(22px,3vw,36px)}header strong{font:normal 34px Georgia;color
  .wardrobeIntro{gap:4px}.filters select{min-width:0;font-size:16px}.filters input,.lab select,.lab input,#inputs27 input,#inputs27 select{font-size:16px}
  .tabs button{min-height:42px}.lab h2{font-size:29px}.lab{padding:14px}.card svg{max-width:100%}
 }
+.check29{margin-top:28px;padding:24px 0 8px;border-top:1px solid #ccdbd0;scroll-margin-top:16px}
+.check29 select{display:block;margin:8px 0 15px;background:white;font-size:16px;width:min(100%,440px)}
+.check29 label{font-weight:bold}.check29 .rule29{display:flex;align-items:center;padding:13px 8px;border-bottom:1px solid #dae4da;font-weight:400;cursor:pointer}
+.rule29 input{width:19px;height:19px;margin:0 12px 0 0;flex-shrink:0;accent-color:#174837}
+#ranges29{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:10px;margin:14px 0}
+#ranges29 strong{display:block;font:32px Georgia;margin:8px 0}
+#heat29{min-width:0;font-size:clamp(13px,2vw,16px);max-width:760px}
+#heat29 td,#heat29 th{padding:10px 6px;text-align:center;border:2px solid white;font-variant-numeric:tabular-nums}
+#heat29 td:first-child,#heat29 th:first-child{text-align:left}
 </style><div id="jump"><label for="destination">Explore</label><select id="destination"></select></div><div id="labnav" role="navigation" aria-label="Explore the study">
 <a href="#wardrobe">Wardrobe</a><a href="#rotation">Rotation planner</a><a href="#matrix">Price × use</a><a href="#challenge">Girl Math Challenge</a><a href="#evidence">Purchase analysis</a><a href="#spending">Spending vs. use</a><a href="#buy">Before buying</a></div>
 <section class="lab" id="spending" hidden>
@@ -134,7 +143,7 @@ header{padding:clamp(22px,3vw,36px)}header strong{font:normal 34px Georgia;color
 <p>I kept categories with at least two purchases per cohort. Bottoms and outerwear fell short. I weighted each category’s difference by its share of the 63 purchases. Restricting this to pieces available all 40 days gave −4.26 points (58 pieces).</p>
 <p>I shuffled year-group labels within categories and separately resampled pieces within category and cohort, 20,000 times each. These exploratory checks assume exchangeable pieces under the null. Clothes can be worn together and my wardrobe is one person’s sample. Purchase year alone cannot explain my choices.</p></details>
 <hr><small>05 / Concentration</small><h2>How uneven was my rotation?</h2>
-<div class="split26"><div><label for="lorScope">Pieces included</label><select id="lorScope"><option>Full wardrobe</option><option>Without accessories</option><option>Without accessories or summer pieces</option></select>
+<div class="split26"><div><label for="lorScope">Pieces included</label><select id="lorScope"><option>Full wardrobe</option><option>Without accessories</option><option>Without accessories or summer pieces</option><option>Without the four everyday items</option></select>
 <svg viewBox="0 0 340 246" role="img" aria-label="Lorenz curve of cumulative item-days by cumulative share of pieces, least used first" style="width:100%;display:block">
 <g fill="#47645b" font-size="11"><text x="38" y="14">Share of use</text><text x="2" y="32">100%</text><text x="11" y="120">50%</text><text x="24" y="206">0</text><text x="37" y="222">0</text><text x="166" y="222">50%</text><text x="288" y="222">100%</text><text x="74" y="242">Share of pieces · least used first</text></g>
 <path d="M40 28V204H316 M40 116H316" stroke="#cbd8d2" fill="none"/><path d="M40 204L316 28" stroke="#668878" stroke-dasharray="5 4"/><path id="curve27" fill="#ddeec9" stroke="#184b3e" stroke-width="2.5"/></svg></div>
@@ -161,12 +170,14 @@ header{padding:clamp(22px,3vw,36px)}header strong{font:normal 34px Georgia;color
 <label>Would I want it without the discount?<select id="sale27"><option>Unsure</option><option>Yes</option><option>No</option></select></label>
 </div><div class="pane26" aria-live="polite" id="answer27"></div></div>
 <p class="hint26">I round required wears and months up and planned wears down. This scenario assumes a constant monthly average. My 40-day records cannot predict a purchase’s lifetime.</p>
-<a href="girl_math_study.html#extra">Compare with my existing purchases →</a></section>
+<a href="girl_math_study.html#extra">Compare with my existing purchases →</a>
+<div class="check29" id="rules"><small>My shopping rules for 2027</small><h2>Before I check out</h2>
+<p>Two polyester tees and a pair of tight shoes stayed in my wardrobe for all 40 days. I want to take these six checks with me on my next shopping trip.</p><label class="rule29"><input type="checkbox"> <span>Check my wardrobe for something that does the same job.</span></label><label class="rule29"><input type="checkbox"> <span>Remove any item I added just to reach a checkout threshold.</span></label><label class="rule29"><input type="checkbox"> <span>Read the fabric label before paying.</span></label><label class="rule29"><input type="checkbox"> <span>Try it on and check how it feels when I move.</span></label><label class="rule29"><input type="checkbox"> <span>Estimate wears across seasons before setting a cost-per-wear target.</span></label><label class="rule29"><input type="checkbox"> <span>Ask whether I would still want it without the discount.</span></label><p class="hint26">This checklist resets when you reload. It stores no answers.</p></div></section>
 <section class="lab" id="rotation" hidden>
 <small>01 / Wardrobe optimization</small><h2>How much did I rely on a few pieces?</h2>
 <p>Choose a wardrobe size. The planner takes the most-used pieces first to cover the largest possible share of my recorded item-days.</p>
 <div class="split26"><div class="pane26">
-<label for="scope26">Items to include</label><select id="scope26"><option>All pieces</option><option>Exclude accessories</option><option>Exclude accessories and summer pieces</option></select>
+<label for="scope26">Items to include</label><select id="scope26"><option>All pieces</option><option>Exclude accessories</option><option>Exclude accessories and summer pieces</option><option>Without the four everyday items</option></select>
 <div class="line"><label for="range26">Keep in rotation</label><b id="n26"></b></div>
 <input id="range26" type="range" min="1" value="27" max="94">
 <p class="hint26">Jump to the fewest pieces covering at least</p><div id="targets26"></div>
@@ -177,8 +188,19 @@ header{padding:clamp(22px,3vw,36px)}header strong{font:normal 34px Georgia;color
 <details><summary>Most-used pieces by category</summary><div id="leaders26"></div></details>
 <p class="hint26">Ties favor the lower original cost, then item code. Gifts count toward use and add zero to purchase spending. This maximizes coverage for a fixed size. It does not minimize spending or guarantee a complete outfit.</p></div></div>
 <h3>How the results change with scope</h3>
+<p>My Crocs, bracelet, laptop bag and wallet accounted for 160 of 496 item-days. Removing all four brings use to 52 of 90 pieces (57.8%). The Gini falls from 0.6999 to 0.6474. I still need 28 pieces to cover 80% of the remaining 336 item-days, compared with 27 before.</p>
+<button type="button" id="remove29">Show the 80% rotation without those four</button>
 <div class="scroll26"><table id="scenario26"></table></div>
-<p class="hint26">80%, 90% and 95% show minimum item counts. The last two columns use purchased items only. Window CPW is original price divided by days used in these 40 days. Unused pieces have no defined ratio. A smaller rotation is a retrospective scenario, not a year-round recommendation.</p>
+<p class="hint26">80%, 90% and 95% show minimum item counts. The last two columns use purchased items only. Window CPW is original price divided by days used in these 40 days. Unused pieces have no defined ratio. This ranking covers the study period only.</p>
+<div class="check29" id="robustness">
+<small>Monte Carlo sensitivity analysis</small><h2>What if I missed a wear?</h2>
+<p>I tested how much the results would move under hypothetical counting errors. Change the assumptions below to compare 10,000 simulations per scenario with my reviewed totals.</p>
+<label for="risk29">Scenario</label>
+<select id="risk29"><option>Original counts</option><option>One-day errors only</option><option>Missed uses only</option><option selected>Combined · 10% and 5%</option><option>Combined · 25% and 10%</option></select>
+<p id="params29"></p><div id="ranges29" aria-live="polite"></div>
+<p class="hint26">Each card shows the median and central 95% of simulated outcomes. I chose these rates to test sensitivity. They are not measured error rates or confidence intervals for my actual use.</p>
+<details><summary>How the simulations work</summary><p>For each positive count I independently draw a one-day increase or decrease with equal odds when an error occurs. A missed use turns a zero into one day. I cap each count at its available days and re-rank all 94 pieces each time. This cannot test systematic errors such as missing a whole outfit. The original records stay unchanged.</p></details>
+</div>
 </section>
 <section class="lab" id="matrix" hidden>
 <small>02 / Wardrobe efficiency matrix</small><h2>Price and use within a category</h2>
@@ -187,6 +209,12 @@ header{padding:clamp(22px,3vw,36px)}header strong{font:normal 34px Georgia;color
 <p class="hint26">Price increases upward. Use increases to the right. Higher means strictly above the category median. Equal values stay in the lower group.</p></div>
 <div><h3 id="quadTitle26"></h3><div id="matches26" aria-live="polite"></div></div></div>
 <p class="hint26">Based on original prices and days used divided by eligible days. Gifts are excluded. I require at least five purchases and variation on both axes. Outerwear has only two purchases and formalwear has no use in this window. A less-used item may still serve a purpose.</p>
+<div class="check29" id="comfort"><small>The comfort premium</small><h2>Did paying more buy me comfort?</h2>
+<p>Across 89 purchases, I found almost no association between price and comfort. Comfort tracked use more closely than style did. Among tops, however, higher prices and better comfort ratings tended to go together.</p>
+<label for="group29">Compare rank associations</label><select id="group29"><option>All purchases · 89 purchases</option><option>Without everyday four · 85 purchases</option><option>Accessories · 11 purchases</option><option>Bottoms · 17 purchases</option><option>Footwear · 7 purchases</option><option>Formalwear · 5 purchases</option><option>Sports & home · 13 purchases</option><option>Tops · 34 purchases</option></select>
+<div class="scroll27"><table id="heat29" aria-live="polite"></table></div>
+<p class="hint26">Kendall’s tau-b ranges from −1 to +1. Rust indicates a negative association and green a positive one. Darker colors mean stronger associations. A dash marks a constant variable or the price self-comparison. Rates use days worn divided by days available. Prices are original TL. My ratings run from 1 to 5.</p>
+<p>These comparisons describe my own ratings. I may rate familiar pieces more favorably. Small categories can give unstable results, and I left out outerwear because I bought just two pieces.</p></div>
 </section>
 <section class="lab" id="challenge" hidden>
 <small id="round26"></small><h2 id="question26"></h2>
@@ -258,18 +286,20 @@ selectCat('All')
 const screens=['wardrobe','rotation','matrix','challenge','evidence','buy','spending']
 for(const a of $('labnav').children)$('destination').add(new Option(a.textContent,a.hash))
 $('destination').onchange=()=>{location.hash=$('destination').value}
+const sub29={comfort:'matrix',robustness:'rotation',rules:'buy'}
 function showScreen(){
- const id=screens.includes(location.hash.slice(1))?location.hash.slice(1):'wardrobe'
+ const part=location.hash.slice(1), id=Object.hasOwnProperty.call(sub29,part)?sub29[part]:screens.includes(part)?part:'wardrobe'
  for(let s of screens)$(s).hidden=s!==id
  for(let link of $('labnav').children)if(link.hash==='#'+id)link.setAttribute('aria-current','page');else link.removeAttribute('aria-current')
  $('destination').value='#'+id
- if(location.hash) (window.matchMedia('(max-width: 840px)').matches?$('jump'):$('labnav')).scrollIntoView({block:'start'})
+ if(Object.hasOwnProperty.call(sub29,part)) $(part).scrollIntoView()
+ else if(location.hash) (window.matchMedia('(max-width: 840px)').matches?$('jump'):$('labnav')).scrollIntoView({block:'start'})
 }
 window.addEventListener('hashchange',showScreen)
 const sum26=(rows,f)=>rows.reduce((n,r)=>n+f(r),0),days=r=>r.wear_days,cost=r=>r.gift?0:r.price_try,rate=r=>days(r)/r.eligible_days
 const pct26=n=>(100*n).toFixed(1)+'%',median26=values=>{const a=values.slice().sort((a,b)=>a-b),i=Math.floor(a.length/2);return a.length%2?a[i]:(a[i]+a[i-1])/2}
 const rank26=(a,b)=>days(b)-days(a)||cost(a)-cost(b)||a.code.localeCompare(b.code)
-const scopes26=[data,data.filter(r=>r.group!=='Accessories'),data.filter(r=>r.group!=='Accessories'&&r.summer==='False')].map(a=>a.slice().sort(rank26))
+const scopes26=[data,data.filter(r=>r.group!=='Accessories'),data.filter(r=>r.group!=='Accessories'&&r.summer==='False'),data.filter(r=>days(r)<40)].map(a=>a.slice().sort(rank26))
 function minimum26(a,target){
  let threshold=target*sum26(a,days),n=0
  return a.findIndex(r=>{n+=100*days(r);return n>=threshold})+1
@@ -290,7 +320,7 @@ function scopeChange26(){
  }
  $('scenario26').innerHTML='<thead><tr>'+['Scope','Pieces','Item-days','80%','90%','95%','Median price','Median window CPW'].map(x=>'<th>'+x+'</th>').join('')+'</tr></thead><tbody>'+scopes26.map((s,j)=>{
   let retail=s.filter(r=>!r.gift),used=retail.filter(days)
-  return '<tr class="'+(i===j?'picked':'')+'">'+[['All','No accessories','No accessories or summer'][j],s.length,sum26(s,days),...[80,90,95].map(t=>minimum26(s,t)),money(median26(retail.map(cost))),money(median26(used.map(r=>cost(r)/days(r))))+' (n='+used.length+')'].map(x=>'<td>'+x+'</td>').join('')+'</tr>'
+  return '<tr class="'+(i===j?'picked':'')+'">'+[['All','No accessories','No accessories or summer','No everyday four'][j],s.length,sum26(s,days),...[80,90,95].map(t=>minimum26(s,t)),money(median26(retail.map(cost))),money(median26(used.map(r=>cost(r)/days(r))))+' (n='+used.length+')'].map(x=>'<td>'+x+'</td>').join('')+'</tr>'
  }).join('')+'</tbody>'
  $('leaders26').innerHTML=[...new Set(a.map(r=>r.group))].sort().map(g=>{let rows=a.filter(r=>r.group===g),max=days(rows[0]);return '<p><b>'+g+'</b> · '+(max?rows.filter(r=>days(r)===max).map(itemName).join(', ')+' ('+max+' days)':'No use recorded')+'</p>'}).join('')
  rotate26()
@@ -353,7 +383,7 @@ function play26(){
   $('answers26').append(b)
  })
 }
-$('next26').onclick=()=>{turn26=(turn26+1)%6;play26()};play26();showScreen()
+$('next26').onclick=()=>{turn26=(turn26+1)%6;play26()};play26()
 for(const year of ['2024','2025','2026']){
  const a=data.filter(r=>!r.gift&&r.summer==='False'&&r.purchase_period.startsWith(year))
  const mean=sum26(a,rate)/a.length
@@ -411,4 +441,30 @@ function idleSummary28(){
 }
 $('scope28').onchange=idleSummary28
 idleSummary28()
+
+$('remove29').onclick=()=>{ $('scope26').selectedIndex=3;scopeChange26();$('range26').value=minimum26(scopes26[3],80);rotate26();$('scope26').scrollIntoView({block:'center'}) }
+const stats29=[[0.022123607420126278, 0.22479488635175704, 0.23689060290766684, 0.37385771368568327, 0.0855784830455155, 0.14831360513390873, -0.12139642792797209], [0.05454397797286417, 0.2672674709987806, 0.2839805262900486, 0.3500646469710861, 0.03426200606081333, 0.09606247248842717, -0.07265717407712187], [0.06475239082381762, 0.43437224276306935, 0.0, 0.3874921291460643, -0.20795009796401456, 0.4836194101643708, -0.2484013136974297], [0.30686720460853334, 0.5385191102077129, 0.5132760269167264, 0.14441782171967502, 0.1256629214830012, 0.008975922963071514, 0.15354569366086854], [-0.12598815766974242, -0.3849001794597506, -0.07106690545187015, 0.7559289460184545, 0.3849001794597506, 0.5685352436149612, -0.055555555555555566], [0.4472135954999579, 0.7745966692414834, 0.35856858280031806, null, null, null, null], [-0.12651134984231435, -0.03230010554076728, -0.030642570651794775, 0.4491586156553547, -0.07963641376124944, -0.19642931269503733, -0.01389022867463347], [0.3793677427064314, 0.3043252434614711, 0.3385684989939087, 0.37394946305794363, 0.20518233866439897, 0.1847819812673127, -0.03279790493674683]], tests29=[{"utilization": [59.57, 59.57, 59.57], "top27": [80.85, 80.85, 80.85], "pieces80": [27, 27, 27]}, {"utilization": [57.45, 59.57, 59.57], "top27": [80.36, 80.92, 81.5], "pieces80": [26, 27, 27]}, {"utilization": [60.64, 63.83, 68.09], "top27": [79.56, 80.2, 80.68], "pieces80": [27, 27, 28]}, {"utilization": [58.51, 60.64, 64.89], "top27": [79.92, 80.64, 81.3], "pieces80": [26, 27, 28]}, {"utilization": [58.51, 62.77, 67.02], "top27": [79.41, 80.44, 81.47], "pieces80": [26, 27, 28]}]
+function heat29(){
+ const a=stats29[$('group29').selectedIndex]
+ let h='<thead><tr><th>Rating</th><th>Price</th><th>Use rate</th></tr></thead><tbody>'
+ function cell(x){
+  if(x===null)return '<td>—</td>'
+  const bg=x<0?'164,65,38':'19,102,77', alpha=Math.min(.95,.05+Math.abs(x)*1.18)
+  return '<td style="background:rgba('+bg+','+alpha+');color:'+(alpha>.64?'white':'#142d28')+'">'+(x>0?'+':'')+x.toFixed(3)+'</td>'
+ }
+ ;['Comfort','Style','Fit'].forEach((label,i)=>{h+='<tr><td>'+label+'</td>'+cell(a[i])+cell(a[i+3])+'</tr>'})
+ $('heat29').innerHTML=h+'<tr><td>Price</td><td>—</td>'+cell(a[6])+'</tr></tbody>'
+}
+function risk29(){
+ const i=$('risk29').selectedIndex, [p,q]=[[0,0],[10,0],[0,10],[10,5],[25,10]][i]
+ $('params29').textContent=i?p+'% chance of a one-day error per used item. '+q+'% chance of a missed day per unused item.':'Original reviewed totals, with no errors added.'
+ $('ranges29').innerHTML=['utilization','top27','pieces80'].map((k,j)=>{
+  const [lo,med,hi]=tests29[i][k],unit=j===2?'':'%'
+  return '<div class="pane26">'+['Pieces used (%)','Use covered by top 27','Pieces to reach 80%'][j]+'<strong>'+med+unit+'</strong>'+(i?lo+unit+' to '+hi+unit:'Original')+'</div>'
+ }).join('')
+}
+$('group29').onchange=heat29;heat29()
+$('risk29').onchange=risk29;risk29()
+
+showScreen()
 </script></html>

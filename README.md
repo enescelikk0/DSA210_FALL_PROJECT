@@ -6,6 +6,8 @@ I expected to use 75–80% of my wardrobe. In 40 days, I used **56 of 94 pieces 
 
 [**Explore the wardrobe →**](https://enescelikk0.github.io/DSA210_FALL_PROJECT/) · [**Play the five-question challenge**](https://enescelikk0.github.io/DSA210_FALL_PROJECT/#challenge) · [**Read the report (PDF)**](Final_Report.pdf)
 
+[![56 of 94 pieces used. The most expensive 18 purchases accounted for 61.54% of spending and 14.49% of purchased item-days.](reports/overview.png)](https://enescelikk0.github.io/DSA210_FALL_PROJECT/#spending)
+
 I paid 5,249 TL for each of two pairs of shoes. Over those 40 days, I wore the grey Under Armour pair 11 times. The white Lacostes felt too tight, so I wore them zero times. Social media’s “Girl Math” gave me a question to test. **How well did the value I imagined at checkout match what I actually wore?**
 
 ## Three findings to explore
@@ -19,6 +21,14 @@ I paid 5,249 TL for each of two pairs of shoes. Over those 40 days, I wore the g
 One item-day means one piece used on one day. The totals are my reviewed self-reports for 13 November–22 December 2026 in Istanbul. Spending comparisons exclude five gifts and their six item-days.
 
 **Considering a purchase?** [Enter your price and monthly wear estimate](https://enescelikk0.github.io/DSA210_FALL_PROJECT/#buy) to see how long it would take to hit your cost-per-wear target.
+
+## What changes when I check my assumptions?
+
+- [Remove four everyday items](https://enescelikk0.github.io/DSA210_FALL_PROJECT/#rotation). Without my Crocs, bracelet, laptop bag and wallet, I still needed 28 pieces to cover 80% of use. The Gini fell from 0.6999 to 0.6474.
+- [Compare comfort, style and price](https://enescelikk0.github.io/DSA210_FALL_PROJECT/#comfort). Across 89 purchases, price barely tracked comfort (Kendall’s τ-b = 0.022). Comfort tracked use more closely than style did (0.374 vs. 0.086). Among 34 tops, price and comfort were more closely related (0.379).
+- [Stress-test the counts](https://enescelikk0.github.io/DSA210_FALL_PROJECT/#robustness). With a hypothetical 25% chance of a one-day error per used item and a 10% chance of one missed use per unused item, the central 95% of 10,000 runs needed 26–28 pieces to cover 80% of use. This measures sensitivity under assumptions and cannot verify my records.
+
+[My six shopping rules for 2027](https://enescelikk0.github.io/DSA210_FALL_PROJECT/#rules) · [Code and simulation assumptions](analysis/rotation.py)
 
 ## Evidence and methods
 
@@ -39,8 +49,9 @@ These comparisons use 89 purchases and 490 item-days, excluding gifts on both si
 | All 94 pieces | 496 | 27 | 36 | 42 | 96.43 TL |
 | Without accessories | 353 | 27 | 34 | 40 | 110.00 TL |
 | Without accessories and summer items | 348 | 26 | 33 | 39 | 113.44 TL |
+| Without the four everyday items | 336 | 28 | 35 | 41 | 105.00 TL |
 
-The planner ranks items by days used. Thirty items covered 419 of 496 item-days. The result describes this window only. It cannot establish how many items would meet my needs throughout the year. Median window cost per wear divides each used purchase’s original price by its days used, then takes the median. The three samples include 54, 49 and 48 used purchases.
+The planner ranks items by days used. Thirty items covered 419 of 496 item-days. The result describes this window only. It cannot establish how many items would meet my needs throughout the year. Median window cost per wear divides each used purchase’s original price by its days used, then takes the median. The four samples include 54, 49, 48 and 50 used purchases.
 
 The matrix compares original price and wear rate within categories. Values equal to the median stay in the lower group. The challenge uses selected pairs and stores no responses. [Reproduce the calculations](analysis/rotation.py).
 
