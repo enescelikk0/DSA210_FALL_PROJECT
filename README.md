@@ -83,13 +83,42 @@ The 2024 Koton hoodie beat the 2026 Levi’s quarter-zip 11 days to two. Across 
 
 ## Data and limitations
 
-I checked all 94 item totals individually against my personal records. My working spreadsheet included reconstructed daily outfits and labeled 79 initial totals as model outputs. I use the reviewed totals as personal self-reports. I assigned the tracksuit top 15 days based on the matching bottoms, bringing the total from 481 to 496 item-days. I excluded the reconstructed dates, outfit combinations and weather. [Methods and limitations](Final_Report.pdf) are on page 2.
+I checked all 94 item totals against my personal records. The initial workbook reconstructed outfits using my habits, reported counts and weather. It labeled 79 totals as model outputs. I kept 93 totals unchanged after review. These are retrospective self-reports and may still reflect the reconstruction assumptions. I did not use the generated dates, outfit combinations or weather as analysis variables.
 
-Wear rates use only days each piece was available. The winter window cannot establish lifetime cost per wear, so the simulator keeps hypothetical lifetime use separate.
+The only change was the Mascarano tracksuit top (`TT001`). I estimated its use from the matching bottoms. The table shows how much that assumption matters.
+
+| Treatment of the top | Pieces used | Item-days | Pieces covering 80% of use |
+|---|---:|---:|---:|
+| Initial count of 0 days | 55/94 (58.5%) | 481 | 26 |
+| Estimated 15 days, used in this study | 56/94 (59.6%) | 496 | 27 |
+
+To reproduce the first row, set only `TT001` to zero in a copy of [usage.csv](data/usage.csv), sort wear days from highest to lowest and count how many pieces bring the cumulative total to at least 80%. Both versions put most use in fewer than a third of the wardrobe.
+
+<details>
+<summary>Where did the 94 starting counts come from?</summary>
+
+| Initial workbook label, translated | Items |
+|---|---:|
+| Model output | 79 |
+| Reported unused | 7 |
+| Reported daily use | 3 |
+| Reported sports use plus estimated other use | 2 |
+| Reported sports total | 2 |
+| Assumed daily use | 1 |
+
+The public CSV files contain item totals. They cannot establish which pieces I wore together on any date. See [report page 2](Final_Report.pdf) for the study design.
+
+</details>
+
+Wear rates divide days used by calendar days from the later of the study start and the recorded availability date through 22 December. This denominator includes days when an item might have been impractical or out of reach. The winter window cannot establish lifetime cost per wear, so the simulator keeps hypothetical lifetime use separate.
 
 Five gifts have hypothetical repurchase answers and are excluded from spending. Original prices are self-reported. The November 2026 CPI comparison covers 69 known purchase months plus a separate scenario with 16 year-only estimates. Four December purchases await CPI.
 
 My recalled expectations, ratings and repurchase decisions can influence each other. The tests are exploratory. This is one wardrobe, and the models describe stated intentions rather than future transactions.
+
+## AI assistance
+
+I used OpenAI ChatGPT and Codex to help reconstruct the initial spreadsheet, prepare data, write and run analysis code, build simulations and web pages, produce figures and draft English text. I supplied the wardrobe information, personal ratings and purchase decisions and reviewed the item totals.
 
 ## Explore the project
 
@@ -100,7 +129,7 @@ My recalled expectations, ratings and repurchase decisions can influence each ot
 <details>
 <summary>Reproduce the analysis</summary>
 
-From the repository root, run the following commands in a Python environment. The study used scikit-learn 1.8.0.
+From the repository root, run the following commands in a Python environment. The scripts were tested with Python 3.12.16 and the package versions in requirements.txt.
 
 ```bash
 python -m pip install -r requirements.txt
