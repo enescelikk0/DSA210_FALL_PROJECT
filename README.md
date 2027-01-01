@@ -2,7 +2,9 @@
 
 **Enes Çelik · DSA210 · Sabancı University · Fall 2026**
 
-I expected to use 75–80% of my wardrobe. In 40 days, I used **56 of 94 pieces (59.6%)**.
+I thought I used 75–80% of my wardrobe. My 40-day estimate was **56 of 94 pieces (59.6%)**.
+
+**How to read the numbers.** I reviewed an AI-assisted reconstruction against my records. The workbook labeled 79 of 94 starting counts as model outputs. The wear totals are retrospective estimates, not an independently logged daily diary. [See the sources and assumptions](#data-and-limitations).
 
 [**Explore the wardrobe →**](https://enescelikk0.github.io/DSA210_FALL_PROJECT/) · [**Play the five-question challenge**](https://enescelikk0.github.io/DSA210_FALL_PROJECT/#challenge) · [**Read the report (PDF)**](Final_Report.pdf)
 
@@ -97,14 +99,18 @@ To reproduce the first row, set only `TT001` to zero in a copy of [usage.csv](da
 <details>
 <summary>Where did the 94 starting counts come from?</summary>
 
-| Initial workbook label, translated | Items |
-|---|---:|
-| Model output | 79 |
-| Reported unused | 7 |
-| Reported daily use | 3 |
-| Reported sports use plus estimated other use | 2 |
-| Reported sports total | 2 |
-| Assumed daily use | 1 |
+| Starting point | Items | Codes in the public data |
+|---|---:|---|
+| Reported unused | 7 | TS001, TS002, JN003, SN001, FB001, SU003, SU004 |
+| Reported daily use | 3 | SL001, BR001, WL001 |
+| Reported sports total | 2 | ST001, ST002 |
+| Reported sports use plus estimated other use | 2 | SP003, AS001 |
+| Assumed daily use | 1 | BP002 (laptop bag) |
+| Model output | 79 | All remaining codes, including TT001 before review |
+
+The 12 rows initially labeled as direct reports account for 129 of the final 496 item-days. The other 82 rows (367 item-days) started as modeled, mixed or assumed counts. This split describes the starting labels, not how many days could be verified. The 12 items were selected by how I reported them and cannot represent the whole wardrobe.
+
+The laptop bag contributes 40 item-days under a daily-use assumption. The tracksuit top takes its count from SP003, which itself combines reported and estimated use. These two counts should not be treated as independent observations of daily habits. The simulations explore hypothetical errors and cannot rule out systematic bias from the reconstruction.
 
 The public CSV files contain item totals. They cannot establish which pieces I wore together on any date. See [report page 2](Final_Report.pdf) for the study design.
 
@@ -114,11 +120,15 @@ Wear rates divide days used by calendar days from the later of the study start a
 
 Five gifts have hypothetical repurchase answers and are excluded from spending. Original prices are self-reported. The November 2026 CPI comparison covers 69 known purchase months plus a separate scenario with 16 year-only estimates. Four December purchases await CPI.
 
+The repurchase model uses comfort, fit and style only. Its target is my stated answer, so it does not validate the wear estimates. [Inspect all 14 prediction errors](reports/MODEL_COMPARISON.md#where-did-my-model-get-me-wrong).
+
 My recalled expectations, ratings and repurchase decisions can influence each other. The tests are exploratory. This is one wardrobe, and the models describe stated intentions rather than future transactions.
 
 ## AI assistance
 
-I used OpenAI ChatGPT and Codex to help reconstruct the initial spreadsheet, prepare data, write and run analysis code, build simulations and web pages, produce figures and draft English text. I supplied the wardrobe information, personal ratings and purchase decisions and reviewed the item totals.
+I used OpenAI ChatGPT and Codex to help reconstruct the initial spreadsheet, prepare data, write and run analysis code, build simulations and interactive web pages, produce figures and draft English text. I supplied the wardrobe information, personal ratings and purchase decisions and reviewed the item totals.
+
+The workbook and personal supporting records are private. The scripts reproduce the calculations from the published inputs. They cannot independently verify the inputs or repeat the original reconstruction.
 
 ## Explore the project
 
