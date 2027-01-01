@@ -2,9 +2,9 @@
 
 **Enes Çelik · DSA210 · Sabancı University · Fall 2026**
 
-I thought I used 75–80% of my wardrobe. My 40-day estimate was **56 of 94 pieces (59.6%)**.
+I thought I used 75–80% of my wardrobe. My personal records show that I used **56 of 94 pieces (59.6%)** over 40 days.
 
-**How to read the numbers.** I reviewed an AI-assisted reconstruction against my records. The workbook labeled 79 of 94 starting counts as model outputs. The wear totals are retrospective estimates, not an independently logged daily diary. [See the sources and assumptions](#data-and-limitations).
+[How I counted use](#data-and-limitations)
 
 [**Explore the wardrobe →**](https://enescelikk0.github.io/DSA210_FALL_PROJECT/) · [**Play the five-question challenge**](https://enescelikk0.github.io/DSA210_FALL_PROJECT/#challenge) · [**Read the report (PDF)**](Final_Report.pdf)
 
@@ -20,7 +20,7 @@ I paid 5,249 TL for each of two pairs of shoes. Over those 40 days, I wore the g
 | **Six unused accessories** pushed the category cost from 11.88 to 42.64 TL per item-day. Accessories still had the lowest measurable cost. | [Include or exclude unused purchases](https://enescelikk0.github.io/DSA210_FALL_PROJECT/#spending) |
 | **17 of 35** unused purchases were things I would still buy again. | [Try the repurchase model](https://enescelikk0.github.io/DSA210_FALL_PROJECT/girl_math_study.html#repurchase) |
 
-One item-day means one piece used on one day. The totals are my reviewed self-reports for 13 November–22 December 2026 in Istanbul. Spending comparisons exclude five gifts and their six item-days.
+One item-day means one piece used on one day. The totals are my personal wear counts for 13 November–22 December 2026 in Istanbul. Spending comparisons exclude five gifts and their six item-days.
 
 **Considering a purchase?** [Enter your price and monthly wear estimate](https://enescelikk0.github.io/DSA210_FALL_PROJECT/#buy) to see how long it would take to hit your cost-per-wear target.
 
@@ -85,50 +85,32 @@ The 2024 Koton hoodie beat the 2026 Levi’s quarter-zip 11 days to two. Across 
 
 ## Data and limitations
 
-I checked all 94 item totals against my personal records. The initial workbook reconstructed outfits using my habits, reported counts and weather. It labeled 79 totals as model outputs. I kept 93 totals unchanged after review. These are retrospective self-reports and may still reflect the reconstruction assumptions. I did not use the generated dates, outfit combinations or weather as analysis variables.
+I supplied the number of days I used each item from my own records for 13 November through 22 December 2026 in Istanbul. I checked all 94 totals individually. Each item counts at most once per day. Several items can count on the same day, giving 496 item-days over 40 days.
 
-The only change was the Mascarano tracksuit top (`TT001`). I estimated its use from the matching bottoms. The table shows how much that assumption matters.
+**Correction to the source description.** I identified an error in the source labels in my working spreadsheet. An earlier version of this report relied on those labels to classify the counts. I confirm that the published totals come from my personal records. A separate AI-assisted reconstruction of daily outfits in the workbook is excluded from the analysis, along with weather and generated dates. The public totals cannot establish which pieces I wore together. [Report, page 2](Final_Report.pdf)
+
+I corrected an omitted entry for the Mascarano tracksuit top (`TT001`). I reported wearing it on the same 15 days as the matching bottoms. The table shows the effect of correcting the omission.
 
 | Treatment of the top | Pieces used | Item-days | Pieces covering 80% of use |
 |---|---:|---:|---:|
 | Initial count of 0 days | 55/94 (58.5%) | 481 | 26 |
-| Estimated 15 days, used in this study | 56/94 (59.6%) | 496 | 27 |
+| Corrected count of 15 days | 56/94 (59.6%) | 496 | 27 |
 
 To reproduce the first row, set only `TT001` to zero in a copy of [usage.csv](data/usage.csv), sort wear days from highest to lowest and count how many pieces bring the cumulative total to at least 80%. Both versions put most use in fewer than a third of the wardrobe.
-
-<details>
-<summary>Where did the 94 starting counts come from?</summary>
-
-| Starting point | Items | Codes in the public data |
-|---|---:|---|
-| Reported unused | 7 | TS001, TS002, JN003, SN001, FB001, SU003, SU004 |
-| Reported daily use | 3 | SL001, BR001, WL001 |
-| Reported sports total | 2 | ST001, ST002 |
-| Reported sports use plus estimated other use | 2 | SP003, AS001 |
-| Assumed daily use | 1 | BP002 (laptop bag) |
-| Model output | 79 | All remaining codes, including TT001 before review |
-
-The 12 rows initially labeled as direct reports account for 129 of the final 496 item-days. The other 82 rows (367 item-days) started as modeled, mixed or assumed counts. This split describes the starting labels, not how many days could be verified. The 12 items were selected by how I reported them and cannot represent the whole wardrobe.
-
-The laptop bag contributes 40 item-days under a daily-use assumption. The tracksuit top takes its count from SP003, which itself combines reported and estimated use. These two counts should not be treated as independent observations of daily habits. The simulations explore hypothetical errors and cannot rule out systematic bias from the reconstruction.
-
-The public CSV files contain item totals. They cannot establish which pieces I wore together on any date. See [report page 2](Final_Report.pdf) for the study design.
-
-</details>
 
 Wear rates divide days used by calendar days from the later of the study start and the recorded availability date through 22 December. This denominator includes days when an item might have been impractical or out of reach. The winter window cannot establish lifetime cost per wear, so the simulator keeps hypothetical lifetime use separate.
 
 Five gifts have hypothetical repurchase answers and are excluded from spending. Original prices are self-reported. The November 2026 CPI comparison covers 69 known purchase months plus a separate scenario with 16 year-only estimates. Four December purchases await CPI.
 
-The repurchase model uses comfort, fit and style only. Its target is my stated answer, so it does not validate the wear estimates. [Inspect all 14 prediction errors](reports/MODEL_COMPARISON.md#where-did-my-model-get-me-wrong).
+The repurchase model uses comfort, fit and style only. Its target is my stated answer, so it does not validate the wear counts. [Inspect all 14 prediction errors](reports/MODEL_COMPARISON.md#where-did-my-model-get-me-wrong).
 
 My recalled expectations, ratings and repurchase decisions can influence each other. The tests are exploratory. This is one wardrobe, and the models describe stated intentions rather than future transactions.
 
 ## AI assistance
 
-I used OpenAI ChatGPT and Codex to help reconstruct the initial spreadsheet, prepare data, write and run analysis code, build simulations and interactive web pages, produce figures and draft English text. I supplied the wardrobe information, personal ratings and purchase decisions and reviewed the item totals.
+I used OpenAI ChatGPT and Codex to help prepare the workbook, explore a separate daily outfit reconstruction, write and run analysis code, build simulations and interactive web pages, produce figures and draft English text. I supplied the wardrobe information, personal ratings and purchase decisions and reviewed the item totals.
 
-The workbook and personal supporting records are private. The scripts reproduce the calculations from the published inputs. They cannot independently verify the inputs or repeat the original reconstruction.
+The workbook and personal supporting records are private. The scripts reproduce the calculations from the published inputs. They cannot independently verify the inputs against my private records.
 
 ## Explore the project
 
