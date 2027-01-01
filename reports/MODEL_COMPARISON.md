@@ -18,6 +18,50 @@ I used comfort, fit and style (each rated 1–5) to classify my own Yes, Unsure 
 
 The decision tree identified 11 of 13 No answers but classified nine Unsure items as Yes. Logistic regression made that error six times. A simulator that reports only the most likely answer can hide this uncertainty.
 
+## Where did my model get me wrong?
+
+**All 14 mistakes involved Unsure.** When I gave a definite answer, the model never predicted the opposite. It marked five of my 75 definite answers as Unsure. The bigger problem was the reverse. It made a definite choice for nine of the 19 items I was unsure about.
+
+These are the logistic regression predictions made with each item's category held out. The interactive calculator uses a model fitted to all 94 items, so its answers can differ.
+
+| My answer | Predicted Yes | Predicted Unsure | Predicted No | Recall |
+|---|---:|---:|---:|---:|
+| Yes | 60 | 2 | 0 | 60/62 (96.8%) |
+| Unsure | 6 | 10 | 3 | 10/19 (52.6%) |
+| No | 0 | 3 | 10 | 10/13 (76.9%) |
+
+### What the ratings missed
+
+My grey home T-shirt and red home shorts both scored 5 for comfort, 1 for fit and 1 for style. I answered Yes for the T-shirt and Unsure for the shorts. A single rule based only on those three scores must give both the same answer. Across the wardrobe, six of 34 distinct rating combinations had conflicting answers. Even choosing the most common answer within each combination after seeing all responses would reproduce only 88 of 94. This is a descriptive limit for one fixed rule on these ratings, not a validation score.
+
+Context suggests questions for follow-up. Four of the nine missed Unsure answers involved items with no formal occasion during the study. Two more were collectibles. Those notes describe why the items went unused. They do not establish why I hesitated to buy them again.
+
+<details>
+<summary>Review the 14 mismatches by item</summary>
+
+Scores are comfort / fit / style. The Zara jacket was a gift, so its purchase decision was hypothetical.
+
+| Code | Item | Scores | My answer | Prediction |
+|---|---|---|---|---|
+| DJ001 | Black Zara Denim jacket | 3/2/2 | No | Unsure |
+| DS001 | Black Koton Denim shorts | 3/3/3 | No | Unsure |
+| TS008 | Navy & green Jack & Jones T-shirt | 3/3/3 | No | Unsure |
+| LS006 | Black Lefties Long-sleeve shirt | 2/3/3 | Unsure | No |
+| OS001 | Black DeFacto Heavy overshirt | 2/2/2 | Unsure | No |
+| PL004 | White LC Waikiki Polo | 2/3/4 | Unsure | No |
+| BL002 | Black Belt (formal) | 3/3/5 | Unsure | Yes |
+| BN001 | Navy Fenerium Beanie | 5/4/5 | Unsure | Yes |
+| CP001 | Black Kampüs Store Casual cap | 5/3/5 | Unsure | Yes |
+| FS001 | Black Formal shoes | 3/4/5 | Unsure | Yes |
+| PL002 | White U.S. Polo Assn. Polo (June 2026) | 4/4/4 | Unsure | Yes |
+| SU005 | Black Waistcoat | 3/5/3 | Unsure | Yes |
+| HT001 | Grey Home T-shirt | 5/1/1 | Yes | Unsure |
+| TT001 | Black Mascarano Tracksuit top | 5/3/3 | Yes | Unsure |
+
+</details>
+
+To reproduce the table, filter [predictions](../data/model_predictions.csv) to Category and Logistic regression, keep rows where actual and predicted differ, then join the [inventory](../data/joined_inventory.csv) by code. For the rating comparison, use all 94 items, group by comfort, fit and style, and sum the largest response count in each group.
+
 ## Does the ranking hold up?
 
 - **Unseen rating profiles.** I kept identical triples together in 34 folds. Logistic regression achieved 87.2% accuracy and 0.798 macro F1. KNN dropped to 81.9% and 0.681. Repeated profiles can make a category holdout easier.
